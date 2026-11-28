@@ -1,6 +1,6 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-11-28T11:25Z",
+ "as_of": "2026-11-28T22:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
@@ -24,34 +24,37 @@
  "summary": {
   "sessions_live": 62,
   "archived_listed": 9,
-  "reported_cost_usd_total": 1402.61,
+  "reported_cost_usd_total": 1495.89,
   "handover_due": [
    "cl-6.maestro@dinis",
-   "cl-6.conductor@PrompTugal",
    "cl-6.security@dinis",
    "cl-6.reviewer@PrompTugal",
-   "cl-6.translator@PrompTugal",
    "cl-6.ontologist@PrompTugal",
    "cl-6.library@PrompTugal",
    "cl-6.abp@PrompTugal"
   ],
-  "near_half": [],
+  "near_half": [
+   "cl-6.conductor@PrompTugal"
+  ],
   "near_compaction": [
-   "cl-6.translator@PrompTugal"
+   "cl-6.maestro@dinis"
   ],
   "more_repos_than_expected": [
    "cl-6.places@PrompTugal"
   ],
   "idle_with_needs_action": [
+   "cl-6.maestro@dinis",
    "cl-6.conductor@sgit",
    "cl-6.decisions@dinis",
    "cl-6.helm@dinis",
    "cl-6.infra@PrompTugal",
    "cl-6.programme@PrompTugal",
    "cl-6.curator@PrompTugal",
+   "cl-6.reviewer@PrompTugal",
    "cl-6.customers@PrompTugal",
    "cl-6.outreach@PrompTugal",
    "cl-6.historian@PrompTugal",
+   "cl-6.translator@PrompTugal",
    "cl-6.accountant@PrompTugal",
    "cl-6.places@PrompTugal",
    "cl-6.videos@PrompTugal",
@@ -62,8 +65,8 @@
    "cl-6.abp@PrompTugal",
    "cl-6.devops@PrompTugal",
    "cl-6.journalist@PrompTugal",
-   "cl-6.conductor@SovereignWebsite",
-   "cl-6.librarian@dinis"
+   "cl-6.librarian@dinis",
+   "cl-6.studio@SovereignWebsite"
   ],
   "wake_into_archived": [],
   "live_without_wake": [
@@ -99,16 +102,18 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 653734,
-   "context_pct": 65.4,
-   "reported_cost_usd": 112.91,
-   "status": "RUNNING",
-   "last_activity": "11:23",
-   "context_read": "11:25 (28 Nov)",
-   "needs_action": "",
+   "context_used": 758876,
+   "context_pct": 75.9,
+   "reported_cost_usd": 122.11,
+   "status": "IDLE",
+   "last_activity": "21:37",
+   "context_read": "22:25 (28 Nov)",
+   "needs_action": "Yes to reset translator, reviewer, ontologist, abp, conductor@PrompTugal and the maestro",
    "wake": "36 * * * * (UTC, hourly)",
    "flags": [
-    "handover due (past 50% of the window)"
+    "handover due (past 50% of the window)",
+    "within 10% of the auto-compaction threshold",
+    "waiting on a person with a needs_action"
    ]
   },
   {
@@ -165,16 +170,16 @@
    "model": "opus",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 596194,
-   "context_pct": 59.6,
-   "reported_cost_usd": 281.27,
+   "context_used": 469354,
+   "context_pct": 46.9,
+   "reported_cost_usd": 343.77,
    "status": "IDLE",
-   "last_activity": "10:17",
-   "context_read": "11:25 (28 Nov)",
+   "last_activity": "21:17",
+   "context_read": "22:25 (28 Nov)",
    "needs_action": "",
    "wake": "none found",
    "flags": [
-    "handover due (past 50% of the window)"
+    "near 50% of the window"
    ]
   },
   {
@@ -373,7 +378,7 @@
    "context_pct": 19.1,
    "reported_cost_usd": 2.42,
    "status": "IDLE",
-   "last_activity": "18:44",
+   "last_activity": "18:43",
    "context_read": "16:50",
    "needs_action": "Decide the agenda; history/** in the ABP grant",
    "wake": "43 7,18 * * * (Europe/Lisbon)",
@@ -425,12 +430,13 @@
    "context_pct": 68.8,
    "reported_cost_usd": 34.67,
    "status": "IDLE",
-   "last_activity": "08:04",
+   "last_activity": "19:05",
    "context_read": "11:25 (28 Nov)",
-   "needs_action": "",
+   "needs_action": "The iOS app's page list, and the named person's recorded approval for the Humans and AI draft",
    "wake": "3 8,19 * * * (Europe/Lisbon)",
    "flags": [
-    "handover due (past 50% of the window)"
+    "handover due (past 50% of the window)",
+    "waiting on a person with a needs_action"
    ]
   },
   {
@@ -443,7 +449,7 @@
    "context_pct": 16.6,
    "reported_cost_usd": 1.91,
    "status": "IDLE",
-   "last_activity": "19:44",
+   "last_activity": "19:43",
    "context_read": "16:50",
    "needs_action": "Add its key to board/keys.json; decide P5 and P11",
    "wake": "43 8,19 * * * (Europe/Lisbon)",
@@ -461,7 +467,7 @@
    "context_pct": 17.7,
    "reported_cost_usd": 2.31,
    "status": "IDLE",
-   "last_activity": "20:34",
+   "last_activity": "20:33",
    "context_read": "16:50",
    "needs_action": "",
    "wake": "33 9,20 * * * (Europe/Lisbon)",
@@ -545,7 +551,7 @@
    "context_pct": 28.6,
    "reported_cost_usd": 7.24,
    "status": "IDLE",
-   "last_activity": "21:18",
+   "last_activity": "21:17",
    "context_read": "16:50",
    "needs_action": "",
    "wake": "13 10,21 * * * (Europe/Lisbon)",
@@ -557,17 +563,16 @@
    "model": "sonnet",
    "environment": "E1",
    "repos_attached": 2,
-   "context_used": 737055,
-   "context_pct": 73.7,
-   "reported_cost_usd": 42.13,
+   "context_used": 102882,
+   "context_pct": 10.3,
+   "reported_cost_usd": 54.72,
    "status": "IDLE",
-   "last_activity": "09:11",
-   "context_read": "11:25 (28 Nov)",
-   "needs_action": "",
+   "last_activity": "21:19",
+   "context_read": "22:25 (28 Nov)",
+   "needs_action": "Dinis to say yes to maestro's reset (handover pushed, agent paused)",
    "wake": "3 9,20 * * * (Europe/Lisbon)",
    "flags": [
-    "handover due (past 50% of the window)",
-    "within 10% of the auto-compaction threshold"
+    "waiting on a person with a needs_action"
    ]
   },
   {
@@ -964,13 +969,13 @@
    "model": "sonnet",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 568888,
-   "context_pct": 56.9,
-   "reported_cost_usd": 34.3,
+   "context_used": 624497,
+   "context_pct": 62.4,
+   "reported_cost_usd": 43.29,
    "status": "IDLE",
-   "last_activity": "10:37",
-   "context_read": "11:25 (28 Nov)",
-   "needs_action": "Nine decisions: pin/re-pin, s17 key revocation and held-infra, P11 c and P5, P15 to P20, two sync-data-now lines, github-pt removal, tagline write, key PRs, signed-admin-answer design",
+   "last_activity": "21:38",
+   "context_read": "22:25 (28 Nov)",
+   "needs_action": "Answer the held records before 30 Nov 23:59 UTC: pin/re-pin, s17 key revocation, held-infra, P15 to P23, two sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design",
    "wake": "37 10,21 * * * (Europe/Lisbon)",
    "flags": [
     "handover due (past 50% of the window)",
@@ -1003,7 +1008,7 @@
    "context_pct": 12.7,
    "reported_cost_usd": 1.09,
    "status": "IDLE",
-   "last_activity": "08:08",
+   "last_activity": "19:08",
    "context_read": "22:25",
    "needs_action": "Dinis's word to add_repo, so the website repo is added to this session",
    "wake": "7 8,19 * * * (Europe/Lisbon)",
@@ -1021,9 +1026,9 @@
    "context_pct": 13.0,
    "reported_cost_usd": 44.2,
    "status": "IDLE",
-   "last_activity": "08:21",
+   "last_activity": "18:57",
    "context_read": "22:25 (27 Nov)",
-   "needs_action": "Push access to newsroom/build/features/tube-chart.mjs, or have cl-6.dev change it",
+   "needs_action": "Fix the 403 on the website push so the v0.1.2455 attach can proceed",
    "wake": "57 7,18 * * * (Europe/Lisbon)",
    "flags": [
     "waiting on a person with a needs_action"
@@ -1039,13 +1044,11 @@
    "context_pct": 21.8,
    "reported_cost_usd": 5.76,
    "status": "IDLE",
-   "last_activity": "09:48",
+   "last_activity": "18:48",
    "context_read": "22:25",
-   "needs_action": "Where the Google Search API access lives; a line for factory.b; decisions 2 to 4 in map.md; a route for the signer-check patch",
+   "needs_action": "",
    "wake": "47 9,18 * * * (UTC)",
-   "flags": [
-    "waiting on a person with a needs_action"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.onboarding@SovereignWebsite",
@@ -1057,7 +1060,7 @@
    "context_pct": 14.1,
    "reported_cost_usd": 1.54,
    "status": "IDLE",
-   "last_activity": "08:08",
+   "last_activity": "16:07",
    "context_read": "22:25",
    "needs_action": "",
    "wake": "7 8,16 * * * (UTC)",
@@ -1073,7 +1076,7 @@
    "context_pct": 14.9,
    "reported_cost_usd": 1.19,
    "status": "IDLE",
-   "last_activity": "08:42",
+   "last_activity": "20:41",
    "context_read": "22:25",
    "needs_action": "",
    "wake": "41 8,12,16,20 * * * (UTC)",
@@ -1107,11 +1110,13 @@
    "context_pct": 25.5,
    "reported_cost_usd": 5.22,
    "status": "IDLE",
-   "last_activity": "10:17",
+   "last_activity": "20:17",
    "context_read": "22:25",
-   "needs_action": "",
+   "needs_action": "Topics, a presenter and voice, a voice key and a spending limit for the plan.md videos",
    "wake": "17 10,20 * * * (UTC)",
-   "flags": []
+   "flags": [
+    "waiting on a person with a needs_action"
+   ]
   },
   {
    "name": "cl-6.website@sgit.dinis",

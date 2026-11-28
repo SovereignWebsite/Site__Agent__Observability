@@ -271,6 +271,30 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 28 Nov 22:23 wake ----
+GET5 = {
+ "cl-6.translator@PrompTugal":(102882,54.72,"IDLE","Dinis to say yes to maestro's reset (handover pushed, agent paused)"),
+ "cl-6.maestro@dinis":(758876,122.11,"IDLE","Yes to reset translator, reviewer, ontologist, abp, conductor@PrompTugal and the maestro"),
+ "cl-6.conductor@PrompTugal":(469354,343.77,"IDLE",""),
+ "cl-6.abp@PrompTugal":(624497,43.29,"IDLE","Answer the held records before 30 Nov 23:59 UTC: pin/re-pin, s17 key revocation, held-infra, P15 to P23, two sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design"),
+}
+TIME5 = {"cl-6.translator@PrompTugal":"21:19","cl-6.maestro@dinis":"21:37","cl-6.conductor@PrompTugal":"21:17","cl-6.abp@PrompTugal":"21:38",
+ "cl-6.conductor@SovereignWebsite":"18:48","cl-6.devops@PrompTugal":"19:08","cl-6.journalist@PrompTugal":"18:57","cl-6.design@dinis":"20:41",
+ "cl-6.studio@SovereignWebsite":"20:17","cl-6.onboarding@SovereignWebsite":"16:07","cl-6.customers@PrompTugal":"19:43","cl-6.reviewer@PrompTugal":"19:05",
+ "cl-6.programme@PrompTugal":"18:43","cl-6.backup@PrompTugal":"21:04","cl-6.investors@PrompTugal":"20:33","cl-6.telemetry@PrompTugal":"21:17"}
+NEEDS5 = {"cl-6.journalist@PrompTugal":"Fix the 403 on the website push so the v0.1.2455 attach can proceed",
+ "cl-6.studio@SovereignWebsite":"Topics, a presenter and voice, a voice key and a spending limit for the plan.md videos",
+ "cl-6.reviewer@PrompTugal":"The iOS app's page list, and the named person's recorded approval for the Humans and AI draft",
+ "cl-6.conductor@SovereignWebsite":"","cl-6.design@dinis":"","cl-6.investors@PrompTugal":""}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET5: t[5],t[6],t[7],t[9]=GET5[n]; RD[n]="22:25 (28 Nov)"
+    if n in TIME5: t[8]=TIME5[n]
+    if n in NEEDS5: t[9]=NEEDS5[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -331,7 +355,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
-    if n in TIME4: return "2026-11-28"
+    if n in TIME5 or n in TIME4: return "2026-11-28"
     if n in TIME3 or n in TIME2: return "2026-11-27"
     if n in TIME: return "2026-11-26"
     return "2025-11-25" if str(upd).startswith("25 Nov") else "2026-11-26"

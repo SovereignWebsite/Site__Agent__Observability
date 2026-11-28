@@ -61,3 +61,6 @@ Wake 2026-11-27T22:24Z (27 Nov): refreshed from list_sessions and get_session (1
 
 ## 28 Nov 11:23 wake
 Read 8 sessions (status only). New past 50%: maestro (65.4%), conductor@PrompTugal (59.6%, handover already written at 1c28a9c). translator at 73.7%, 4.7% of the window below autocompact (784k). abp 56.9%. Reviewer 68.8%, ontologist 68.6%. No wake points at an archived session in the 3 trigger pages read. Other rows keep their earlier read markers.
+
+## 28 Nov 22:23 wake
+Read translator, maestro, conductor@PrompTugal, abp (status only) and the session list. Translator has handed over and paused (context 10.3% after reset boundary; Dinis's yes to the reset awaited). Maestro 75.9%, 2.6% of the window below autocompact. Conductor@PrompTugal back to 46.9%. abp 62.4%. No wake points at an archived session in the first two trigger pages seen at 11:23; not re-read.
