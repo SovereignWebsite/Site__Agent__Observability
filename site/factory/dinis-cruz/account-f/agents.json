@@ -1,6 +1,6 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-11-28T22:24Z",
+ "as_of": "2026-11-29T11:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
@@ -24,26 +24,23 @@
  "summary": {
   "sessions_live": 62,
   "archived_listed": 9,
-  "reported_cost_usd_total": 1495.89,
+  "reported_cost_usd_total": 1557.67,
   "handover_due": [
-   "cl-6.maestro@dinis",
+   "cl-6.conductor@PrompTugal",
    "cl-6.security@dinis",
    "cl-6.reviewer@PrompTugal",
    "cl-6.ontologist@PrompTugal",
    "cl-6.library@PrompTugal",
    "cl-6.abp@PrompTugal"
   ],
-  "near_half": [
-   "cl-6.conductor@PrompTugal"
-  ],
+  "near_half": [],
   "near_compaction": [
-   "cl-6.maestro@dinis"
+   "cl-6.conductor@PrompTugal"
   ],
   "more_repos_than_expected": [
    "cl-6.places@PrompTugal"
   ],
   "idle_with_needs_action": [
-   "cl-6.maestro@dinis",
    "cl-6.conductor@sgit",
    "cl-6.decisions@dinis",
    "cl-6.helm@dinis",
@@ -65,6 +62,7 @@
    "cl-6.abp@PrompTugal",
    "cl-6.devops@PrompTugal",
    "cl-6.journalist@PrompTugal",
+   "cl-6.conductor@SovereignWebsite",
    "cl-6.librarian@dinis",
    "cl-6.studio@SovereignWebsite"
   ],
@@ -102,19 +100,15 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 758876,
-   "context_pct": 75.9,
-   "reported_cost_usd": 122.11,
+   "context_used": 127282,
+   "context_pct": 12.7,
+   "reported_cost_usd": 127.61,
    "status": "IDLE",
-   "last_activity": "21:37",
-   "context_read": "22:25 (28 Nov)",
-   "needs_action": "Yes to reset translator, reviewer, ontologist, abp, conductor@PrompTugal and the maestro",
+   "last_activity": "10:37",
+   "context_read": "11:25 (29 Nov)",
+   "needs_action": "",
    "wake": "36 * * * * (UTC, hourly)",
-   "flags": [
-    "handover due (past 50% of the window)",
-    "within 10% of the auto-compaction threshold",
-    "waiting on a person with a needs_action"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.observability@dinis",
@@ -170,16 +164,17 @@
    "model": "opus",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 469354,
-   "context_pct": 46.9,
-   "reported_cost_usd": 343.77,
+   "context_used": 771365,
+   "context_pct": 77.1,
+   "reported_cost_usd": 394.35,
    "status": "IDLE",
-   "last_activity": "21:17",
-   "context_read": "22:25 (28 Nov)",
+   "last_activity": "10:18",
+   "context_read": "11:25 (29 Nov)",
    "needs_action": "",
    "wake": "none found",
    "flags": [
-    "near 50% of the window"
+    "handover due (past 50% of the window)",
+    "within 10% of the auto-compaction threshold"
    ]
   },
   {
@@ -563,13 +558,13 @@
    "model": "sonnet",
    "environment": "E1",
    "repos_attached": 2,
-   "context_used": 102882,
-   "context_pct": 10.3,
-   "reported_cost_usd": 54.72,
+   "context_used": 138009,
+   "context_pct": 13.8,
+   "reported_cost_usd": 55.42,
    "status": "IDLE",
-   "last_activity": "21:19",
-   "context_read": "22:25 (28 Nov)",
-   "needs_action": "Dinis to say yes to maestro's reset (handover pushed, agent paused)",
+   "last_activity": "09:04",
+   "context_read": "11:25 (29 Nov)",
+   "needs_action": "Dinis to say yes to the reset, or lift the pause",
    "wake": "3 9,20 * * * (Europe/Lisbon)",
    "flags": [
     "waiting on a person with a needs_action"
@@ -969,13 +964,13 @@
    "model": "sonnet",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 624497,
-   "context_pct": 62.4,
-   "reported_cost_usd": 43.29,
+   "context_used": 636688,
+   "context_pct": 63.7,
+   "reported_cost_usd": 48.29,
    "status": "IDLE",
-   "last_activity": "21:38",
-   "context_read": "22:25 (28 Nov)",
-   "needs_action": "Answer the held records before 30 Nov 23:59 UTC: pin/re-pin, s17 key revocation, held-infra, P15 to P23, two sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design",
+   "last_activity": "10:38",
+   "context_read": "11:25 (29 Nov)",
+   "needs_action": "Answer the five held records before 30 Nov 23:59 UTC and the listed items: pin/re-pin, s17 revocation, held-infra, P15 to P23, sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design",
    "wake": "37 10,21 * * * (Europe/Lisbon)",
    "flags": [
     "handover due (past 50% of the window)",
@@ -1008,7 +1003,7 @@
    "context_pct": 12.7,
    "reported_cost_usd": 1.09,
    "status": "IDLE",
-   "last_activity": "19:08",
+   "last_activity": "08:08",
    "context_read": "22:25",
    "needs_action": "Dinis's word to add_repo, so the website repo is added to this session",
    "wake": "7 8,19 * * * (Europe/Lisbon)",
@@ -1026,9 +1021,9 @@
    "context_pct": 13.0,
    "reported_cost_usd": 44.2,
    "status": "IDLE",
-   "last_activity": "18:57",
+   "last_activity": "08:54",
    "context_read": "22:25 (27 Nov)",
-   "needs_action": "Fix the 403 on the website push so the v0.1.2455 attach can proceed",
+   "needs_action": "Grant push access so the story can start; portugal.gov.pt still returns 403",
    "wake": "57 7,18 * * * (Europe/Lisbon)",
    "flags": [
     "waiting on a person with a needs_action"
@@ -1044,11 +1039,13 @@
    "context_pct": 21.8,
    "reported_cost_usd": 5.76,
    "status": "IDLE",
-   "last_activity": "18:48",
+   "last_activity": "10:19",
    "context_read": "22:25",
-   "needs_action": "",
+   "needs_action": "Keep cl-6.studio on Opus or move it back to Sonnet; hand the long session to a fresh one?",
    "wake": "47 9,18 * * * (UTC)",
-   "flags": []
+   "flags": [
+    "waiting on a person with a needs_action"
+   ]
   },
   {
    "name": "cl-6.onboarding@SovereignWebsite",
@@ -1060,7 +1057,7 @@
    "context_pct": 14.1,
    "reported_cost_usd": 1.54,
    "status": "IDLE",
-   "last_activity": "16:07",
+   "last_activity": "08:07",
    "context_read": "22:25",
    "needs_action": "",
    "wake": "7 8,16 * * * (UTC)",
@@ -1076,7 +1073,7 @@
    "context_pct": 14.9,
    "reported_cost_usd": 1.19,
    "status": "IDLE",
-   "last_activity": "20:41",
+   "last_activity": "08:41",
    "context_read": "22:25",
    "needs_action": "",
    "wake": "41 8,12,16,20 * * * (UTC)",
@@ -1110,9 +1107,9 @@
    "context_pct": 25.5,
    "reported_cost_usd": 5.22,
    "status": "IDLE",
-   "last_activity": "20:17",
+   "last_activity": "10:18",
    "context_read": "22:25",
-   "needs_action": "Topics, a presenter and voice, a voice key and a spending limit for the plan.md videos",
+   "needs_action": "Hand this long session over to a fresh one?",
    "wake": "17 10,20 * * * (UTC)",
    "flags": [
     "waiting on a person with a needs_action"

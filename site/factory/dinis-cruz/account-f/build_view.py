@@ -295,6 +295,28 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 29 Nov 11:23 wake ----
+GET6 = {
+ "cl-6.maestro@dinis":(127282,127.61,"IDLE",""),
+ "cl-6.conductor@PrompTugal":(771365,394.35,"IDLE",""),
+ "cl-6.abp@PrompTugal":(636688,48.29,"IDLE","Answer the five held records before 30 Nov 23:59 UTC and the listed items: pin/re-pin, s17 revocation, held-infra, P15 to P23, sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design"),
+ "cl-6.translator@PrompTugal":(138009,55.42,"IDLE","Dinis to say yes to the reset, or lift the pause"),
+}
+TIME6 = {"cl-6.maestro@dinis":"10:37","cl-6.conductor@PrompTugal":"10:18","cl-6.abp@PrompTugal":"10:38","cl-6.translator@PrompTugal":"09:04",
+ "cl-6.conductor@SovereignWebsite":"10:19","cl-6.studio@SovereignWebsite":"10:18","cl-6.journalist@PrompTugal":"08:54","cl-6.devops@PrompTugal":"08:08",
+ "cl-6.design@dinis":"08:41","cl-6.onboarding@SovereignWebsite":"08:07"}
+NEEDS6 = {"cl-6.conductor@SovereignWebsite":"Keep cl-6.studio on Opus or move it back to Sonnet; hand the long session to a fresh one?",
+ "cl-6.studio@SovereignWebsite":"Hand this long session over to a fresh one?",
+ "cl-6.journalist@PrompTugal":"Grant push access so the story can start; portugal.gov.pt still returns 403"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET6: t[5],t[6],t[7],t[9]=GET6[n]; RD[n]="11:25 (29 Nov)"
+    if n in TIME6: t[8]=TIME6[n]
+    if n in NEEDS6: t[9]=NEEDS6[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -355,6 +377,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME6: return "2026-11-29"
     if n in TIME5 or n in TIME4: return "2026-11-28"
     if n in TIME3 or n in TIME2: return "2026-11-27"
     if n in TIME: return "2026-11-26"
