@@ -1,5 +1,5 @@
-# cl-6.observability-sw: now (2026-11-28T08:42Z)
+# cl-6.observability-sw: now (2026-11-29T08:25Z)
 
-State: wake of 28 Nov 08:13Z. Item 2 of plan.md done: tests/test_script.mjs (11 checks on traffic.js in a fake browser, all pass) and review-traffic-js.md (no blocker; one question on paths that carry data). Item 1: tests/test_drain.py and findings.md (two findings in the drain) from 27 Nov.
-Next: README for work/traffic/ (item 6, as a draft here), then the secret-free pilot drafts (item 3) once observability.b says the pilot commit is next.
-Blocked: no answer from observability.b or Dinis on plan.md section 5 (no change in work/ or account-b since 27 Nov). No credential held; nothing live touched.
+State: wake of 29 Nov 08:13Z. Item 6 drafted: drafts/README-work-traffic.md (files, how to check without a secret, open points), for observability.b to copy into work/traffic/. Items 1 and 2 done on 27 and 28 Nov (tests/, findings.md, review-traffic-js.md).
+Next: the secret-free pilot drafts (item 3: CSP lines, traffic.json template, privacy page, stats page) once observability.b says the pilot commit is next; otherwise start the stats page layout.
+Blocked: no answer from observability.b or Dinis on plan.md section 5; nothing changed in work/ or observability.b's area since 27 Nov. No credential held; nothing live touched.
