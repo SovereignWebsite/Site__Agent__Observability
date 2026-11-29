@@ -67,3 +67,6 @@ Read translator, maestro, conductor@PrompTugal, abp (status only) and the sessio
 
 ## 29 Nov 11:23 wake
 Read maestro, conductor@PrompTugal, abp, translator (status only), the session list and one trigger page (none points at an archived session; later pages not read). Maestro reset: 12.7%. Conductor@PrompTugal 77.1%, 1.3% of the window below autocompact (handover at c2de490). abp 63.7%. Translator 13.8%, paused for Dinis's reset yes.
+
+## 29 Nov 22:23 wake
+Read conductor@PrompTugal, abp, maestro (status only) and the first session page; trigger pages not read this wake. Conductor@PrompTugal 34.6% (reset), maestro 19.9%, abp 65.8%. abp's five held records lapse 30 Nov 23:59 UTC without an answer.

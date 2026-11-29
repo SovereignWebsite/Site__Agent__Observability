@@ -1,6 +1,6 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-11-29T11:24Z",
+ "as_of": "2026-11-29T22:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
@@ -24,9 +24,8 @@
  "summary": {
   "sessions_live": 62,
   "archived_listed": 9,
-  "reported_cost_usd_total": 1557.67,
+  "reported_cost_usd_total": 1594.88,
   "handover_due": [
-   "cl-6.conductor@PrompTugal",
    "cl-6.security@dinis",
    "cl-6.reviewer@PrompTugal",
    "cl-6.ontologist@PrompTugal",
@@ -34,9 +33,7 @@
    "cl-6.abp@PrompTugal"
   ],
   "near_half": [],
-  "near_compaction": [
-   "cl-6.conductor@PrompTugal"
-  ],
+  "near_compaction": [],
   "more_repos_than_expected": [
    "cl-6.places@PrompTugal"
   ],
@@ -62,7 +59,6 @@
    "cl-6.abp@PrompTugal",
    "cl-6.devops@PrompTugal",
    "cl-6.journalist@PrompTugal",
-   "cl-6.conductor@SovereignWebsite",
    "cl-6.librarian@dinis",
    "cl-6.studio@SovereignWebsite"
   ],
@@ -100,12 +96,12 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 127282,
-   "context_pct": 12.7,
-   "reported_cost_usd": 127.61,
+   "context_used": 198785,
+   "context_pct": 19.9,
+   "reported_cost_usd": 130.6,
    "status": "IDLE",
-   "last_activity": "10:37",
-   "context_read": "11:25 (29 Nov)",
+   "last_activity": "21:37",
+   "context_read": "22:25 (29 Nov)",
    "needs_action": "",
    "wake": "36 * * * * (UTC, hourly)",
    "flags": []
@@ -164,18 +160,15 @@
    "model": "opus",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 771365,
-   "context_pct": 77.1,
-   "reported_cost_usd": 394.35,
+   "context_used": 346069,
+   "context_pct": 34.6,
+   "reported_cost_usd": 420.82,
    "status": "IDLE",
-   "last_activity": "10:18",
-   "context_read": "11:25 (29 Nov)",
+   "last_activity": "21:18",
+   "context_read": "22:25 (29 Nov)",
    "needs_action": "",
    "wake": "none found",
-   "flags": [
-    "handover due (past 50% of the window)",
-    "within 10% of the auto-compaction threshold"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.place.london@PrompTugal",
@@ -964,13 +957,13 @@
    "model": "sonnet",
    "environment": "E2",
    "repos_attached": 1,
-   "context_used": 636688,
-   "context_pct": 63.7,
-   "reported_cost_usd": 48.29,
+   "context_used": 658167,
+   "context_pct": 65.8,
+   "reported_cost_usd": 56.04,
    "status": "IDLE",
-   "last_activity": "10:38",
-   "context_read": "11:25 (29 Nov)",
-   "needs_action": "Answer the five held records before 30 Nov 23:59 UTC and the listed items: pin/re-pin, s17 revocation, held-infra, P15 to P23, sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design",
+   "last_activity": "21:38",
+   "context_read": "22:25 (29 Nov)",
+   "needs_action": "Answer held records a4-infra, p10, p11-h, p3, p5-p11a before 30 Nov 23:59 UTC; also pin/re-pin, s17 revocation, held-infra, P15 to P24, two sync-data-now lines, github-pt removal, tagline, key PRs, A5, signed-admin-answer design",
    "wake": "37 10,21 * * * (Europe/Lisbon)",
    "flags": [
     "handover due (past 50% of the window)",
@@ -1003,7 +996,7 @@
    "context_pct": 12.7,
    "reported_cost_usd": 1.09,
    "status": "IDLE",
-   "last_activity": "08:08",
+   "last_activity": "19:08",
    "context_read": "22:25",
    "needs_action": "Dinis's word to add_repo, so the website repo is added to this session",
    "wake": "7 8,19 * * * (Europe/Lisbon)",
@@ -1021,9 +1014,9 @@
    "context_pct": 13.0,
    "reported_cost_usd": 44.2,
    "status": "IDLE",
-   "last_activity": "08:54",
+   "last_activity": "18:57",
    "context_read": "22:25 (27 Nov)",
-   "needs_action": "Grant push access so the story can start; portugal.gov.pt still returns 403",
+   "needs_action": "Restore push access to the website repo (403); a second source or attributed read date for the portugal.gov.pt gigafactory communique",
    "wake": "57 7,18 * * * (Europe/Lisbon)",
    "flags": [
     "waiting on a person with a needs_action"
@@ -1039,13 +1032,11 @@
    "context_pct": 21.8,
    "reported_cost_usd": 5.76,
    "status": "IDLE",
-   "last_activity": "10:19",
+   "last_activity": "18:48",
    "context_read": "22:25",
-   "needs_action": "Keep cl-6.studio on Opus or move it back to Sonnet; hand the long session to a fresh one?",
+   "needs_action": "",
    "wake": "47 9,18 * * * (UTC)",
-   "flags": [
-    "waiting on a person with a needs_action"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.onboarding@SovereignWebsite",
