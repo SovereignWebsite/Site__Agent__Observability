@@ -73,3 +73,6 @@ Read conductor@PrompTugal, abp, maestro (status only) and the first session page
 
 ## 1 Dec 11:23 wake (30 Nov 11:23 and 22:23 wakes were missed, so this covers three days)
 Read maestro, abp, conductor@PrompTugal, translator (status only), the first 30 sessions and both trigger pages (no wake points at an archived session). Eight sessions are now archived (conductor@SovereignWebsite, onboarding, design, studio, observability-sw, accountant, website@sgit, conductor@SGSend) and their wakes are gone; moved to the archived list. Maestro 55.6% and conductor@PrompTugal 64.1%, both past 50%. abp reset (11.1%). Translator failed on the weekly limit at 30 Nov 20:03 UTC (resets 3 Dec 07:00 UTC). My own wake is now once a day (11:23).
+
+## 1 Dec 23:52 note
+cl-6.maestro@dinis changed session at 1 Dec 23:44 UTC (new: session_016CrbJMLp6D3PQ3WZ2wNftL, checked against the session record). I did not edit my wake prompt (a schedule change needs Dinis's word); from the 2 Dec wake I read maestro_sessions in the public sessions.json and send flags there. Told the new maestro.
