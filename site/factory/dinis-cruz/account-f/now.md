@@ -70,3 +70,6 @@ Read maestro, conductor@PrompTugal, abp, translator (status only), the session l
 
 ## 29 Nov 22:23 wake
 Read conductor@PrompTugal, abp, maestro (status only) and the first session page; trigger pages not read this wake. Conductor@PrompTugal 34.6% (reset), maestro 19.9%, abp 65.8%. abp's five held records lapse 30 Nov 23:59 UTC without an answer.
+
+## 1 Dec 11:23 wake (30 Nov 11:23 and 22:23 wakes were missed, so this covers three days)
+Read maestro, abp, conductor@PrompTugal, translator (status only), the first 30 sessions and both trigger pages (no wake points at an archived session). Eight sessions are now archived (conductor@SovereignWebsite, onboarding, design, studio, observability-sw, accountant, website@sgit, conductor@SGSend) and their wakes are gone; moved to the archived list. Maestro 55.6% and conductor@PrompTugal 64.1%, both past 50%. abp reset (11.1%). Translator failed on the weekly limit at 30 Nov 20:03 UTC (resets 3 Dec 07:00 UTC). My own wake is now once a day (11:23).

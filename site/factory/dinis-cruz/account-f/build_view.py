@@ -336,6 +336,44 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 1 Dec 11:23 wake (two wakes were missed, 30 Nov 11:23 and 22:23) ----
+GONE = {"cl-6.conductor@SovereignWebsite":("session_016CrbJMEoSe4amZo797Zpta","archived by 30 Nov 18:48 (status failed); its wake is no longer listed"),
+ "cl-6.onboarding@SovereignWebsite":("session_016CrbJL9nXnBiLGoiXLGM2N","archived by 30 Nov 16:08 (status failed); its wake is no longer listed"),
+ "cl-6.design@dinis":("session_016CrbJN8TyFQTFEyKbVKSXf","archived by 30 Nov 20:41 (status failed); its wake is no longer listed"),
+ "cl-6.studio@SovereignWebsite":("session_016CrbJJe27HT4pDaUAkSFEi","archived by 30 Nov 20:18 (status failed); its wake is no longer listed"),
+ "cl-6.observability-sw@SovereignWebsite":("session_016CrbJLxxCM4FYbD8NdRvQV","archived by 30 Nov 08:14; its wake is no longer listed"),
+ "cl-6.accountant@dinis":("session_016CrbJKYfRDvxNCKWagJ9Sc","archived; no wake found"),
+ "cl-6.website@sgit.dinis":("session_016CrbJJBxxMtZtCXzFBB9Nf","archived; no wake found"),
+ "cl-6.conductor@SGSend.dinis":("session_016CrbJL9HXMutDbCSwhPb6o","archived; no wake found"),
+ "cl-6.conductor@SGSend":("session_016CrbJL9HXMutDbCSwhPb6o","archived; no wake found"),
+ "cl-6.website@sgit":("session_016CrbJJBxxMtZtCXzFBB9Nf","archived; no wake found"),
+ "cl-6.social@dinis":("session_016CrbJMyN2aLFYQ5HJR3HqP","archived 1 Dec 00:30 (handover 831dc4c); successor cl-6.social@PrompTugal started"),
+ "cl-6.conductor@sgit":("session_016CrbJJApzXjpoWrGMpA4u9","archived; no wake found")}
+for _n,(_i,_w) in GONE.items():
+    if any(r[0]==_n for r in R):
+        ARCHIVED.append((_n+" (archived)",_i,_w))
+R = [r for r in R if r[0] not in GONE]
+GET8 = {
+ "cl-6.maestro@dinis":(555974,182.18,"IDLE","Pause trig_01Q8XsuBBgXDT64BeAx99RiZ in maestro.c's session on account C, or approve it there"),
+ "cl-6.conductor@PrompTugal":(640525,610.64,"IDLE","Decide whether to keep or pause the account C maestro six-hourly task"),
+ "cl-6.abp@PrompTugal":(110797,75.06,"IDLE",""),
+ "cl-6.translator@PrompTugal":(208988,57.67,"FAILED","Weekly limit hit on 30 Nov 20:03 UTC; resets 3 Dec 07:00 UTC"),
+}
+TIME8 = {"cl-6.maestro@dinis":"11:05","cl-6.conductor@PrompTugal":"11:05","cl-6.abp@PrompTugal":"11:04","cl-6.translator@PrompTugal":"20:03",
+ "cl-6.devops@PrompTugal":"08:08","cl-6.journalist@PrompTugal":"07:58","cl-6.data.london@PrompTugal":"06:24","cl-6.programme@PrompTugal":"07:44",
+ "cl-6.customers@PrompTugal":"08:43","cl-6.investors@PrompTugal":"09:34","cl-6.reviewer@PrompTugal":"08:04","cl-6.analyst@PrompTugal":"07:54"}
+NEEDS8 = {"cl-6.journalist@PrompTugal":"Restore website push access (the attach), on Dinis's list",
+ "cl-6.devops@PrompTugal":"","cl-6.reviewer@PrompTugal":"","cl-6.investors@PrompTugal":"",
+ "cl-6.data.london@PrompTugal":"Decide whether to allow api.tfl.gov.uk in the environment"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET8: t[5],t[6],t[7],t[9]=GET8[n]; RD[n]="11:25 (1 Dec)"
+    if n in TIME8: t[8]=TIME8[n]
+    if n in NEEDS8: t[9]=NEEDS8[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -396,6 +434,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME8: return "2026-12-01" if n not in ("cl-6.translator@PrompTugal",) else "2026-11-30"
     if n in TIME7 or n in TIME6: return "2026-11-29"
     if n in TIME5 or n in TIME4: return "2026-11-28"
     if n in TIME3 or n in TIME2: return "2026-11-27"
