@@ -1,9 +1,10 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-12-01T11:24Z",
+ "as_of": "2026-12-02T11:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
+  "Rotation of 1 to 2 Dec: about 25 new PrompTugal sessions (cells, region leads, place agents, rotated roles) exist that this view has not read yet; their context and cost are not shown. Dinis paused 36 wakes on purpose (maestro's paused-wakes.md), so a missing wake is not a fault. The wakes read at 11:25 all point at live sessions.",
   "Grants: the ABP grants are in repositories outside my grant, so repositories attached are counted, not compared with a grant. The maestro's sessions.json and cost-events.json were read once (22:26) and are not yet joined row by row.",
   "Wakes: the newest 20 wakes of this account read at 22:25; older ones not re-read. Planned wakes come from the maestro's pending-wakes.md (public read-only clone, 26 Nov 22:26, SovereignWebsite/Site__Agent__Maestro__Claude__6, github.com)."
  ],
@@ -24,7 +25,7 @@
  "summary": {
   "sessions_live": 52,
   "archived_listed": 19,
-  "reported_cost_usd_total": 1828.2,
+  "reported_cost_usd_total": 2521.29,
   "handover_due": [
    "cl-6.maestro@dinis",
    "cl-6.conductor@PrompTugal",
@@ -57,6 +58,7 @@
    "cl-6.events@PrompTugal",
    "cl-6.civic@PrompTugal",
    "cl-6.travel@PrompTugal",
+   "cl-6.data@PrompTugal",
    "cl-6.journalist@PrompTugal",
    "cl-6.librarian@dinis"
   ],
@@ -90,13 +92,13 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 555974,
-   "context_pct": 55.6,
-   "reported_cost_usd": 182.18,
+   "context_used": 621026,
+   "context_pct": 62.1,
+   "reported_cost_usd": 48.56,
    "status": "IDLE",
-   "last_activity": "11:05",
-   "context_read": "11:25 (1 Dec)",
-   "needs_action": "Pause trig_01Q8XsuBBgXDT64BeAx99RiZ in maestro.c's session on account C, or approve it there",
+   "last_activity": "10:37",
+   "context_read": "11:25 (2 Dec)",
+   "needs_action": "Verdict on homepage design round 5.3; live showreel draft or a fixed copy; approvals on the briefing page",
    "wake": "36 * * * * (UTC, hourly)",
    "flags": [
     "handover due (past 50% of the window)",
@@ -160,13 +162,13 @@
    "model": "sonnet",
    "environment": "E3",
    "repos_attached": 1,
-   "context_used": 110493,
-   "context_pct": 11.0,
-   "reported_cost_usd": 0.55,
+   "context_used": 323918,
+   "context_pct": 32.4,
+   "reported_cost_usd": 19.03,
    "status": "IDLE",
    "last_activity": "06:24",
-   "context_read": "16:50",
-   "needs_action": "Decide whether to allow api.tfl.gov.uk in the environment",
+   "context_read": "11:25 (2 Dec)",
+   "needs_action": "Decide whether to read the four cleared GLA sector datasets now or wait for the grant",
    "wake": "23 6,17 * * * (UTC)",
    "flags": [
     "waiting on a person with a needs_action"
@@ -669,12 +671,12 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 330558,
-   "context_pct": 33.1,
-   "reported_cost_usd": 148.26,
-   "status": "IDLE",
-   "last_activity": "21:15",
-   "context_read": "16:50",
+   "context_used": 154000,
+   "context_pct": 15.4,
+   "reported_cost_usd": 839.52,
+   "status": "RUNNING",
+   "last_activity": "11:23",
+   "context_read": "11:25 (2 Dec)",
    "needs_action": "",
    "wake": "47 9,20 * * * (Europe/Lisbon)",
    "flags": []
@@ -890,15 +892,17 @@
    "model": "sonnet",
    "environment": "E1",
    "repos_attached": 2,
-   "context_used": 331037,
-   "context_pct": 33.1,
-   "reported_cost_usd": 47.8,
+   "context_used": 112095,
+   "context_pct": 11.2,
+   "reported_cost_usd": 164.77,
    "status": "IDLE",
-   "last_activity": "10:55",
-   "context_read": "11:25 (27 Nov)",
-   "needs_action": "",
+   "last_activity": "07:18",
+   "context_read": "11:25 (2 Dec)",
+   "needs_action": "Grant www.youtube.com access for video sources; rule on vaults/ and discovery/; clear the dev-gate prerequisites",
    "wake": "3 7,18 * * * (Europe/Lisbon)",
-   "flags": []
+   "flags": [
+    "waiting on a person with a needs_action"
+   ]
   },
   {
    "name": "cl-6.abp@PrompTugal",

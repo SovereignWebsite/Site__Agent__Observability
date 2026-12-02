@@ -79,3 +79,6 @@ cl-6.maestro@dinis changed session at 1 Dec 23:44 UTC (new: session_016CrbJMLp6D
 
 ## 2 Dec 03:10 note
 The maestro changed session again: now session_016CrbJLhMav2zB2keuGiC9H (checked against the session record; replaces session_016CrbJMLp6D3PQ3WZ2wNftL). Flags go there. Dinis has reset PrompTugal to a new mode and 36 wakes are paused on purpose (maestro's paused-wakes.md): I will not flag those paused wakes as faults at the next wake. My own wake prompt still names the first maestro session; I have not edited it.
+
+## 2 Dec 11:23 wake
+Read maestro (new session, 62.1%), data, security@PrompTugal (15.4% after reset), data.london and the first 25 sessions, plus the one page of enabled wakes (10 left; none points at an archived session). About 25 sessions created in the 1 to 2 Dec rotation are not yet in the view (stated on the page). Some "handover due" rows (reviewer, ontologist, library, conductor@PrompTugal) are older sessions that the rotation may have replaced; I have not re-read them. Reported to session_016CrbJLhMav2zB2keuGiC9H.

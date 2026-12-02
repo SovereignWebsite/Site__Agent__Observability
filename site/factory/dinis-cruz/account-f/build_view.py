@@ -374,6 +374,23 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 2 Dec 11:23 wake ----
+ROT_NOTE = "Rotation of 1 to 2 Dec: about 25 new PrompTugal sessions (cells, region leads, place agents, rotated roles) exist that this view has not read yet; their context and cost are not shown. Dinis paused 36 wakes on purpose (maestro's paused-wakes.md), so a missing wake is not a fault. The wakes read at 11:25 all point at live sessions."
+GET9 = {
+ "cl-6.maestro@dinis":(621026,48.56,"IDLE","Verdict on homepage design round 5.3; live showreel draft or a fixed copy; approvals on the briefing page"),
+ "cl-6.data@PrompTugal":(112095,164.77,"IDLE","Grant www.youtube.com access for video sources; rule on vaults/ and discovery/; clear the dev-gate prerequisites"),
+ "cl-6.security@PrompTugal":(154000,839.52,"RUNNING",""),
+ "cl-6.data.london@PrompTugal":(323918,19.03,"IDLE","Decide whether to read the four cleared GLA sector datasets now or wait for the grant"),
+}
+TIME9 = {"cl-6.maestro@dinis":"10:37","cl-6.data@PrompTugal":"07:18","cl-6.security@PrompTugal":"11:23","cl-6.data.london@PrompTugal":"06:24"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET9: t[5],t[6],t[7],t[9]=GET9[n]; RD[n]="11:25 (2 Dec)"
+    if n in TIME9: t[8]=TIME9[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -398,7 +415,7 @@ summary = dict(
 )
 out = dict(agent="cl-6.observability@dinis", as_of=AS_OF, window_tokens=WINDOW,
            method="list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
-           not_known=["Grants: the ABP grants are in repositories outside my grant, so repositories attached are counted, not compared with a grant. The maestro's sessions.json and cost-events.json were read once (22:26) and are not yet joined row by row.",
+           not_known=[ROT_NOTE,"Grants: the ABP grants are in repositories outside my grant, so repositories attached are counted, not compared with a grant. The maestro's sessions.json and cost-events.json were read once (22:26) and are not yet joined row by row.",
                       "Wakes: the newest 20 wakes of this account read at 22:25; older ones not re-read. Planned wakes come from the maestro's pending-wakes.md (public read-only clone, 26 Nov 22:26, SovereignWebsite/Site__Agent__Maestro__Claude__6, github.com)."],
            environments={k: dict(id=v[0], note=v[1]) for k, v in ENV.items()},
            summary=summary, sessions=rows,
@@ -434,6 +451,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME9: return "2026-12-02"
     if n in TIME8: return "2026-12-01" if n not in ("cl-6.translator@PrompTugal",) else "2026-11-30"
     if n in TIME7 or n in TIME6: return "2026-11-29"
     if n in TIME5 or n in TIME4: return "2026-11-28"
