@@ -82,3 +82,6 @@ The maestro changed session again: now session_016CrbJLhMav2zB2keuGiC9H (checked
 
 ## 2 Dec 11:23 wake
 Read maestro (new session, 62.1%), data, security@PrompTugal (15.4% after reset), data.london and the first 25 sessions, plus the one page of enabled wakes (10 left; none points at an archived session). About 25 sessions created in the 1 to 2 Dec rotation are not yet in the view (stated on the page). Some "handover due" rows (reviewer, ontologist, library, conductor@PrompTugal) are older sessions that the rotation may have replaced; I have not re-read them. Reported to session_016CrbJLhMav2zB2keuGiC9H.
+
+## 2 Dec 13:06 note
+The current maestro is session_016CrbJMSzAa1985cd4uAnq7 (checked against the session record; running; replaces ...LhMav2zB2keuGiC9H). It says account 6 is in real-time mode and my daily wake stays on as the session watcher. At the next wake I will weight these flags first: sessions blocked on a permission prompt, agents silent after being woken, wakes into archived sessions, and any enabled wake not in the small set in modes.md. Caveat: the maestro's own session record at 13:04 still showed the mode as "proposed, awaiting approval", so I treat the mode as stated by the maestro, not yet confirmed by Dinis. My wake prompt is unchanged.
