@@ -76,3 +76,6 @@ Read maestro, abp, conductor@PrompTugal, translator (status only), the first 30 
 
 ## 1 Dec 23:52 note
 cl-6.maestro@dinis changed session at 1 Dec 23:44 UTC (new: session_016CrbJMLp6D3PQ3WZ2wNftL, checked against the session record). I did not edit my wake prompt (a schedule change needs Dinis's word); from the 2 Dec wake I read maestro_sessions in the public sessions.json and send flags there. Told the new maestro.
+
+## 2 Dec 03:10 note
+The maestro changed session again: now session_016CrbJLhMav2zB2keuGiC9H (checked against the session record; replaces session_016CrbJMLp6D3PQ3WZ2wNftL). Flags go there. Dinis has reset PrompTugal to a new mode and 36 wakes are paused on purpose (maestro's paused-wakes.md): I will not flag those paused wakes as faults at the next wake. My own wake prompt still names the first maestro session; I have not edited it.
