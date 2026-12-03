@@ -1,10 +1,10 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-12-02T11:24Z",
+ "as_of": "2026-12-03T11:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
-  "Rotation of 1 to 2 Dec: about 25 new PrompTugal sessions (cells, region leads, place agents, rotated roles) exist that this view has not read yet; their context and cost are not shown. Dinis paused 36 wakes on purpose (maestro's paused-wakes.md), so a missing wake is not a fault. The wakes read at 11:25 all point at live sessions.",
+  "Real-time mode (maestro, 2 Dec 13:05, awaiting Dinis's confirmation in its own record): few wakes remain, and about 40 sessions created in the 1 to 3 Dec rotations are not yet in this view, so their context and cost are not shown. Two enabled wakes point at archived sessions (abp and homepage, see the archived list).",
   "Grants: the ABP grants are in repositories outside my grant, so repositories attached are counted, not compared with a grant. The maestro's sessions.json and cost-events.json were read once (22:26) and are not yet joined row by row.",
   "Wakes: the newest 20 wakes of this account read at 22:25; older ones not re-read. Planned wakes come from the maestro's pending-wakes.md (public read-only clone, 26 Nov 22:26, SovereignWebsite/Site__Agent__Maestro__Claude__6, github.com)."
  ],
@@ -24,10 +24,9 @@
  },
  "summary": {
   "sessions_live": 52,
-  "archived_listed": 19,
-  "reported_cost_usd_total": 2521.29,
+  "archived_listed": 21,
+  "reported_cost_usd_total": 2511.79,
   "handover_due": [
-   "cl-6.maestro@dinis",
    "cl-6.conductor@PrompTugal",
    "cl-6.security@dinis",
    "cl-6.reviewer@PrompTugal",
@@ -40,7 +39,6 @@
    "cl-6.places@PrompTugal"
   ],
   "idle_with_needs_action": [
-   "cl-6.maestro@dinis",
    "cl-6.conductor@PrompTugal",
    "cl-6.data.london@PrompTugal",
    "cl-6.decisions@dinis",
@@ -58,11 +56,21 @@
    "cl-6.events@PrompTugal",
    "cl-6.civic@PrompTugal",
    "cl-6.travel@PrompTugal",
-   "cl-6.data@PrompTugal",
    "cl-6.journalist@PrompTugal",
    "cl-6.librarian@dinis"
   ],
-  "wake_into_archived": [],
+  "wake_into_archived": [
+   {
+    "wake": "cl-6.abp wake trig_01MzAd3PsDG8FtCVSxpCyCHT (daily 10:37)",
+    "session": "session_016CrbJLnbr219cU3eVRGxBW",
+    "note": "archived 3 Dec 10:53; successor is the abp session created 3 Dec 10:50"
+   },
+   {
+    "wake": "cl-6.homepage wake trig_01DhEHhLtSEtLYVQKq9Jt2bf (09:17 and 17:17)",
+    "session": "session_016CrbJM1xWxWXnkkA9v8wL5",
+    "note": "archived 3 Dec 10:54; successor session_016CrbJLfLJ3ki1qjwkD7KFR carries the work"
+   }
+  ],
   "live_without_wake": [
    "cl-6.conductor@PrompTugal",
    "cl-6.conductor@CBR",
@@ -92,18 +100,15 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 621026,
-   "context_pct": 62.1,
-   "reported_cost_usd": 48.56,
+   "context_used": 365482,
+   "context_pct": 36.5,
+   "reported_cost_usd": 12.16,
    "status": "IDLE",
-   "last_activity": "10:37",
-   "context_read": "11:25 (2 Dec)",
-   "needs_action": "Verdict on homepage design round 5.3; live showreel draft or a fixed copy; approvals on the briefing page",
+   "last_activity": "11:20",
+   "context_read": "11:25 (3 Dec)",
+   "needs_action": "",
    "wake": "36 * * * * (UTC, hourly)",
-   "flags": [
-    "handover due (past 50% of the window)",
-    "waiting on a person with a needs_action"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.observability@dinis",
@@ -892,17 +897,15 @@
    "model": "sonnet",
    "environment": "E1",
    "repos_attached": 2,
-   "context_used": 112095,
-   "context_pct": 11.2,
-   "reported_cost_usd": 164.77,
+   "context_used": 418389,
+   "context_pct": 41.8,
+   "reported_cost_usd": 191.67,
    "status": "IDLE",
-   "last_activity": "07:18",
-   "context_read": "11:25 (2 Dec)",
-   "needs_action": "Grant www.youtube.com access for video sources; rule on vaults/ and discovery/; clear the dev-gate prerequisites",
+   "last_activity": "11:20",
+   "context_read": "11:25 (3 Dec)",
+   "needs_action": "",
    "wake": "3 7,18 * * * (Europe/Lisbon)",
-   "flags": [
-    "waiting on a person with a needs_action"
-   ]
+   "flags": []
   },
   {
    "name": "cl-6.abp@PrompTugal",
@@ -1068,6 +1071,16 @@
    "name": "cl-6.conductor@sgit (archived)",
    "id": "session_016CrbJJApzXjpoWrGMpA4u9",
    "wake_note": "archived; no wake found"
+  },
+  {
+   "name": "cl-6.abp wake trig_01MzAd3PsDG8FtCVSxpCyCHT (daily 10:37) (archived)",
+   "id": "session_016CrbJLnbr219cU3eVRGxBW",
+   "wake_note": "archived 3 Dec 10:53; successor is the abp session created 3 Dec 10:50"
+  },
+  {
+   "name": "cl-6.homepage wake trig_01DhEHhLtSEtLYVQKq9Jt2bf (09:17 and 17:17) (archived)",
+   "id": "session_016CrbJM1xWxWXnkkA9v8wL5",
+   "wake_note": "archived 3 Dec 10:54; successor session_016CrbJLfLJ3ki1qjwkD7KFR carries the work"
   }
  ]
 }

@@ -391,6 +391,21 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 3 Dec 11:23 wake (real-time mode) ----
+WAKE_ARCH = [("cl-6.abp wake trig_01MzAd3PsDG8FtCVSxpCyCHT (daily 10:37)","session_016CrbJLnbr219cU3eVRGxBW","archived 3 Dec 10:53; successor is the abp session created 3 Dec 10:50"),
+ ("cl-6.homepage wake trig_01DhEHhLtSEtLYVQKq9Jt2bf (09:17 and 17:17)","session_016CrbJM1xWxWXnkkA9v8wL5","archived 3 Dec 10:54; successor session_016CrbJLfLJ3ki1qjwkD7KFR carries the work")]
+for _a in WAKE_ARCH: ARCHIVED.append((_a[0]+" (archived)",_a[1],_a[2]))
+ROT_NOTE = "Real-time mode (maestro, 2 Dec 13:05, awaiting Dinis's confirmation in its own record): few wakes remain, and about 40 sessions created in the 1 to 3 Dec rotations are not yet in this view, so their context and cost are not shown. Two enabled wakes point at archived sessions (abp and homepage, see the archived list)."
+GET10 = {"cl-6.maestro@dinis":(365482,12.16,"IDLE",""),"cl-6.data@PrompTugal":(418389,191.67,"IDLE","")}
+TIME10 = {"cl-6.maestro@dinis":"11:20","cl-6.data@PrompTugal":"11:20"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET10: t[5],t[6],t[7],t[9]=GET10[n]; RD[n]="11:25 (3 Dec)"
+    if n in TIME10: t[8]=TIME10[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -411,7 +426,7 @@ summary = dict(
     handover_due=fl("handover due"), near_half=fl("near 50%"), near_compaction=fl("within 10%"),
     more_repos_than_expected=fl(f"{max(r['repos_attached'] for r in rows)} repositories"),
     idle_with_needs_action=[r["name"] for r in rows if r["needs_action"] and r["status"] in ("IDLE", "REQUIRES_ACTION")],
-    wake_into_archived=[], live_without_wake=[r["name"] for r in rows if r["wake"].startswith("none")],
+    wake_into_archived=[dict(wake=a[0],session=a[1],note=a[2]) for a in WAKE_ARCH], live_without_wake=[r["name"] for r in rows if r["wake"].startswith("none")],
 )
 out = dict(agent="cl-6.observability@dinis", as_of=AS_OF, window_tokens=WINDOW,
            method="list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
@@ -451,6 +466,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME10: return "2026-12-03"
     if n in TIME9: return "2026-12-02"
     if n in TIME8: return "2026-12-01" if n not in ("cl-6.translator@PrompTugal",) else "2026-11-30"
     if n in TIME7 or n in TIME6: return "2026-11-29"
@@ -531,7 +547,7 @@ tr.hot{background:var(--hot)}tr.warn{background:var(--warn)}.skip{position:absol
 <li><strong>Close to 50% (45 to 50%):</strong> """ + e(", ".join(summary["near_half"]) or "none") + """.</li>
 <li><strong>Within 10% of the auto-compaction threshold (784,000 tokens):</strong> """ + e(", ".join(summary["near_compaction"]) or "none") + """.</li>
 <li><strong>More repositories than the rest:</strong> """ + e(", ".join(summary["more_repos_than_expected"]) or "none") + """. Its grant is not readable from here, so this is a count, not a breach.</li>
-<li><strong>A wake firing into an archived session:</strong> none found. The old maestro's hourly wake is disabled.</li>
+<li><strong>A wake firing into an archived session:</strong> two found on 3 Dec at 11:25 (abp and homepage, listed under archived sessions).</li>
 <li><strong>Idle or blocked with a needs_action:</strong> """ + str(len(summary["idle_with_needs_action"])) + """ sessions: """ + e(", ".join(summary["idle_with_needs_action"])) + """.</li>
 <li><strong>Live with no wake found:</strong> """ + str(len(summary["live_without_wake"])) + """ sessions (the table says which).</li>
 </ul>

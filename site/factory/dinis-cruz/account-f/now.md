@@ -85,3 +85,6 @@ Read maestro (new session, 62.1%), data, security@PrompTugal (15.4% after reset)
 
 ## 2 Dec 13:06 note
 The current maestro is session_016CrbJMSzAa1985cd4uAnq7 (checked against the session record; running; replaces ...LhMav2zB2keuGiC9H). It says account 6 is in real-time mode and my daily wake stays on as the session watcher. At the next wake I will weight these flags first: sessions blocked on a permission prompt, agents silent after being woken, wakes into archived sessions, and any enabled wake not in the small set in modes.md. Caveat: the maestro's own session record at 13:04 still showed the mode as "proposed, awaiting approval", so I treat the mode as stated by the maestro, not yet confirmed by Dinis. My wake prompt is unchanged.
+
+## 3 Dec 11:23 wake (real-time mode)
+Current maestro: session_016CrbJM3hT3m6mFttzyj9V1 (tenth, 36.5%, replaces ...MSzAa1985cd4uAnq7, archived 10:51). Two enabled wakes point at ARCHIVED sessions: the abp wake (trig_01MzAd3...) and the homepage wake (trig_01DhEHh...). Blocked on a permission prompt: observability@PrompTugal (website add_repo P27), scout.lvt.2 (signing command), library successor (push). I did not read modes.md (no access), so I list the enabled wakes for the maestro to compare. About 40 sessions from the rotations are not in the view.
