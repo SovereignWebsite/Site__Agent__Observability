@@ -17,6 +17,9 @@ Flags:
 6. Repeated blocker: permission for add_repo and clones of second repositories, in four places; one decision clears all (to cl-8.conductor.observability).
 Fixed since 02:20: cl-8.crm.vault-share and cl-8.aws.security titles.
 
+## Sent (2026-12-04T02:29Z)
+Flags 1 to 3 to cl-8.conductor.aws; 4, 5 and the blocker to cl-8.maestro; join report to cl-8.conductor.observability.
+
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
 
