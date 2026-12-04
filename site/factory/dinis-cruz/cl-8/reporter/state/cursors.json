@@ -1,14 +1,95 @@
 {
  "about": "Per-session list_events cursors (kinds user, result). next_after: pass as after_id to read only new events. backfill_before: older events not yet read (pass as before_id). Sessions not listed have not been read yet.",
- "updated": "2026-12-04T14:01:03Z",
+ "updated": "2026-12-04T14:31:00Z",
  "sessions": {
-  "session_015gaHdd8cYVGbL6zq3HK43A": {"agent": "cl-8.maestro@dinis gen 7", "next_after": "5bb0c87d-44e9-475a-ad0d-1b83a108a9d6", "backfill_before": null},
-  "session_015gaHdd9iXPgri233uMHsqM": {"agent": "cl-8.maestro@dinis gen 6", "next_after": "ade7d410-2fb5-4d46-b77e-eecab2d5ccd9", "backfill_before": "018d7c6b-0859-4c5a-991a-583f0ee5a684"},
-  "session_015gaHdajt19RHTLMM7xYs4X": {"agent": "cl-8.maestro@dinis gen 5", "next_after": "dd5d27a7-5362-468c-b9a5-5950b125d499", "backfill_before": "21675793-bf56-47fe-a8d1-69da4ac270f4"},
-  "session_015gaHddHcnE8uWGmc7GcNug": {"agent": "cl-8.maestro@dinis gen 4", "next_after": "75218a2b-b6d9-4d3c-8c6d-e16a0b414e1e", "backfill_before": "38b14a13-20f9-4096-920f-2a8dccde6252"},
-  "session_015gaHdc5WjbPFDfv3Y5PQNZ": {"agent": "cl-8.maestro@dinis gen 3", "next_after": "92ed3bee-5737-4f3b-9ea5-6f446da5210b", "backfill_before": "8e1470d5-0d37-4998-abac-3578253ecd56"},
-  "session_015gaHddPegBXAZddY4eDGfx": {"agent": "cl-8.maestro@dinis gen 2", "next_after": "82c43892-930a-4e24-835b-6e53ace737d9", "backfill_before": "af477882-5ea8-469e-999b-19413c5718ef"},
-  "session_015gaHdcBLUVvLxR1NVuC3P6": {"agent": "cl-8.maestro@dinis gen 1", "next_after": "f4de6f58-a7e5-47c1-993b-d0602ac80995", "backfill_before": "59fc72f3-b6c7-46a9-9e1a-aba2302c93d2"}
+  "session_015gaHdd8cYVGbL6zq3HK43A": {
+   "agent": "cl-8.maestro@dinis gen 7",
+   "next_after": "4f3db98d-1bd3-44c8-a7a8-f507534a9024",
+   "backfill_before": null
+  },
+  "session_015gaHdd9iXPgri233uMHsqM": {
+   "agent": "cl-8.maestro@dinis gen 6",
+   "next_after": "ade7d410-2fb5-4d46-b77e-eecab2d5ccd9",
+   "backfill_before": "018d7c6b-0859-4c5a-991a-583f0ee5a684"
+  },
+  "session_015gaHdajt19RHTLMM7xYs4X": {
+   "agent": "cl-8.maestro@dinis gen 5",
+   "next_after": "dd5d27a7-5362-468c-b9a5-5950b125d499",
+   "backfill_before": "21675793-bf56-47fe-a8d1-69da4ac270f4"
+  },
+  "session_015gaHddHcnE8uWGmc7GcNug": {
+   "agent": "cl-8.maestro@dinis gen 4",
+   "next_after": "75218a2b-b6d9-4d3c-8c6d-e16a0b414e1e",
+   "backfill_before": "38b14a13-20f9-4096-920f-2a8dccde6252"
+  },
+  "session_015gaHdc5WjbPFDfv3Y5PQNZ": {
+   "agent": "cl-8.maestro@dinis gen 3",
+   "next_after": "92ed3bee-5737-4f3b-9ea5-6f446da5210b",
+   "backfill_before": "8e1470d5-0d37-4998-abac-3578253ecd56"
+  },
+  "session_015gaHddPegBXAZddY4eDGfx": {
+   "agent": "cl-8.maestro@dinis gen 2",
+   "next_after": "82c43892-930a-4e24-835b-6e53ace737d9",
+   "backfill_before": "af477882-5ea8-469e-999b-19413c5718ef"
+  },
+  "session_015gaHdcBLUVvLxR1NVuC3P6": {
+   "agent": "cl-8.maestro@dinis gen 1",
+   "next_after": "f4de6f58-a7e5-47c1-993b-d0602ac80995",
+   "backfill_before": "59fc72f3-b6c7-46a9-9e1a-aba2302c93d2"
+  },
+  "session_015gaHdcCVfyg5FyA6KZPGQ7": {
+   "agent": "cl-8.observability.conductor@dinis",
+   "next_after": "2f6b58b1-226b-40fc-bf15-d027c412d5ee",
+   "backfill_before": "81f3aaa1-bffe-45da-88ad-4eb8d56ee495"
+  },
+  "session_015gaHddaUYgr8jqKsQ7Qm1z": {
+   "agent": "cl-8.aws.conductor@dinis",
+   "next_after": "77706e67-e449-46a6-8435-388e27151bb0",
+   "backfill_before": "32bba374-b487-4461-91d9-757c8213f910"
+  },
+  "session_015gaHddctQDa6Tg9c1aVreK": {
+   "agent": "cl-8.account.conductor@dinis",
+   "next_after": "4d11526f-2209-498b-9d1e-aead18df9059",
+   "backfill_before": "ea162b0a-0423-4e16-9273-66f5aaf42741"
+  },
+  "session_015gaHdbTvr2EMXtmrerPnpw": {
+   "agent": "cl-8.crm.conductor@dinis",
+   "next_after": "6ca2eeeb-8a86-4e07-8200-910125392597",
+   "backfill_before": "d47c0504-65c8-42bd-9f73-7fcf049f90e5"
+  },
+  "session_015gaHdehBtWCnuykqLcSiot": {
+   "agent": "cl-8.send.conductor@dinis",
+   "next_after": "45c044ea-5338-4a4e-997e-c73fec461cfe",
+   "backfill_before": "6be872f3-ff09-48c2-98f2-235c956d1f17"
+  },
+  "session_015gaHda2gXZVF5MnamQUQdb": {
+   "agent": "cl-8.services.conductor@dinis",
+   "next_after": "f33b6f98-ee1a-47bf-be2e-fd1f3a096424",
+   "backfill_before": "27b199d0-6414-482f-95c5-e54d697868a9"
+  },
+  "session_015gaHddX1h3d1SezUCzvd98": {
+   "agent": "cl-8.padel.conductor@dinis",
+   "next_after": "11965fcf-8021-4959-aa74-baa3c5eb41b5",
+   "backfill_before": "2fd118cc-f8f0-4711-a846-452c355438ba"
+  },
+  "session_015gaHdb97zuJAz9EFRaiFqT": {
+   "agent": "cl-8.decisions@dinis",
+   "next_after": "183f3058-eb7f-4092-8aa8-82a1296f992e",
+   "backfill_before": "3045ea9a-5145-4287-bd8c-a93964eafd75"
+  },
+  "session_015gaHddtDeh6DyGY2xuXJ6p": {
+   "agent": "cl-8.security@dinis",
+   "next_after": "7d48d43d-5072-47aa-9f24-d051d80144b6",
+   "backfill_before": "fd2adcb8-33c5-4678-8e83-a454a0df033b"
+  },
+  "session_015gaHdcsLHCH4yFsxKTpVfd": {
+   "agent": "cl-8.factory@dinis",
+   "next_after": "01450dfe-1d0b-4bde-a384-a28bc87d24a7",
+   "backfill_before": "df6397a6-9bf1-462f-9c56-3c5f9302b546"
+  }
  },
- "list_sessions": {"newest_seen": "session_015gaHdcCVfyg5FyA6KZPGQ7", "count": 116}
+ "list_sessions": {
+  "newest_seen": "session_015gaHdbqj1wc2TQpTRMjUJG",
+  "count": 119
+ }
 }

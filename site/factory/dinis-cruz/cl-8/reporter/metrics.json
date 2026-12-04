@@ -1,12 +1,12 @@
 {
  "account": "cl-8",
- "generated": "2026-12-04T14:01:03Z",
+ "generated": "2026-12-04T14:31:00Z",
  "window": {
   "from": "2026-12-03T14:35:06Z",
-  "to": "2026-12-04T14:01:03Z"
+  "to": "2026-12-04T14:31:00Z"
  },
  "sessions": {
-  "total": 116,
+  "total": 119,
   "by_status": {
    "running": 9,
    "archived": 73,
@@ -18,7 +18,8 @@
    "blocked": 6,
    "completed": 22,
    "review_ready": 6
-  }
+  },
+  "new_since_run_1": 3
  },
  "agents": {
   "roles": 40,
@@ -75,11 +76,24 @@
    "g4": 6.76,
    "g5": 10.64,
    "g6": 9.49,
-   "g7": 4.9
+   "g7": 8.19
   },
-  "maestro_g7_note": "still running; 4.90 at its result 38d28729 (13:58:25Z)",
-  "maestro_total": 139.66,
-  "other_sessions": "not read this run"
+  "maestro_g7_note": "still running; 8.19 at its result a9de9d72 (14:29:03Z)",
+  "maestro_total": 142.95,
+  "other_sessions": "not read yet",
+  "live_cells": {
+   "cl-8.observability.conductor@dinis": 6.47,
+   "cl-8.aws.conductor@dinis": 2.17,
+   "cl-8.account.conductor@dinis": 2.87,
+   "cl-8.crm.conductor@dinis": 2.86,
+   "cl-8.send.conductor@dinis": 3.96,
+   "cl-8.services.conductor@dinis": 22.76,
+   "cl-8.padel.conductor@dinis": 6.56,
+   "cl-8.decisions@dinis": 8.81,
+   "cl-8.security@dinis": 6.66,
+   "cl-8.factory@dinis": 4.94
+  },
+  "live_cells_total": 68.06
  },
  "tokens": {
   "context_usage": "not sampled this run; hand-over points read from the maestro line: gen 2 about 603k, gen 4 about 241k, gen 5 about 235k, gen 6 about 255k"
@@ -91,29 +105,34 @@
    91,
    110,
    37,
-   47
+   47,
+   23,
+   127
   ],
   "median": 51.0,
-  "max": 110,
-  "scope": "Dinis's messages typed in the maestro line"
+  "max": 127,
+  "scope": "Dinis's messages in the maestro line (runs 1 and 2) and in cl-8.factory gen 4 (run 2)"
  },
  "open": {
-  "questions": 1,
-  "blockers": 12,
-  "waiting_on_dinis": 13
+  "questions": 5,
+  "blockers": 16,
+  "other": 6,
+  "waiting_on_dinis": 23,
+  "total": 27
  },
  "records": {
-  "total": 32,
+  "total": 105,
   "by_kind": {
-   "message": 3,
-   "handover": 6,
-   "question": 3,
-   "action": 6,
-   "error": 1,
-   "decision": 1,
-   "blocker": 12
+   "message": 17,
+   "handover": 18,
+   "question": 10,
+   "action": 38,
+   "error": 2,
+   "blocker": 17,
+   "decision": 3
   },
-  "by_human": 6
+  "by_human": 9,
+  "run_2_added": 73
  },
- "scope": "Run 1: session records for all 116 cl-8 sessions (list_sessions); events (user, result) for the cl-8.maestro line only: gen 7 read in full, gens 1 to 6 newest page each. Other sessions start from a cursor next run."
+ "scope": "Run 1: all 116 sessions (list_sessions), maestro line events. Run 2: maestro line forward from cursors (53 new events, gen 7 only); newest page of 10 live conductor and control sessions (277 events, older pages not yet read)."
 }

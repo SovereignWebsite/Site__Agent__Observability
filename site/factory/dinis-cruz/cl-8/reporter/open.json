@@ -1,6 +1,6 @@
 {
  "account": "cl-8",
- "generated": "2026-12-04T14:01:03Z",
+ "generated": "2026-12-04T14:31:00Z",
  "open": [
   {
    "id": "2026-12-04T13:53:43Z/session_015gaHdd8cYVGbL6zq3HK43A/1414691d-6c25-4a12-8e6b-659337b0bd42",
@@ -23,28 +23,8 @@
    "tags": [
     "aws",
     "send"
-   ]
-  },
-  {
-   "id": "2026-12-04T14:01:03Z/session_015gaHdcsLHCH4yFsxKTpVfd",
-   "ts": "2026-12-04T14:01:03Z",
-   "account": "cl-8",
-   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
-   "agent": "cl-8.factory@dinis",
-   "kind": "blocker",
-   "summary": "Waits on Dinis's push line for SovereignWebsite__IaC and his yes to F-CL8-8, typed in its own session",
-   "from": "cl-8.factory",
-   "to": "dinis",
-   "by_human": false,
-   "refs": {
-    "source": "list_sessions post-turn summary"
-   },
-   "status": "open",
-   "needs": "dinis",
-   "tags": [
-    "factory",
-    "iac"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHddctQDa6Tg9c1aVreK",
@@ -65,7 +45,8 @@
    "tags": [
     "account",
     "factory"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdehBtWCnuykqLcSiot",
@@ -86,7 +67,8 @@
    "tags": [
     "send",
     "security"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdbDbNq5RRXHXWdxpia",
@@ -107,7 +89,8 @@
    "tags": [
     "aws",
     "iam"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHda2gXZVF5MnamQUQdb",
@@ -127,7 +110,8 @@
    "needs": "dinis",
    "tags": [
     "services"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdbTqdgV6sq1RxKXA89",
@@ -147,7 +131,8 @@
    "needs": "dinis",
    "tags": [
     "services"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdb2Xcny12F5bHcfvXy",
@@ -167,7 +152,8 @@
    "needs": "dinis",
    "tags": [
     "services"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdcQvo9TB5PPeDBnKDE",
@@ -187,7 +173,8 @@
    "needs": "dinis",
    "tags": [
     "tools"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHddWJGpefSjq2FFMHqq",
@@ -207,7 +194,8 @@
    "needs": "dinis",
    "tags": [
     "padel"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHddQQZa2daokF7mCxqM",
@@ -227,7 +215,8 @@
    "needs": "dinis",
    "tags": [
     "padel"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdd9h2iufrhN1YdnAhJ",
@@ -247,7 +236,8 @@
    "needs": "dinis",
    "tags": [
     "padel"
-   ]
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
   },
   {
    "id": "2026-12-04T14:01:03Z/session_015gaHdejUZiaiKzifsJo8gc",
@@ -267,6 +257,360 @@
    "needs": "dinis",
    "tags": [
     "padel"
+   ],
+   "note": "carried from run 1, not rechecked in run 2"
+  },
+  {
+   "id": "2026-12-04T13:59:33Z/session_015gaHdd8cYVGbL6zq3HK43A/78b334eb-a695-4e1d-8a21-e7c65f661c7b",
+   "ts": "2026-12-04T13:59:33Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Maestro warned that its session is at lineage depth 6 of a limit of 8, so the maestro line may soon be unable to start successors.",
+   "from": "cl-8.maestro@dinis",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "78b334eb-a695-4e1d-8a21-e7c65f661c7b",
+    "commit": "74c0c19"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "lineage-depth",
+    "recycle",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:00:15Z/session_015gaHdd8cYVGbL6zq3HK43A/81b9d5c0-3785-484b-8845-eeef7201d810",
+   "ts": "2026-12-04T14:00:15Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro asked Dinis to either start a fresh root maestro himself (recommended) or change the parent-starts rule, after cl-8.decisions could not solve the depth problem.",
+   "from": "cl-8.maestro@dinis",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "81b9d5c0-3785-484b-8845-eeef7201d810",
+    "commit": "ed3f84d",
+    "record": "maestro-lineage-depth"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "lineage-depth",
+    "parent-starts",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:03:51Z/session_015gaHdd8cYVGbL6zq3HK43A/2c755233-20fe-46bd-89fa-35c6cd70a293",
+   "ts": "2026-12-04T14:03:51Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro passed on a yes or no question from cl-8.decisions on two reviewed but unapplied AWS designs, a scoped DNS role and four Send Lambda roles.",
+   "from": "cl-8.maestro@dinis",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "2c755233-20fe-46bd-89fa-35c6cd70a293",
+    "commit": "622d246",
+    "record": "aws-iam-designs"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "aws",
+    "iam",
+    "security",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:29:03Z/session_015gaHdd8cYVGbL6zq3HK43A/a9de9d72-05eb-43ad-a374-bdabc90168fb",
+   "ts": "2026-12-04T14:29:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro asked Dinis to choose between per-generation signing names (recommended, its current fix) or one fixed name with the key swapped each generation.",
+   "from": "cl-8.maestro@dinis",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a9de9d72-05eb-43ad-a374-bdabc90168fb",
+    "commit": "72ae29a"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "ci",
+    "signers",
+    "keys",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:00:57Z/session_015gaHddaUYgr8jqKsQ7Qm1z/d598647b-edc6-4ea5-842a-4f6fe0faef11",
+   "ts": "2026-12-04T14:00:57Z",
+   "account": "cl-8",
+   "session": "session_015gaHddaUYgr8jqKsQ7Qm1z",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "blocker",
+   "summary": "cl-8.aws.lambda gen 4 is design only and waits on five Dinis answers about api.send.sgit.ai, queued with cl-8.decisions.",
+   "from": "cl-8.aws.conductor",
+   "to": "cl-8.aws.conductor",
+   "by_human": false,
+   "refs": {
+    "event": "d598647b-edc6-4ea5-842a-4f6fe0faef11",
+    "commit": "1d15bdb"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "send",
+    "lambda",
+    "waiting",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:03:19Z/session_015gaHddaUYgr8jqKsQ7Qm1z/04a7974d-f6fe-4038-853d-e955fd9c382d",
+   "ts": "2026-12-04T14:03:19Z",
+   "account": "cl-8",
+   "session": "session_015gaHddaUYgr8jqKsQ7Qm1z",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "action",
+   "summary": "Sent the iam permission-set designs F1 and S1, which passed security final review, to cl-8.decisions for Dinis.",
+   "from": "cl-8.aws.conductor",
+   "to": "cl-8.decisions",
+   "by_human": false,
+   "refs": {
+    "event": "04a7974d-f6fe-4038-853d-e955fd9c382d",
+    "commit": "5581a94"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "iam",
+    "design",
+    "security-review",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:03:49Z/session_015gaHddaUYgr8jqKsQ7Qm1z/77706e67-e449-46a6-8435-388e27151bb0",
+   "ts": "2026-12-04T14:03:49Z",
+   "account": "cl-8",
+   "session": "session_015gaHddaUYgr8jqKsQ7Qm1z",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "message",
+   "summary": "cl-8.decisions logged F1 and S1 as one question for Dinis, aws-iam-designs, in f0dc135.",
+   "from": "cl-8.decisions",
+   "to": "cl-8.aws.conductor",
+   "by_human": false,
+   "refs": {
+    "event": "77706e67-e449-46a6-8435-388e27151bb0",
+    "commit": "f0dc135"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "decisions",
+    "iam",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:53:48Z/session_015gaHdehBtWCnuykqLcSiot/ec23b771-31f6-42c3-b230-b98cf2eefb8a",
+   "ts": "2026-12-04T13:53:48Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "question",
+   "summary": "Sent two questions for Dinis on the api.send.sgit.ai layout and admin authentication to cl-8.decisions.",
+   "from": "cl-8.send.conductor",
+   "to": "cl-8.decisions",
+   "by_human": false,
+   "refs": {
+    "event": "ec23b771-31f6-42c3-b230-b98cf2eefb8a"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "send",
+    "question",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:54:17Z/session_015gaHdehBtWCnuykqLcSiot/66452dec-7919-4bb0-9cea-6d198e10a044",
+   "ts": "2026-12-04T13:54:17Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "message",
+   "summary": "cl-8.decisions merged the two questions into the existing send-api-host-way item (b0a033b).",
+   "from": "cl-8.decisions",
+   "to": "cl-8.send.conductor",
+   "by_human": false,
+   "refs": {
+    "event": "66452dec-7919-4bb0-9cea-6d198e10a044",
+    "commit": "b0a033b"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "decisions",
+    "send",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:55:58Z/session_015gaHdehBtWCnuykqLcSiot/d3ebde22-1edf-46d5-8b94-33f8898bcdc1",
+   "ts": "2026-12-04T13:55:58Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "action",
+   "summary": "Added security finding C1 to the send.sgit.ai release plan, pushed as 60a1fb3.",
+   "from": "cl-8.send.conductor",
+   "to": "cl-8.send.conductor",
+   "by_human": false,
+   "refs": {
+    "event": "d3ebde22-1edf-46d5-8b94-33f8898bcdc1",
+    "commit": "60a1fb3"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "security-finding",
+    "C1",
+    "send",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:58:44Z/session_015gaHdehBtWCnuykqLcSiot/af5957ab-7d57-4c76-8241-89bce7b7ef96",
+   "ts": "2026-12-04T13:58:44Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "action",
+   "summary": "Added second-round security findings C7 and C8 to the release plan, pushed as b7ba953.",
+   "from": "cl-8.send.conductor",
+   "to": "cl-8.send.conductor",
+   "by_human": false,
+   "refs": {
+    "event": "af5957ab-7d57-4c76-8241-89bce7b7ef96",
+    "commit": "b7ba953"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "security-finding",
+    "C7",
+    "C8",
+    "send",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:24:59Z/session_015gaHda2gXZVF5MnamQUQdb/0e249c11-3488-4484-aff4-c2a212d5a288",
+   "ts": "2026-12-04T13:24:59Z",
+   "account": "cl-8",
+   "session": "session_015gaHda2gXZVF5MnamQUQdb",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "action",
+   "summary": "Reported the service-factories briefing F-0003 ready for Dinis sign-off in Site__Factory on dev (cde7ba4).",
+   "from": "cl-8.services.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "0e249c11-3488-4484-aff4-c2a212d5a288",
+    "commit": "cde7ba4"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "F-0003",
+    "briefing",
+    "sign-off",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:50:41Z/session_015gaHda2gXZVF5MnamQUQdb/9a54f4a7-cfdc-4c3f-9d78-01c17113b1f3",
+   "ts": "2026-12-04T13:50:41Z",
+   "account": "cl-8",
+   "session": "session_015gaHda2gXZVF5MnamQUQdb",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Site__Factory is public but the site is not live until Pages is turned on in the repository settings.",
+   "from": "cl-8.services.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "9a54f4a7-cfdc-4c3f-9d78-01c17113b1f3"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "pages",
+    "deploy",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:24:39Z/session_015gaHdcsLHCH4yFsxKTpVfd/8dc42e8c-4851-4aee-a973-e5d8ce588f21",
+   "ts": "2026-12-04T14:24:39Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "kind": "blocker",
+   "summary": "The IaC push is attached on dev, but its commits still fail the IaC signature check until cl-8.decisions item 11 is done",
+   "from": "cl-8.factory",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "8dc42e8c-4851-4aee-a973-e5d8ce588f21",
+    "commit": "ff70d3d"
+   },
+   "status": "open",
+   "needs": "cl-8.maestro",
+   "tags": [
+    "iac",
+    "key",
+    "signers",
+    "run-2"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:24:58Z/session_015gaHdcsLHCH4yFsxKTpVfd/c497f6e1-6d18-441b-910a-608bfcbcddac",
+   "ts": "2026-12-04T14:24:58Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "kind": "blocker",
+   "summary": "Retiring the gen 1 key in IaC keys (item 11) waits on the IaC keeper, and security finding F-CL8-8 stays open.",
+   "from": "cl-8.factory",
+   "to": "cl-8.factory",
+   "by_human": false,
+   "refs": {
+    "event": "c497f6e1-6d18-441b-910a-608bfcbcddac"
+   },
+   "status": "open",
+   "needs": "cl-8.maestro",
+   "tags": [
+    "iac",
+    "F-CL8-8",
+    "run-2"
    ]
   }
  ]

@@ -10,4 +10,4 @@ The after-the-fact trail for account cl-8 ("a reporter is just reporting what ha
 
 Conditions (record cl-8-reporter; changing any needs Dinis's word): this area only, no new repository; public output carries only agents, kinds, counts, commit and event references and summaries to the public rules (no private person, no prospect, no vault path, no secret); no full text kept (no vault yet); cl-8.security reviews the first report before push and anything public waits for Dinis's review; cl-8.observability stays the state sweeper and we link each other; read only, never instruct anyone, no tracking of people.
 
-Agent names that carry a private person's name are written as "a padel site keeper (name withheld)".
+Names: only the padel coaches named in agents' files may be named (record padel-coaches-named-consent, Dinis's words at event 0826d866; it covers coaches only). Everyone else is a role, for example "a padel site keeper (name withheld)". Runs so far still withhold coaches' names too.
