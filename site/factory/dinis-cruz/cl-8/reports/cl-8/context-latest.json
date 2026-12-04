@@ -1,219 +1,339 @@
 {
  "schema": "cl-8.observability.context/1",
- "at": "2026-12-04T04:17Z",
- "agent": "cl-8.observability@dinis (gen 2)",
- "session": "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL",
+ "at": "2026-12-04T11:41Z",
+ "agent": "cl-8.observability@dinis (gen 3)",
+ "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
  "basis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/062a395/site/factory/dinis-cruz/cl-8/records/2026-12-04__no-auto-compaction.json",
- "source": "list_sessions (mine, limit 100) and get_session for every non-archived cl-8 session, read 04:16Z to 04:17Z; no transcripts read",
- "window": "every session read reports context_usage.max_tokens 1000000",
- "over_300k": [
+ "source": "list_sessions (mine, limit 100, 2 pages, 84 sessions, all titled cl-8) and get_session for all 34 non-archived cl-8 sessions, read 11:39Z to 11:41Z; no transcripts read",
+ "window": "every session read reports context_usage.max_tokens 1000000; get_session also shows autocompact_state enabled and enforced, threshold 784000, on every session except this one",
+ "over_300k": [],
+ "between_250k_and_300k": [
   {
-   "agent": "cl-8.crm.vault-share",
-   "session": "session_015gaHaHP4ie9ZFmFvBAP2Y",
-   "status": "RUNNING",
-   "used_tokens": 761084
-  },
-  {
-   "agent": "cl-8.conductor.crm gen 1",
-   "session": "session_015gaHcZVV6eJMcbsqMd5rM",
+   "agent": "cl-8.observability gen 2 (handed over)",
+   "session": "session_015gaHdbP9rfSFXgowmjerfL",
    "status": "IDLE",
-   "used_tokens": 751666
+   "status_bucket": "completed",
+   "used_tokens": 281042,
+   "title": "🟢 💤 ♻️ 🔭 cl-8.observability@dinis (gen 2), now gen 3"
   },
   {
-   "agent": "cl-8.factory",
-   "session": "session_015gaHdopy7Uj8n2ps4xuff",
+   "agent": "cl-8.crm.vault-share gen 2",
+   "session": "session_015gaHdcwVZYmcsy91Rk6Dop",
    "status": "IDLE",
-   "used_tokens": 603480
+   "status_bucket": "completed",
+   "used_tokens": 277154,
+   "title": "🟢 💤 🛠️ cl-8.crm.vault-share@dinis (gen 2)"
   },
   {
-   "agent": "cl-8.aws.lambda",
-   "session": "session_015gaHdsKKyg5jsbpfZCg1s",
+   "agent": "cl-8.aws.lambda gen 2",
+   "session": "session_015gaHdaXuvjWwSSnuJj5bG6",
    "status": "IDLE",
-   "used_tokens": 589640
-  },
-  {
-   "agent": "cl-8.jml gen 1",
-   "session": "session_015gaHdTnU9KgfprcGnoNLs",
-   "status": "RUNNING",
-   "used_tokens": 552105
-  },
-  {
-   "agent": "cl-8.crm.keeper",
-   "session": "session_015gaHdP7RoPk3QurNh7zcG",
-   "status": "RUNNING",
-   "used_tokens": 534238
-  },
-  {
-   "agent": "cl-8.aws.security",
-   "session": "session_015gaHcUdXmn14M2QAsbqe8",
-   "status": "IDLE",
-   "used_tokens": 532970
-  },
-  {
-   "agent": "cl-8.conductor.aws gen 1",
-   "session": "session_015gaHdXbuY55ww7xDEEZis",
-   "status": "IDLE",
-   "used_tokens": 473023
-  },
-  {
-   "agent": "cl-8.strategy",
-   "session": "session_015gaHegf9H28BaMyWdBy8s",
-   "status": "IDLE",
-   "used_tokens": 469328
-  },
-  {
-   "agent": "cl-8.aws.iam (3)",
-   "session": "session_015gaHbWfJ2e3YLUoTYnbHz",
-   "status": "IDLE",
-   "used_tokens": 457273
-  },
-  {
-   "agent": "cl-8.accountant",
-   "session": "session_015gaHb5u2jLRdPWwdEs5qb",
-   "status": "IDLE",
-   "used_tokens": 449024
-  },
-  {
-   "agent": "cl-8.conductor.account gen 1",
-   "session": "session_015gaHbahPggyFfBF7gmLWZ",
-   "status": "IDLE",
-   "used_tokens": 447239
-  },
-  {
-   "agent": "cl-8.crm.email",
-   "session": "session_015gaHbb8gkq5EEmUCCKJVC",
-   "status": "IDLE",
-   "used_tokens": 441021
-  },
-  {
-   "agent": "cl-8.security",
-   "session": "session_015gaHdcx8PKamMQtxSQBJJ",
-   "status": "IDLE",
-   "used_tokens": 359488
-  },
-  {
-   "agent": "cl-8.conductor.observability gen 1",
-   "session": "session_015gaHaTBfP1hCsVzgMLbdX",
-   "status": "IDLE",
-   "used_tokens": 357643
-  },
-  {
-   "agent": "cl-8.counsel",
-   "session": "session_015gaHb9CD4BV8MNpyGauUt",
-   "status": "IDLE",
-   "used_tokens": 341174
-  },
-  {
-   "agent": "cl-8.richard.padel",
-   "session": "session_015gaHaNsTJTu8i8SdLaA4H",
-   "status": "IDLE",
-   "used_tokens": 332496
-  },
-  {
-   "agent": "cl-8.decisions gen 2",
-   "session": "session_015gaHbzyeJ1J3BfM2un89t",
-   "status": "IDLE",
-   "used_tokens": 331611
-  },
-  {
-   "agent": "cl-8.observability gen 1 (handing over)",
-   "session": "session_015gaHaHPKETBnJWtTqfZ2A",
-   "status": "RUNNING",
-   "used_tokens": 315281
+   "status_bucket": "blocked",
+   "used_tokens": 257675,
+   "title": "🟢 ⏸️ 🛠️ cl-8.aws.lambda@dinis (gen 2)"
   }
  ],
- "between_250k_and_300k": [],
  "under_250k": [
   {
-   "agent": "cl-8.conductor.tools",
-   "session": "session_015gaHdQeT7QWt6cZ5W8Lpa",
+   "agent": "cl-8.account.conductor gen 4",
+   "session": "session_015gaHdcLuCbFVF89fH5VnSP",
    "status": "IDLE",
-   "used_tokens": 242836
+   "status_bucket": "blocked",
+   "used_tokens": 241101,
+   "title": "🟢 ⏳ 🧭 cl-8.account.conductor@dinis (gen 4)"
+  },
+  {
+   "agent": "cl-8.factory gen 2",
+   "session": "session_015gaHdc359FhQu6j1UGGfvJ",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 240393,
+   "title": "🟡 💤 🏭 cl-8.factory@dinis (gen 2)"
   },
   {
    "agent": "cl-8.aws.iam (4)",
-   "session": "session_015gaHchzCrmpn4meJMJwgk",
+   "session": "session_015gaHdchzCrmpn4meJMJwgk",
    "status": "IDLE",
-   "used_tokens": 239475
+   "status_bucket": "completed",
+   "used_tokens": 239475,
+   "title": "🟢 ⏸️ 🛠️ cl-8.aws.iam@dinis (4)"
   },
   {
-   "agent": "cl-8.conductor.gmail",
-   "session": "session_015gaHePq8A4TsnZ8vE948w",
+   "agent": "cl-8.padel.oscar gen 1",
+   "session": "session_015gaHddrXwTbavVx4cHCebA",
    "status": "IDLE",
-   "used_tokens": 229830
+   "status_bucket": "completed",
+   "used_tokens": 236812,
+   "title": "🟢 💤 🎾 cl-8.padel.oscar@dinis (gen 1)"
   },
   {
-   "agent": "cl-8.conductor.observability gen 2",
-   "session": "session_015gaHe22wh7LCeAtrDpwwy",
-   "status": "RUNNING",
-   "used_tokens": 186561
+   "agent": "cl-8.padel.conductor gen 4",
+   "session": "session_015gaHdeYmtKmGjaKrq7DXeC",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 228231,
+   "title": "🟢 ▶️ 🧭 cl-8.padel.conductor@dinis (gen 4)"
   },
   {
-   "agent": "cl-8.abp",
-   "session": "session_015gaHcZxXDiojSYYZHfQcK",
+   "agent": "cl-8.maestro gen 4",
+   "session": "session_015gaHddHcnE8uWGmc7GcNug",
    "status": "IDLE",
-   "used_tokens": 185176
+   "status_bucket": "blocked",
+   "used_tokens": 224444,
+   "title": "🟡 🙋 🎼 cl-8.maestro@dinis (gen 4)"
   },
   {
-   "agent": "cl-8.crm.padel",
-   "session": "session_015gaHdwycBDMoA4tbDqXAW",
+   "agent": "cl-8.crm.keeper gen 2",
+   "session": "session_015gaHdaZyD3rVj3oZUxB9Yw",
    "status": "IDLE",
-   "used_tokens": 175204
+   "status_bucket": "completed",
+   "used_tokens": 222967,
+   "title": "🟢 ⏳ 🛠️ cl-8.crm.keeper@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.richard.padel gen 3",
+   "session": "session_015gaHdejUZiaiKzifsJo8gc",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 221930,
+   "title": "🟢 ⏳ 📬 🛠️ cl-8.richard.padel@dinis (gen 3)"
+  },
+  {
+   "agent": "cl-8.padel.dima gen 1",
+   "session": "session_015gaHda4GWque7gxxxpoPY6",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 221698,
+   "title": "🟢 💤 🎾 cl-8.padel.dima@dinis (gen 1)"
   },
   {
    "agent": "cl-8.jml gen 2",
-   "session": "session_015gaHfQEeaKzryW71D7VL",
-   "status": "RUNNING",
-   "used_tokens": 0
+   "session": "session_015gaHdefQEeaKzryW71D7VL",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 217745,
+   "title": "🟢 ▶️ 🪪 cl-8.jml@dinis (gen 2)"
   },
   {
-   "agent": "cl-8.conductor.crm gen 2",
-   "session": "session_015gaHddpBJatmvaSUYJtvHE",
-   "status": "RUNNING",
-   "used_tokens": 0
+   "agent": "cl-8.security gen 3",
+   "session": "session_015gaHda9ej7JdDUENo5DZCf",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 209179,
+   "title": "🟡 🙋 🛡️ cl-8.security@dinis (gen 3)"
   },
   {
-   "agent": "cl-8.conductor.aws gen 2",
-   "session": "session_015gaHaDUQUAkjchynTGfhK",
-   "status": "RUNNING",
-   "used_tokens": 0
+   "agent": "cl-8.crm.padel",
+   "session": "session_015gaHddwycBDMoA4tbDqXAW",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 208180,
+   "title": "🟢 💤 🛠️ cl-8.crm.padel@dinis"
   },
   {
-   "agent": "cl-8.conductor.account gen 2",
-   "session": "session_015gaHaH8gcxwjxGyHyP14L",
-   "status": "RUNNING",
-   "used_tokens": 0
+   "agent": "cl-8.abp",
+   "session": "session_015gaHdcZxXDiojSYYZHfQcK",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 204606,
+   "title": "🟢 💤 📘 cl-8.abp@dinis"
   },
   {
-   "agent": "cl-8.maestro gen 2",
-   "session": "session_015gaHdPegBXAZddY4eDGfx",
+   "agent": "cl-8.strategy gen 3",
+   "session": "session_015gaHdcDJJKCov5a4S1bRT9",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 197563,
+   "title": "🟡 🙋 📬 ♟️ cl-8.strategy@dinis (gen 3)"
+  },
+  {
+   "agent": "cl-8.accountant gen 2",
+   "session": "session_015gaHdaRJ4XWRXuEQRXoduz",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 186938,
+   "title": "🟢 💤 🧮 cl-8.accountant@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.aws.conductor gen 3",
+   "session": "session_015gaHdeQDC5PR1nZiS9cSMY",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 182991,
+   "title": "🟡 🙋 🧭 cl-8.aws.conductor@dinis (gen 3)"
+  },
+  {
+   "agent": "cl-8.decisions gen 5",
+   "session": "session_015gaHdaT2Ek6JgpXAEReWPF",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 182166,
+   "title": "🟢 ⚖️ cl-8.decisions@dinis (gen 5): item 7 closed; waiting on asks"
+  },
+  {
+   "agent": "cl-8.observability.conductor gen 4",
+   "session": "session_015gaHddsSWuW8HUvKop7ZFm",
    "status": "RUNNING",
-   "used_tokens": 0
+   "status_bucket": "working",
+   "used_tokens": 178536,
+   "title": "🟢 ▶️ 🧭 cl-8.observability.conductor@dinis (gen 4)"
+  },
+  {
+   "agent": "cl-8.gmail.conductor gen 2",
+   "session": "session_015gaHddvrdqREsYqPwNbU5g",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 174485,
+   "title": "🟢 💤 🧭 cl-8.gmail.conductor@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.crm.conductor gen 4",
+   "session": "session_015gaHdc2ZP2gJ3QKeyGGoFA",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 169976,
+   "title": "🟢 💤 🧭 cl-8.crm.conductor@dinis (gen 4)"
+  },
+  {
+   "agent": "cl-8.crm.email gen 2",
+   "session": "session_015gaHdcbLMYM8sA1PekTWrW",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 157057,
+   "title": "🟢 💤 🛠️ cl-8.crm.email@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.send.conductor gen 1",
+   "session": "session_015gaHdau1wC43cgN1Ns3JUv",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 152972,
+   "title": "🟢 ▶️ 🧭 cl-8.send.conductor@dinis (gen 1)"
+  },
+  {
+   "agent": "cl-8.tools.conductor gen 2",
+   "session": "session_015gaHdcQvo9TB5PPeDBnKDE",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 151017,
+   "title": "🟢 ⏳ 🧭 cl-8.tools.conductor@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.padel.studio gen 2",
+   "session": "session_015gaHddQQZa2daokF7mCxqM",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 149214,
+   "title": "🟢 ⏸️ 🎨 cl-8.padel.studio@dinis (gen 2): set up, waiting on Dinis's yes (coaches row, pose video)"
+  },
+  {
+   "agent": "cl-8.padel-movie.conductor gen 2",
+   "session": "session_015gaHddWJGpefSjq2FFMHqq",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 148919,
+   "title": "🟢 💤 🎬 cl-8.padel-movie.conductor@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.counsel gen 4",
+   "session": "session_015gaHdcHHexG8mZXeo28uvu",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 131598,
+   "title": "🟢 💤 📜 cl-8.counsel@dinis (gen 4)"
+  },
+  {
+   "agent": "cl-8.padel.hub gen 2",
+   "session": "session_015gaHdc7K91XkRiAPebnUUA",
+   "status": "IDLE",
+   "status_bucket": "review_ready",
+   "used_tokens": 121937,
+   "title": "🟢 💤 🌐 cl-8.padel.hub@dinis (gen 2): hub held, idle"
+  },
+  {
+   "agent": "cl-8.padel.richard-keeper gen 2",
+   "session": "session_015gaHdd9h2iufrhN1YdnAhJ",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 120953,
+   "title": "🟢 ⏳ 🛠️ cl-8.padel.richard-keeper@dinis (gen 2): set up, waiting on reseal and Dinis's answers"
+  },
+  {
+   "agent": "cl-8.aws.iam gen 5",
+   "session": "session_015gaHdaqMRPfJnq6f1ExsdB",
+   "status": "IDLE",
+   "status_bucket": "completed",
+   "used_tokens": 120932,
+   "title": "🟢 ⏸️ 🛠️ cl-8.aws.iam@dinis (gen 5)"
+  },
+  {
+   "agent": "cl-8.aws.security gen 2",
+   "session": "session_015gaHdeZ8xfepASeTCKrrg9",
+   "status": "IDLE",
+   "status_bucket": "blocked",
+   "used_tokens": 117115,
+   "title": "🟢 ⏸️ 🛡️ cl-8.aws.security@dinis (gen 2)"
+  },
+  {
+   "agent": "cl-8.observability gen 3 (this session)",
+   "session": "session_015gaHde7kUx8dp29Y2KBW6z",
+   "status": "RUNNING",
+   "status_bucket": "working",
+   "used_tokens": 108008,
+   "title": "🟣 ▶️ 🔭 cl-8.observability@dinis (gen 3)"
   }
  ],
- "archived": [
-  "session_015gaHdcBLUVvLxR1NVuC3P6 (cl-8.maestro gen 1, archived since 04:13Z sweep)",
-  "session_015gaHdcsm5cEHeD8hpajT8B (cl-8.decisions gen 1)",
-  "session_015gaHdcRUHrKxkorkTftf2W (cl-8.mail.gmail)",
-  "session_015gaHdaUWntkFBAo8h7sovE (cl-8.aws.iam (2))",
-  "session_015gaHdcGPLcxEsmA31PCVLd (cl-8.aws.iam (1))"
- ],
- "changes_since_0413Z": [
-  "cl-8.richard.padel crossed 300k: 295815 to 332496 (alert to cl-8.decisions, record no-auto-compaction).",
-  "cl-8.conductor.tools 230056 to 242836, near 250k.",
-  "cl-8.decisions gen 2 317522 to 331611 (already over 300k at 04:13Z).",
-  "cl-8.maestro gen 1 now archived (open flag closed).",
-  "cl-8.jml gen 2 started 04:15Z (session_015gaHdefQEeaKzryW71D7VL, parent cl-8.conductor.account gen 2); gen 1 still running at 552105.",
-  "cl-8.observability gen 2 started 04:14Z (session_015gaHdbP9rfSFXgowmjerfL)."
+ "archived": {
+  "count": 50,
+  "note": "50 of 84 listed cl-8 sessions are archived (39 on page 1, 11 on page 2); ids not repeated here. Archived sessions whose titles are not ⚫: session_015gaHdeStBKpELvanVn9Z9u (🟢 💤 padel.hub gen 1), session_015gaHdcghaKqpKJLf8mTVN5 (♻️ ⏹️ padel.richard-keeper gen 1), session_015gaHdaBHhiGkSDYWqQD3hU (🟢 ✅ richard.padel gen 2), session_015gaHdaHPKETBnJWtTqfZ2A (🟢 ⏳ ♻️ observability gen 1), session_015gaHdaUWntkFBAo8h7sovE and session_015gaHdcGPLcxEsmA31PCVLd (no glyphs, aws.iam (1) and (2))."
+ },
+ "changes_since_0417Z": [
+  "Over 300k: 19 at 04:17Z, 0 now. All 19 of those sessions are now archived (each replaced by a later generation).",
+  "250k to 300k: 0 at 04:17Z, 3 now: cl-8.observability gen 2 281042 (handed over to gen 3 in f4081eb, per its summary), cl-8.crm.vault-share gen 2 277154, cl-8.aws.lambda gen 2 257675.",
+  "cl-8.aws.iam (4) unchanged at 239475 (idle since 03:15Z). cl-8.crm.padel 175204 to 208180. cl-8.abp 185176 to 204606. cl-8.jml gen 2 0 to 217745.",
+  "Non-archived cl-8 sessions: 34 now. New generations since 04:17Z include maestro gen 3 (archived) and gen 4, decisions gen 3 to gen 5, counsel gen 3 and 4, security gen 3, strategy gen 3, account.conductor gen 3 and 4, observability.conductor gen 3 (archived) and gen 4, padel.conductor gen 2 to 4, crm.conductor gen 3 and 4, aws.conductor gen 3, gmail.conductor gen 2, send.conductor gen 1, observability gen 3.",
+  "cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug): 224444 tokens, 🟡 🙋, blocked, disconnected, four questions await Dinis.",
+  "Every non-archived session now reports autocompact_state enabled and enforced (threshold 784000) except this one, which reports no autocompact_state; the no-auto-compaction record in basis may need checking against this."
  ],
  "flags": [
-  "Titled [archived] but not archived: cl-8.conductor.crm gen 1 (idle, 751666), cl-8.conductor.account gen 1 (idle), cl-8.conductor.aws gen 1 (idle); cl-8.conductor.observability gen 1 is ⚫ but not archived.",
-  "cl-8.crm.vault-share 761084, running; title 🔨 still outside the v4.1 legend.",
-  "cl-8.factory title has no health colour (♻️ ⏳ 🏭)."
+  {
+   "flag": "No session at or over 300k.",
+   "owner": "cl-8.decisions"
+  },
+  {
+   "flag": "250k to 300k: cl-8.observability gen 2 281042 (already handed over, can be archived), cl-8.crm.vault-share gen 2 277154 (idle), cl-8.aws.lambda gen 2 257675 (idle, blocked since 05:12Z).",
+   "owner": "cl-8.maestro"
+  },
+  {
+   "flag": "Title outside the legend: cl-8.decisions gen 5 has no activity glyph ('🟢 ⚖️ ...'); cl-8.observability gen 2 has an extra ♻️ ('🟢 💤 ♻️ 🔭'); trailing status text after the name on decisions gen 5, padel.richard-keeper gen 2, padel.studio gen 2, padel.hub gen 2; cl-8.aws.iam '(4)' not '(gen 4)'."
+  },
+  {
+   "flag": "Titled ⚫ or archived but not archived: none. cl-8.observability gen 2 says 'now gen 3' and is not yet archived."
+  },
+  {
+   "flag": "🟣: only cl-8.observability gen 3 at read time; it moved to 🟢 at 11:40Z when set-up finished (not a flag)."
+  },
+  {
+   "flag": "status_bucket failed: none. Disconnected: 28 of 34, all idle (none running while disconnected): cl-8.counsel gen 4, cl-8.maestro gen 4, cl-8.decisions gen 5, cl-8.crm.conductor gen 4, cl-8.padel.richard-keeper gen 2, cl-8.gmail.conductor gen 2, cl-8.padel.studio gen 2, cl-8.padel.conductor gen 4, cl-8.padel.hub gen 2, cl-8.padel-movie.conductor gen 2, cl-8.richard.padel gen 3, cl-8.padel.dima gen 1, cl-8.account.conductor gen 4, cl-8.security gen 3, cl-8.padel.oscar gen 1, cl-8.crm.keeper gen 2, cl-8.aws.iam gen 5, cl-8.crm.vault-share gen 2, cl-8.accountant gen 2, cl-8.aws.security gen 2, cl-8.factory gen 2, cl-8.tools.conductor gen 2, cl-8.crm.email gen 2, cl-8.aws.lambda gen 2, cl-8.jml gen 2, cl-8.aws.iam (4), cl-8.crm.padel, cl-8.abp."
+  },
+  {
+   "flag": "Idle over 3 hours with ▶️: cl-8.jml gen 2 (session_015gaHdefQEeaKzryW71D7VL), idle since 05:31Z, review_ready."
+  },
+  {
+   "flag": "cl-8.padel.conductor gen 4 shows ▶️ while idle since 11:29Z, completed, with unpushed_work true."
+  },
+  {
+   "flag": "Every session read reports external_metadata.autocompact_state enabled and enforced, threshold 784000, source model-default (checked directly on cl-8.maestro gen 4 at 11:42Z). Record no-auto-compaction relies on recycling by 300k; automatic compaction would only start at 784k. Reported as a fact for the record's owner; no action taken.",
+   "owner": "cl-8.decisions"
+  }
  ],
- "incidents": [],
+ "incidents": [
+  "Data quality: many session ids in context-latest.json (04:17Z) are missing the 'd' after 'session_015gaH' (e.g. session_015gaHaHP4ie9ZFmFvBAP2Y for session_015gaHdaHP4ie9ZFmFvBAP2Y); matched here by suffix."
+ ],
  "own_usage": {
-  "used_tokens_at_read": 0,
-  "note": "gen 2 just started; get_session reads delegated to a subagent"
+  "used_tokens_at_read": 108008,
+  "max_tokens": 1000000,
+  "tool_calls": 40,
+  "note": "subagent of gen 3: 2 list_sessions, 34 get_session, 4 Bash; get_session on this session gave 108008 at 11:39Z"
  }
 }

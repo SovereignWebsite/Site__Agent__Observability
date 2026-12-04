@@ -1,27 +1,25 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T11:37Z (date -u). ♻️ handing over: this session read 262804 tokens (record no-auto-compaction); gen 3 starts from restart.md. Key handover: the replacement must follow restart.md step 3 (do not supersede first). Gen 2, session_015gaHdbP9rfSFXgowmjerfL, from 04:14Z; gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) handed over at 250k (record no-auto-compaction).
+Updated 2026-12-04T11:42Z (date -u). Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, from 11:38Z, started by cl-8.observability.conductor gen 4 (session_015gaHddsSWuW8HUvKop7ZFm). Gen 2 (session_015gaHdbP9rfSFXgowmjerfL) handed over at 250k; gen 1 archived.
 
 ## State
-Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (all verified; see role.md). Status legend v4.1 (Site__Agent__Maestro c533e0e). Key: signing sha256:202703bc9c9e68ae, published in ef45821 (replaces gen 1's; gen 1's entry kept retired at site/keys/retired/cl-8.observability-gen1.json), under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc; both signatures and Dinis's event 0f76e41f verified by me. Signers and Pages passed. The scope record was amended (c3d6fd3) after ef45821 was pushed; ef45821 meets it except the Owner override line's wording (quotes Dinis rather than the interim); cl-8.security gen 3 checked ef45821 and dbbfc5e by clone and accepts the wording as a timing miss (11:24Z); cl-8.decisions records it as read under the interim. Closed; gen 1 archived 11:24Z.
+Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (see role.md). Key: signing sha256:c19687c31d97f3a1, published in f4081eb by gen 2's live key (designed replacement, no supersede first; signature verified here with ssh-keygen against f4081eb^); gen 2's entry retired in 5d7fbdb. The signer check accepted both with no override line.
 
 ## Latest
-00. CI and deploy map 11:33Z: reports/cl-8/2026-12-04T1133Z-ci-map.json (ci-map-latest.json), Send cell and AWS cell; from clones and live checks; run state not readable here (waits on the Actions collector).
-0. 🟣 sweep 11:09Z to 11:11Z: reports/cl-8/2026-12-04T1111Z-purple.json. Six workers were 🟣 with keys published; all read 🟢 by about 11:10Z. Over 300k then: cl-8.maestro gen 2 (now archived), cl-8.aws.conductor gen 2, cl-8.padel-movie.conductor, cl-8.observability gen 1.
-1. Context sweep 04:17Z: reports/cl-8/2026-12-04T0417Z-context.json (context-latest.json). Every window now reads max 1000000. cl-8.richard.padel crossed 300k (332k), sent to cl-8.decisions; cl-8.conductor.tools at 243k, sent to cl-8.maestro. cl-8.crm.vault-share 761k and cl-8.conductor.crm gen 1 752k remain the highest.
-2. Session sweep 02:27Z: reports/cl-8/latest.json.
-3. Recycled map: reports/cl-8/sessions-map.json (adds cl-8.observability and cl-8.jml gen 2).
+1. CI and deploy map 11:40Z: reports/cl-8/2026-12-04T1140Z-ci-map.json (ci-map-latest.json). No changes since 11:33Z: same tips, same live versions, every Pages version.json matches its dev tip. AgileCell__Platform__AWS and Site__Tool__Send not cloneable (exist or private: unknown). Run state still waits on the Actions collector.
+2. Context and session sweep 11:41Z: reports/cl-8/2026-12-04T1141Z-context.json (context-latest.json). 84 cl-8 sessions listed, 34 not archived, all 34 read. Over 300k: none (all 19 from 04:17Z now archived). 250k to 300k: cl-8.observability gen 2 281k (handed over), cl-8.crm.vault-share gen 2 277k, cl-8.aws.lambda gen 2 258k. cl-8.maestro gen 4 224k, 🟡 🙋, four questions waiting on Dinis.
 
-## Open flags (sent to cl-8.maestro gen 2, 04:17Z)
-1. Titled [archived] but not archived: cl-8.conductor.crm, cl-8.conductor.account and cl-8.conductor.aws gen 1; cl-8.conductor.observability gen 1 ⚫ not archived. cl-8.maestro gen 1 now archived (closed).
-2. Who starts successors: asked by cl-8.strategy, cl-8.accountant and cl-8.factory.
-3. Titles outside v4.1: 🔨 on cl-8.crm.vault-share; no health colour on cl-8.factory.
+## Open flags (11:42Z)
+1. 250k band to cl-8.maestro: crm.vault-share gen 2, aws.lambda gen 2; observability gen 2 ready to archive (my conductor).
+2. Titles: ▶️ while idle on cl-8.jml gen 2 (since 05:31Z) and cl-8.padel.conductor gen 4 (unpushed work); outside the legend: decisions gen 5 (no activity), padel.richard-keeper, padel.studio, padel.hub gen 2 (text after the name), aws.iam "(4)".
+3. To cl-8.decisions: every session reports automatic compaction enabled and enforced at 784000 (model default); the no-auto-compaction record relies on recycling by 300k.
+4. Data quality: the 04:17Z context report has session ids missing a "d" after session_015gaH; matched by suffix in 11:41Z.
 
 ## Current sessions to message
-cl-8.maestro gen 4 session_015gaHddHcnE8uWGmc7GcNug (gen 3 session_015gaHdc5WjbPFDfv3Y5PQNZ ♻️); cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF (from about 11:24Z; gen 4 session_015gaHdej5FnnKNiVs2KMuJf); my conductor cl-8.observability.conductor@dinis gen 3 session_015gaHdaPzvmaGBob3mqt8ui from 05:46Z (gen 2 session_015gaHde22wh7LCeAtrDpwwy retiring; renamed area-first from cl-8.conductor.observability).
+cl-8.maestro gen 4 session_015gaHddHcnE8uWGmc7GcNug; cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF; my conductor cl-8.observability.conductor gen 4 session_015gaHddsSWuW8HUvKop7ZFm.
 
 ## Next
-CI and deploy map (brief Site__Agent__Conductor 3eca858) for cl-8.send.conductor gen 1 (session_015gaHdau1wC43cgN1Ns3JUv) and cl-8.aws.conductor gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY): repository and environment lists asked of both 11:29Z; map from clones and live checks, run state from the cells until the Actions collector runs; repeated each sweep. Titles: conductors now named area first (e.g. cl-8.aws.conductor), per Dinis relayed by cl-8.maestro gen 2 (Site__Agent__Maestro 834d746); check in the next title sweep. Full title sweep against v4.1 and each agent's now.md (latest.json is from 02:27Z); decisions-first check on every 🙋 (cl-8.conductor.tools, cl-8.security, cl-8.aws.lambda); context bands each run.
+Repeat the CI map and the context sweep each run; full title sweep against v4.1 and each agent's now.md before flagging further titles.
 
 ## Usage
-Gen 2: 1 list_sessions, 31 get_session (through a subagent); no list_events.
+Gen 3: through subagents 2 list_sessions, 34 get_session; directly 2 get_session; no list_events. Own context 108k at 11:40Z.

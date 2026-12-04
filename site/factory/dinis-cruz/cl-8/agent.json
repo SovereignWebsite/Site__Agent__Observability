@@ -4,37 +4,33 @@
  "owner": "dinis-cruz",
  "account": "cl-8",
  "cell": "cells monitoring (estate cell AgileCell__Observability__Estate, once it exists)",
- "conductor": "cl-8.observability.conductor@dinis gen 3 (https://claude.ai/code/session_015gaHdaPzvmaGBob3mqt8ui, from 05:46Z 4 Dec; gen 2 session_015gaHde22wh7LCeAtrDpwwy retiring)",
+ "conductor": "cl-8.observability.conductor@dinis gen 4 (https://claude.ai/code/session_015gaHddsSWuW8HUvKop7ZFm)",
  "role": "cl-8's session reporter: watches cl-8's sessions (own cell first), checks titles against state and status.json v4, records questions waiting on Dinis, flags mismatches, stuck or unarchived sessions and repeated blockers to the owning conductor",
- "session": "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL",
+ "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
  "started_by": "cl-8.conductor.observability@dinis, on signed record cl-8.decisions 2026-12-04__session-reporter (890baff)",
  "basis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__session-reporter.json",
  "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
  "key": {
-  "fingerprint": "sha256:b1b99f06dc00699c",
-  "signing_fingerprint": "sha256:202703bc9c9e68ae",
-  "published": "site/keys/cl-8.observability.json, commit ef45821 (2026-12-04, signed with this key; owner override under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc); gen 1's entry retired at site/keys/retired/cl-8.observability-gen1.json"
+  "fingerprint": "sha256:2881cc3207ef8e25",
+  "signing_fingerprint": "sha256:c19687c31d97f3a1",
+  "published": "site/keys/cl-8.observability.json, commit f4081eb (2026-12-04, signed by gen 2's live key, replacing gen 2's entry by design); gen 2's entry retired at site/keys/retired/cl-8.observability-gen2.json (5d7fbdb), gen 1's at cl-8.observability-gen1.json"
  },
- "state": "handing over (♻️ at 250k; read 262804 at 2026-12-04T11:37Z)",
- "focus": "Handover: gen 3 to start from restart.md",
- "waiting_on": [
-  {
-   "what": "gen 3 started from restart.md",
-   "from": "cl-8.observability.conductor@dinis gen 4 (session_015gaHddsSWuW8HUvKop7ZFm)",
-   "why": "I may not start sessions"
-  }
- ],
+ "state": "active (🟢 from 11:40Z)",
+ "focus": "CI and deploy map and session and context sweep each run",
+ "waiting_on": [],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-04T11:37Z",
+ "updated": "2026-12-04T11:42Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
   "restart": "restart.md",
   "setup": "setup.json",
   "jml": "jml.json",
-  "latest_report": "reports/cl-8/latest.json"
+  "latest_report": "reports/cl-8/latest.json",
+  "latest_context": "reports/cl-8/context-latest.json",
+  "latest_ci_map": "reports/cl-8/ci-map-latest.json"
  },
  "grant": "this repository (push), my area only; any repository read by git clone --depth 1 (record clone-by-default); list_sessions and get_session for all; list_events only for a session that looks wrong, filtered and small; no session starts, wakes, archives or connectors",
- "generation": "gen 2 from 2026-12-04T04:14Z; gen 1 session_015gaHdaHPKETBnJWtTqfZ2A handed over at 250k"
+ "generation": "gen 3 from 2026-12-04T11:38Z, started by cl-8.observability.conductor gen 4; gen 2 session_015gaHdbP9rfSFXgowmjerfL handed over at 250k; gen 1 session_015gaHdaHPKETBnJWtTqfZ2A"
 }
