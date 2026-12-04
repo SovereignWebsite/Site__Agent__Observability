@@ -1,6 +1,6 @@
 {
  "schema": "cl-8.observability.ci-map/1",
- "at": "2026-12-04T11:40:07Z",
+ "at": "2026-12-04T13:08:12Z",
  "source": "git clone --depth 1 of each public repository; live HTTPS checks; no run results (GitHub API not readable from this session)",
  "cells": {
   "send": {
@@ -94,10 +94,12 @@
    "custom_domain_file": "site/CNAME: aws.agents.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.53",
-    "commit": "ed1d994"
+    "commit": "ed1d994",
+    "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/47280274675",
+    "built_at": "2026-12-04T06:18:26.986Z"
    },
    "notes": "No AWS deploy in workflows. site/factory/dinis-cruz/cl-8/lambda/ names the four Lambda cell repositories (AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright) filed by cl-8.factory; its now.md says builds and deploys are paused (Dinis, ~02:12 UTC 4 Dec) and nothing is built or deployed.",
-   "changed_since_1133Z": "none: same tip ed1d994, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip ed1d994, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/Site__Platform__AWS",
@@ -168,10 +170,12 @@
    "custom_domain_file": "site/CNAME: aws.platform.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.146",
-    "commit": "dded9e4"
+    "commit": "dded9e4",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/47295249709",
+    "built_at": "2026-12-04T08:10:44.362Z"
    },
    "notes": "No workflow deploys to AWS; CloudFormation templates are documents applied by a person from the site (docs/lambda/cl-8-lambda-cells.md: one stack sws-fn-<name>-<stage> per function per region, created from the UI on Approve; proposal, nothing built or deployed).",
-   "changed_since_1133Z": "none: same tip dded9e4, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip dded9e4, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/Site__Platform__AWS__Roles",
@@ -221,10 +225,12 @@
    "custom_domain_file": "site/CNAME: roles.aws.platform.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.4",
-    "commit": "f75c439"
+    "commit": "f75c439",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47295548384",
+    "built_at": "2026-12-04T08:12:49.402Z"
    },
    "notes": "No region strings found. No AWS deploy in workflows.",
-   "changed_since_1133Z": "none: same tip f75c439, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip f75c439, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Lambda__Base",
@@ -293,11 +299,13 @@
    "custom_domain_file": "site/CNAME: base.lambda.cells.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.3",
-    "commit": "c3ac953"
+    "commit": "c3ac953",
+    "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Base/actions/runs/47249579438",
+    "built_at": "2026-12-04T02:19:38.407Z"
    },
    "notes": "Lambda base cell: GitHub Pages site only. site/functions/render.py renders function/function.json into a CloudFormation template, one stack per function per region (role sws-fn-<name>-${Stage}-${AWS::Region}); no workflow deploys it. Builds paused per Site__Agent__AWS cl-8/lambda/now.md.",
    "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-   "changed_since_1133Z": "none: same tip c3ac953, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip c3ac953, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Lambda__Web-Fetch",
@@ -360,11 +368,13 @@
    "custom_domain_file": "site/CNAME: web-fetch.lambda.cells.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.3",
-    "commit": "9e63565"
+    "commit": "9e63565",
+    "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Web-Fetch/actions/runs/47249809890",
+    "built_at": "2026-12-04T02:25:58.601Z"
    },
    "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Builds paused per Site__Agent__AWS cl-8/lambda/now.md.",
    "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-   "changed_since_1133Z": "none: same tip 9e63565, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip 9e63565, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Lambda__Wayback",
@@ -427,11 +437,13 @@
    "custom_domain_file": "site/CNAME: wayback.lambda.cells.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.2",
-    "commit": "2bcc864"
+    "commit": "2bcc864",
+    "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Wayback/actions/runs/47249105154",
+    "built_at": "2026-12-04T02:17:26.810Z"
    },
    "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Builds paused per Site__Agent__AWS cl-8/lambda/now.md.",
    "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-   "changed_since_1133Z": "none: same tip 2bcc864, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip 2bcc864, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Lambda__Playwright",
@@ -494,11 +506,13 @@
    "custom_domain_file": "site/CNAME: playwright.lambda.cells.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.2",
-    "commit": "be7cb1d"
+    "commit": "be7cb1d",
+    "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Playwright/actions/runs/47249116853",
+    "built_at": "2026-12-04T02:07:40.064Z"
    },
    "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Builds paused per Site__Agent__AWS cl-8/lambda/now.md.",
    "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-   "changed_since_1133Z": "none: same tip be7cb1d, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip be7cb1d, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Platform__AWS",
@@ -512,7 +526,7 @@
    "public_endpoints": [],
    "notes": "not readable from this session",
    "note": "planned, not created; not a gap",
-   "changed_since_1133Z": "none: clone still fails (dev and default) with the same error; exists or not not stated"
+   "changed_since_1140Z": "none: clone still fails (dev and default) with the same error; exists or not not stated"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
@@ -575,10 +589,12 @@
    "custom_domain_file": "site/CNAME: aws-debrief-01.video.cells.sovereignweb.site",
    "live_version_json": {
     "version": "v0.1.10",
-    "commit": "b0661b2"
+    "commit": "b0661b2",
+    "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47295390221",
+    "built_at": "2026-12-04T08:11:42.678Z"
    },
    "notes": "Video cell: GitHub Pages site plus GitHub Releases for video files. No AWS deploy, no region strings.",
-   "changed_since_1133Z": "none: same tip b0661b2, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip b0661b2, so workflows, triggers, jobs, environments and test gates identical"
   },
   {
    "repository": "the-cyber-boardroom/SGraph-AI__App__Send",
@@ -896,188 +912,220 @@
    ],
    "repo_version_file": "sgraph_ai_app_send/version on dev: v0.34.6",
    "notes": "The other repositories here deploy only to GitHub Pages; this one is the only one with AWS deploys.",
-   "changed_since_1133Z": "none: same tip 522192c, so workflows, triggers, jobs, environments and test gates identical"
+   "changed_since_1140Z": "none: same tip 522192c, so workflows, triggers, jobs, environments and test gates identical"
   }
  ],
  "live_checks": [
   {
    "url": "https://dev.send.sgraph.ai/",
    "http": 200,
-   "time_s": 0.507
+   "time_s": 0.554
   },
   {
    "url": "https://dev.send.sgraph.ai/api/info/version",
    "http": 200,
-   "time_s": 0.686,
+   "time_s": 0.674,
    "version": "v1.35.0"
   },
   {
    "url": "https://dev.send.sgraph.ai/api/info/health",
    "http": 200,
-   "time_s": 0.385,
+   "time_s": 0.523,
    "note": "{\"status\":\"ok\"}"
   },
   {
    "url": "https://send.sgraph.ai/",
    "http": 200,
-   "time_s": 0.47
+   "time_s": 0.446
   },
   {
    "url": "https://send.sgraph.ai/api/info/version",
    "http": 200,
-   "time_s": 0.471,
+   "time_s": 4.666,
    "version": "v1.35.0"
   },
   {
    "url": "https://send.sgraph.ai/api/info/health",
    "http": 200,
-   "time_s": 0.494,
+   "time_s": 0.431,
    "note": "{\"status\":\"ok\"}"
   },
   {
    "url": "https://main.send.sgraph.ai/",
    "http": 200,
-   "time_s": 0.473
+   "time_s": 0.6
   },
   {
    "url": "https://main.send.sgraph.ai/api/info/version",
    "http": 200,
-   "time_s": 4.338,
+   "time_s": 3.156,
    "version": "v1.35.0"
   },
   {
    "url": "https://main.send.sgraph.ai/api/info/health",
    "http": 200,
-   "time_s": 0.38,
+   "time_s": 0.501,
    "note": "{\"status\":\"ok\"}"
   },
   {
    "url": "https://sgraph.ai/",
    "http": 200,
-   "time_s": 0.765,
+   "time_s": 0.907,
    "note": "meta refresh to en-gb/"
   },
   {
    "url": "https://vault.sgraph.ai/",
    "http": 200,
-   "time_s": 0.546
+   "time_s": 0.648
   },
   {
    "url": "https://dev.vault.sgraph.ai/",
    "http": 200,
-   "time_s": 0.566
+   "time_s": 0.608
   },
   {
    "url": "https://workspace.sgraph.ai/",
    "http": 200,
-   "time_s": 0.462
+   "time_s": 0.454
   },
   {
    "url": "https://dev.workspace.sgraph.ai/",
    "http": 200,
-   "time_s": 0.456
+   "time_s": 0.457
   },
   {
    "url": "https://static.sgraph.ai/",
    "http": 403,
-   "time_s": 0.41,
+   "time_s": 0.425,
    "note": "S3 AccessDenied at the root (no index); expected for a CDN prefix"
   },
   {
    "url": "https://aws.agents.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.24
+   "time_s": 0.306
   },
   {
    "url": "https://aws.agents.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.224,
+   "time_s": 0.233,
    "version": "v0.1.53",
-   "note": "commit ed1d994, matches the cloned dev tip"
+   "note": "commit ed1d994, matches the cloned dev tip",
+   "commit": "ed1d994",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/47280274675",
+   "built_at": "2026-12-04T06:18:26.986Z"
   },
   {
    "url": "https://aws.platform.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.273
+   "time_s": 0.283
   },
   {
    "url": "https://aws.platform.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.124,
+   "time_s": 0.211,
    "version": "v0.1.146",
-   "note": "commit dded9e4, matches the cloned dev tip"
+   "note": "commit dded9e4, matches the cloned dev tip",
+   "commit": "dded9e4",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/47295249709",
+   "built_at": "2026-12-04T08:10:44.362Z"
   },
   {
    "url": "https://roles.aws.platform.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.256
+   "time_s": 0.238
   },
   {
    "url": "https://roles.aws.platform.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.215,
+   "time_s": 0.291,
    "version": "v0.1.4",
-   "note": "commit f75c439, matches the cloned dev tip"
+   "note": "commit f75c439, matches the cloned dev tip",
+   "commit": "f75c439",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47295548384",
+   "built_at": "2026-12-04T08:12:49.402Z"
   },
   {
    "url": "https://base.lambda.cells.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.26
+   "time_s": 0.314
   },
   {
    "url": "https://base.lambda.cells.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.339,
+   "time_s": 0.235,
    "version": "v0.1.3",
-   "note": "commit c3ac953, matches the cloned dev tip"
+   "note": "commit c3ac953, matches the cloned dev tip",
+   "commit": "c3ac953",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Base/actions/runs/47249579438",
+   "built_at": "2026-12-04T02:19:38.407Z"
   },
   {
    "url": "https://web-fetch.lambda.cells.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.716
+   "time_s": 0.225
   },
   {
    "url": "https://web-fetch.lambda.cells.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.165,
+   "time_s": 0.24,
    "version": "v0.1.3",
-   "note": "commit 9e63565, matches the cloned dev tip"
+   "note": "commit 9e63565, matches the cloned dev tip",
+   "commit": "9e63565",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Web-Fetch/actions/runs/47249809890",
+   "built_at": "2026-12-04T02:25:58.601Z"
   },
   {
    "url": "https://wayback.lambda.cells.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.193
+   "time_s": 0.259
   },
   {
    "url": "https://wayback.lambda.cells.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.356,
+   "time_s": 0.237,
    "version": "v0.1.2",
-   "note": "commit 2bcc864, matches the cloned dev tip"
+   "note": "commit 2bcc864, matches the cloned dev tip",
+   "commit": "2bcc864",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Wayback/actions/runs/47249105154",
+   "built_at": "2026-12-04T02:17:26.810Z"
   },
   {
    "url": "https://playwright.lambda.cells.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.189
+   "time_s": 0.287
   },
   {
    "url": "https://playwright.lambda.cells.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.195,
+   "time_s": 0.297,
    "version": "v0.1.2",
-   "note": "commit be7cb1d, matches the cloned dev tip"
+   "note": "commit be7cb1d, matches the cloned dev tip",
+   "commit": "be7cb1d",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Playwright/actions/runs/47249116853",
+   "built_at": "2026-12-04T02:07:40.064Z"
   },
   {
    "url": "https://aws-debrief-01.video.cells.sovereignweb.site/",
    "http": 200,
-   "time_s": 0.16
+   "time_s": 0.238
   },
   {
    "url": "https://aws-debrief-01.video.cells.sovereignweb.site/version.json",
    "http": 200,
-   "time_s": 0.262,
+   "time_s": 0.319,
    "version": "v0.1.10",
-   "note": "commit b0661b2, matches the cloned dev tip"
+   "note": "commit b0661b2, matches the cloned dev tip",
+   "commit": "b0661b2",
+   "matches_tip": true,
+   "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47295390221",
+   "built_at": "2026-12-04T08:11:42.678Z"
   }
  ],
  "run_state": "not readable: GitHub API refuses unattached repositories from this session; waits on the Actions collector (cl-8.github at Site__Agent__GitHub)",
@@ -1095,11 +1143,11 @@
   {
    "repository": "SovereignWebsite/AgileCell__Platform__AWS",
    "state": "planned, not created (cl-8.aws.conductor gen 3, relayed 11:36Z)",
-   "clone_at_2026-12-04T11:40:07Z": "failed (dev and default), same error as 11:33Z; exists or not not stated"
+   "clone_at_2026-12-04T13:08:12Z": "failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled; same as 11:40Z; exists or not not stated"
   },
   {
    "repository": "SovereignWebsite/Site__Tool__Send",
-   "state": "proposed (cells.send.planned); clone at 2026-12-04T11:40:07Z failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled (private or not existing; not stated which)"
+   "state": "proposed (cells.send.planned); clone at 2026-12-04T13:08:12Z failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled (private or not existing; not stated which); same as 11:40Z"
   }
  ],
  "owner_answers": {
@@ -1108,10 +1156,11 @@
   "send": "no corrections; test gates, OIDC and staging go into its plan; cannot list runs (no repository attached; SGraph-AI__App__Send outside its scope); version mismatch to its first product worker; Lambda region unknown to it",
   "aws": "AgileCell__Platform__AWS planned, not created"
  },
- "changes_since_1133Z": [
-  "No changes: every repository tip is the same (so no workflow changes); every live check returned the same HTTP status and version; every Pages version.json commit still matches the cloned dev tip.",
-  "Only response times differ (largest: send.sgraph.ai/api/info/version 3.596 s -> 0.471 s).",
-  "AgileCell__Platform__AWS still not clonable; Site__Tool__Send tried for the first time, not clonable (exists or not not stated).",
+ "changes_since_1140Z": [
+  "No changes: every repository tip is the same (so no workflow, trigger, job, environment or test gate changes); every live check returned the same HTTP status and version; every Pages version.json commit still matches the cloned dev tip.",
+  "Newly recorded (not new on the sites): each Pages version.json also carries a run URL and built_at, now kept in live_version_json and live_checks.",
+  "Only response times differ (largest: send.sgraph.ai/api/info/version 0.471 s -> 4.666 s; main.send.sgraph.ai/api/info/version 4.338 s -> 3.156 s).",
+  "AgileCell__Platform__AWS and Site__Tool__Send still not clonable (dev and default), same error; exists or not not stated.",
   "No gap closed."
  ]
 }

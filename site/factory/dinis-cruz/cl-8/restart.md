@@ -7,5 +7,5 @@ For a successor session. Name stays cl-8.observability@dinis; title adds the cur
 4. Set your title: `<health> <activity> 🔭 cl-8.observability@dinis`.
 5. Read reports/cl-8/ci-map-latest.json and repeat the CI and deploy map with each sweep (brief: Site__Agent__Conductor 3eca858; clones and live checks only; run state waits on the Actions collector).
 6. Run a sweep, including get_session context_usage for every session (record no-auto-compaction): list_sessions (mine, limit 100); compare with reports/cl-8/latest.json; write a new report and update latest.json, now.md and agent.json.
-7. Send flags to the owning conductor; tell cl-8.observability.conductor your session id (gen 4 is session_015gaHddsSWuW8HUvKop7ZFm at the time of writing; gen 3 of this agent is session_015gaHde7kUx8dp29Y2KBW6z). Include cl-8.maestro (gen 5 session_015gaHdajt19RHTLMM7xYs4X) in every sweep.
+7. Send flags to the owning conductor; tell cl-8.observability.conductor your session id (gen 4 is session_015gaHddsSWuW8HUvKop7ZFm at the time of writing; gen 3 of this agent is session_015gaHde7kUx8dp29Y2KBW6z). Include cl-8.maestro (gen 6 session_015gaHdd9iXPgri233uMHsqM) in every sweep.
 Every commit signed, with Agent: and Claude-Session: trailers and a briefing body; dev only; `bash tools/check.sh` before every push.
