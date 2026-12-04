@@ -1,0 +1,219 @@
+{
+ "schema": "cl-8.observability.context/1",
+ "at": "2026-12-04T04:17Z",
+ "agent": "cl-8.observability@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL",
+ "basis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/062a395/site/factory/dinis-cruz/cl-8/records/2026-12-04__no-auto-compaction.json",
+ "source": "list_sessions (mine, limit 100) and get_session for every non-archived cl-8 session, read 04:16Z to 04:17Z; no transcripts read",
+ "window": "every session read reports context_usage.max_tokens 1000000",
+ "over_300k": [
+  {
+   "agent": "cl-8.crm.vault-share",
+   "session": "session_015gaHaHP4ie9ZFmFvBAP2Y",
+   "status": "RUNNING",
+   "used_tokens": 761084
+  },
+  {
+   "agent": "cl-8.conductor.crm gen 1",
+   "session": "session_015gaHcZVV6eJMcbsqMd5rM",
+   "status": "IDLE",
+   "used_tokens": 751666
+  },
+  {
+   "agent": "cl-8.factory",
+   "session": "session_015gaHdopy7Uj8n2ps4xuff",
+   "status": "IDLE",
+   "used_tokens": 603480
+  },
+  {
+   "agent": "cl-8.aws.lambda",
+   "session": "session_015gaHdsKKyg5jsbpfZCg1s",
+   "status": "IDLE",
+   "used_tokens": 589640
+  },
+  {
+   "agent": "cl-8.jml gen 1",
+   "session": "session_015gaHdTnU9KgfprcGnoNLs",
+   "status": "RUNNING",
+   "used_tokens": 552105
+  },
+  {
+   "agent": "cl-8.crm.keeper",
+   "session": "session_015gaHdP7RoPk3QurNh7zcG",
+   "status": "RUNNING",
+   "used_tokens": 534238
+  },
+  {
+   "agent": "cl-8.aws.security",
+   "session": "session_015gaHcUdXmn14M2QAsbqe8",
+   "status": "IDLE",
+   "used_tokens": 532970
+  },
+  {
+   "agent": "cl-8.conductor.aws gen 1",
+   "session": "session_015gaHdXbuY55ww7xDEEZis",
+   "status": "IDLE",
+   "used_tokens": 473023
+  },
+  {
+   "agent": "cl-8.strategy",
+   "session": "session_015gaHegf9H28BaMyWdBy8s",
+   "status": "IDLE",
+   "used_tokens": 469328
+  },
+  {
+   "agent": "cl-8.aws.iam (3)",
+   "session": "session_015gaHbWfJ2e3YLUoTYnbHz",
+   "status": "IDLE",
+   "used_tokens": 457273
+  },
+  {
+   "agent": "cl-8.accountant",
+   "session": "session_015gaHb5u2jLRdPWwdEs5qb",
+   "status": "IDLE",
+   "used_tokens": 449024
+  },
+  {
+   "agent": "cl-8.conductor.account gen 1",
+   "session": "session_015gaHbahPggyFfBF7gmLWZ",
+   "status": "IDLE",
+   "used_tokens": 447239
+  },
+  {
+   "agent": "cl-8.crm.email",
+   "session": "session_015gaHbb8gkq5EEmUCCKJVC",
+   "status": "IDLE",
+   "used_tokens": 441021
+  },
+  {
+   "agent": "cl-8.security",
+   "session": "session_015gaHdcx8PKamMQtxSQBJJ",
+   "status": "IDLE",
+   "used_tokens": 359488
+  },
+  {
+   "agent": "cl-8.conductor.observability gen 1",
+   "session": "session_015gaHaTBfP1hCsVzgMLbdX",
+   "status": "IDLE",
+   "used_tokens": 357643
+  },
+  {
+   "agent": "cl-8.counsel",
+   "session": "session_015gaHb9CD4BV8MNpyGauUt",
+   "status": "IDLE",
+   "used_tokens": 341174
+  },
+  {
+   "agent": "cl-8.richard.padel",
+   "session": "session_015gaHaNsTJTu8i8SdLaA4H",
+   "status": "IDLE",
+   "used_tokens": 332496
+  },
+  {
+   "agent": "cl-8.decisions gen 2",
+   "session": "session_015gaHbzyeJ1J3BfM2un89t",
+   "status": "IDLE",
+   "used_tokens": 331611
+  },
+  {
+   "agent": "cl-8.observability gen 1 (handing over)",
+   "session": "session_015gaHaHPKETBnJWtTqfZ2A",
+   "status": "RUNNING",
+   "used_tokens": 315281
+  }
+ ],
+ "between_250k_and_300k": [],
+ "under_250k": [
+  {
+   "agent": "cl-8.conductor.tools",
+   "session": "session_015gaHdQeT7QWt6cZ5W8Lpa",
+   "status": "IDLE",
+   "used_tokens": 242836
+  },
+  {
+   "agent": "cl-8.aws.iam (4)",
+   "session": "session_015gaHchzCrmpn4meJMJwgk",
+   "status": "IDLE",
+   "used_tokens": 239475
+  },
+  {
+   "agent": "cl-8.conductor.gmail",
+   "session": "session_015gaHePq8A4TsnZ8vE948w",
+   "status": "IDLE",
+   "used_tokens": 229830
+  },
+  {
+   "agent": "cl-8.conductor.observability gen 2",
+   "session": "session_015gaHe22wh7LCeAtrDpwwy",
+   "status": "RUNNING",
+   "used_tokens": 186561
+  },
+  {
+   "agent": "cl-8.abp",
+   "session": "session_015gaHcZxXDiojSYYZHfQcK",
+   "status": "IDLE",
+   "used_tokens": 185176
+  },
+  {
+   "agent": "cl-8.crm.padel",
+   "session": "session_015gaHdwycBDMoA4tbDqXAW",
+   "status": "IDLE",
+   "used_tokens": 175204
+  },
+  {
+   "agent": "cl-8.jml gen 2",
+   "session": "session_015gaHfQEeaKzryW71D7VL",
+   "status": "RUNNING",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.crm gen 2",
+   "session": "session_015gaHddpBJatmvaSUYJtvHE",
+   "status": "RUNNING",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.aws gen 2",
+   "session": "session_015gaHaDUQUAkjchynTGfhK",
+   "status": "RUNNING",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.account gen 2",
+   "session": "session_015gaHaH8gcxwjxGyHyP14L",
+   "status": "RUNNING",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.maestro gen 2",
+   "session": "session_015gaHdPegBXAZddY4eDGfx",
+   "status": "RUNNING",
+   "used_tokens": 0
+  }
+ ],
+ "archived": [
+  "session_015gaHdcBLUVvLxR1NVuC3P6 (cl-8.maestro gen 1, archived since 04:13Z sweep)",
+  "session_015gaHdcsm5cEHeD8hpajT8B (cl-8.decisions gen 1)",
+  "session_015gaHdcRUHrKxkorkTftf2W (cl-8.mail.gmail)",
+  "session_015gaHdaUWntkFBAo8h7sovE (cl-8.aws.iam (2))",
+  "session_015gaHdcGPLcxEsmA31PCVLd (cl-8.aws.iam (1))"
+ ],
+ "changes_since_0413Z": [
+  "cl-8.richard.padel crossed 300k: 295815 to 332496 (alert to cl-8.decisions, record no-auto-compaction).",
+  "cl-8.conductor.tools 230056 to 242836, near 250k.",
+  "cl-8.decisions gen 2 317522 to 331611 (already over 300k at 04:13Z).",
+  "cl-8.maestro gen 1 now archived (open flag closed).",
+  "cl-8.jml gen 2 started 04:15Z (session_015gaHdefQEeaKzryW71D7VL, parent cl-8.conductor.account gen 2); gen 1 still running at 552105.",
+  "cl-8.observability gen 2 started 04:14Z (session_015gaHdbP9rfSFXgowmjerfL)."
+ ],
+ "flags": [
+  "Titled [archived] but not archived: cl-8.conductor.crm gen 1 (idle, 751666), cl-8.conductor.account gen 1 (idle), cl-8.conductor.aws gen 1 (idle); cl-8.conductor.observability gen 1 is ⚫ but not archived.",
+  "cl-8.crm.vault-share 761084, running; title 🔨 still outside the v4.1 legend.",
+  "cl-8.factory title has no health colour (♻️ ⏳ 🏭)."
+ ],
+ "incidents": [],
+ "own_usage": {
+  "used_tokens_at_read": 0,
+  "note": "gen 2 just started; get_session reads delegated to a subagent"
+ }
+}

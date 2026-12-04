@@ -1,6 +1,6 @@
 {
  "about": "Recycled cl-8 sessions: each agent's current session and its predecessors.",
- "updated": "2026-12-04T04:13Z",
+ "updated": "2026-12-04T11:15Z",
  "recycled": [
   {
    "agent": "cl-8.decisions@dinis",
@@ -44,6 +44,41 @@
    "new": "session_015gaHddpBJatmvaSUYJtvHE",
    "state": "gen 2 from 04:11Z",
    "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.observability@dinis",
+   "old": "session_015gaHdaHPKETBnJWtTqfZ2A",
+   "new": "session_015gaHdbP9rfSFXgowmjerfL",
+   "state": "gen 2 from 04:14Z, handover at 250k",
+   "noted": "2026-12-04T04:17Z"
+  },
+  {
+   "agent": "cl-8.jml@dinis",
+   "old": "session_015gaHddTnU9KgfprcGnoNLs",
+   "new": "session_015gaHdefQEeaKzryW71D7VL",
+   "state": "gen 2 from 04:15Z",
+   "noted": "2026-12-04T04:17Z"
+  },
+  {
+   "agent": "cl-8.decisions@dinis",
+   "old": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "new": "session_015gaHdbUu8WvPme2i3fmRib",
+   "state": "gen 3 from about 04:19Z, key change to follow (as reported by cl-8.observability.conductor)",
+   "noted": "2026-12-04T04:19Z"
+  },
+  {
+   "agent": "cl-8.observability.conductor@dinis",
+   "old": "session_015gaHde22wh7LCeAtrDpwwy",
+   "new": "session_015gaHdaPzvmaGBob3mqt8ui",
+   "state": "gen 3 from 05:46Z, started by cl-8.maestro gen 2",
+   "noted": "2026-12-04T05:47Z"
+  },
+  {
+   "agent": "cl-8.maestro@dinis",
+   "old": "session_015gaHddPegBXAZddY4eDGfx",
+   "new": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "state": "gen 3, key Site__Agent__Maestro site/keys/cl-8.maestro-3.json 1435d96 (reported by cl-8.observability.conductor gen 3)",
+   "noted": "2026-12-04T11:15Z"
   }
  ]
 }
