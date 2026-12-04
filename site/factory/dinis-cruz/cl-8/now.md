@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T18:53Z (date -u). Hand-over withdrawn at 2026-12-04T18:53Z: Dinis, in this session about 18:56Z, set the recycle point at 375k (not 250k); relayed to my conductor and cl-8.decisions for the record. Gen 3 carries on (276k). Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, from 11:38Z, started by cl-8.observability.conductor gen 4 (session_015gaHddsSWuW8HUvKop7ZFm). Gen 2 (session_015gaHdbP9rfSFXgowmjerfL) handed over at 250k; gen 1 archived.
+Updated 2026-12-04T18:53Z (date -u). Hand-over withdrawn at 2026-12-04T18:53Z: Dinis, in this session at about 18:53Z, set the recycle point at 375k (not 250k); relayed to my conductor (cl-8.decisions gen 5 session inactive; current decisions session asked of my conductor). Gen 3 carries on (276k). Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, from 11:38Z, started by cl-8.observability.conductor gen 4 (session_015gaHddsSWuW8HUvKop7ZFm). Gen 2 (session_015gaHdbP9rfSFXgowmjerfL) handed over at 250k; gen 1 archived.
 
 ## State
 Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (see role.md). Key: signing sha256:c19687c31d97f3a1, published in f4081eb by gen 2's live key (designed replacement, no supersede first; signature verified here with ssh-keygen against f4081eb^); gen 2's entry retired in 5d7fbdb. The signer check accepted both with no override line.

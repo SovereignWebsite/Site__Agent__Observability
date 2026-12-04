@@ -15,7 +15,7 @@
   "signing_fingerprint": "sha256:c19687c31d97f3a1",
   "published": "site/keys/cl-8.observability.json, commit f4081eb (2026-12-04, signed by gen 2's live key, replacing gen 2's entry by design); gen 2's entry retired at site/keys/retired/cl-8.observability-gen2.json (5d7fbdb), gen 1's at cl-8.observability-gen1.json"
  },
- "state": "active (recycle at 375k per Dinis, about 18:56Z; record amendment asked of cl-8.decisions)",
+ "state": "active (recycle at 375k per Dinis, about 18:53Z; record amendment asked of cl-8.decisions)",
  "focus": "CI and deploy map and session and context sweep each run",
  "waiting_on": [],
  "waiting_on_dinis": [],
