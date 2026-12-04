@@ -86,6 +86,12 @@
    "agent": "cl-8.factory@dinis",
    "next_after": "01450dfe-1d0b-4bde-a384-a28bc87d24a7",
    "backfill_before": "df6397a6-9bf1-462f-9c56-3c5f9302b546"
+  },
+  "session_015gaHddDA93qgsLf63rJ7Yk": {
+   "agent": "cl-8.maestro@dinis gen 8",
+   "next_after": null,
+   "backfill_before": null,
+   "note": "added on conductor's word 14:59Z (key Site__Agent__Maestro 1beb824); read from the start in run 3"
   }
  },
  "list_sessions": {
