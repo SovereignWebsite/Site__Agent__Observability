@@ -8,8 +8,9 @@ Basis: signed record cl-8.decisions 2026-12-04__session-reporter (890baff). Brie
 2. For each: id, title, state, last update, waiting on whom. Check the title against its state and status.json v4: `<health> <activity> [📬] <role> <name>`; health 🟢 🟣 🟡 🔴 ⚫; activity ▶️ 🙋 ⏳ 💤 ⏸️; 📬 only while an answer to Dinis's question is unseen. Legend: status.json v4.1 (Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/status/status.json): ⏳ also for a wait on Dinis he has acknowledged; 🙋 only when Dinis must act in that session; paused in good order is 🟢 ⏸️.
    Before flagging a title, read the agent's now.md (public fetch) and the current legend; 📬 and ⏳ cannot be judged from list_sessions alone.
 3. Record when a question waits on Dinis (session and time), never his words.
-4. Flag title mismatches, stuck sessions, ⚫ sessions not archived and blockers that repeat across sessions to the owning conductor.
-5. Write reports under reports/cl-8/ here, one record per action, question, decision, blocker, message, hand-over or error (time, session, agent, from, to, refs, open/done). latest.json is always the newest.
+4. Flag a 🙋 with no cl-8.decisions attempt behind it (every ask to Dinis goes to cl-8.decisions first and reaches him only when decisions could not solve it, saying so, with the session link; Dinis ~02:56 UTC 4 Dec via cl-8.maestro, Site__Agent__Maestro a37b0c6; brief updated). To the session's conductor.
+5. Flag title mismatches, stuck sessions, ⚫ sessions not archived and blockers that repeat across sessions to the owning conductor.
+6. Write reports under reports/cl-8/ here, one record per action, question, decision, blocker, message, hand-over or error (time, session, agent, from, to, refs, open/done). latest.json is always the newest.
 
 ## What I never do
 - Read whole transcripts; list_events only for a session that looks wrong, filtered by kind, small pages.
