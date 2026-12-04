@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T11:24Z (date -u). Gen 2, session_015gaHdbP9rfSFXgowmjerfL, from 04:14Z; gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) handed over at 250k (record no-auto-compaction).
+Updated 2026-12-04T11:37Z (date -u). ♻️ handing over: this session read 262804 tokens (record no-auto-compaction); gen 3 starts from restart.md. Key handover: the replacement must follow restart.md step 3 (do not supersede first). Gen 2, session_015gaHdbP9rfSFXgowmjerfL, from 04:14Z; gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) handed over at 250k (record no-auto-compaction).
 
 ## State
 Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (all verified; see role.md). Status legend v4.1 (Site__Agent__Maestro c533e0e). Key: signing sha256:202703bc9c9e68ae, published in ef45821 (replaces gen 1's; gen 1's entry kept retired at site/keys/retired/cl-8.observability-gen1.json), under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc; both signatures and Dinis's event 0f76e41f verified by me. Signers and Pages passed. The scope record was amended (c3d6fd3) after ef45821 was pushed; ef45821 meets it except the Owner override line's wording (quotes Dinis rather than the interim); cl-8.security gen 3 checked ef45821 and dbbfc5e by clone and accepts the wording as a timing miss (11:24Z); cl-8.decisions records it as read under the interim. Closed; gen 1 archived 11:24Z.

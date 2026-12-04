@@ -15,12 +15,18 @@
   "signing_fingerprint": "sha256:202703bc9c9e68ae",
   "published": "site/keys/cl-8.observability.json, commit ef45821 (2026-12-04, signed with this key; owner override under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc); gen 1's entry retired at site/keys/retired/cl-8.observability-gen1.json"
  },
- "state": "active",
- "focus": "Sweeps of every cl-8 session; latest: purple check 11:11Z, context 11:09Z to 11:11Z",
- "waiting_on": [],
+ "state": "handing over (♻️ at 250k; read 262804 at 2026-12-04T11:37Z)",
+ "focus": "Handover: gen 3 to start from restart.md",
+ "waiting_on": [
+  {
+   "what": "gen 3 started from restart.md",
+   "from": "cl-8.observability.conductor@dinis gen 4 (session_015gaHddsSWuW8HUvKop7ZFm)",
+   "why": "I may not start sessions"
+  }
+ ],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-04T11:22Z",
+ "updated": "2026-12-04T11:37Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
