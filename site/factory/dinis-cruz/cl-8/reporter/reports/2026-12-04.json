@@ -1,0 +1,672 @@
+{
+ "account": "cl-8",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T14:01:03Z",
+ "records": [
+  {
+   "id": "2026-12-04T04:09:20Z/session_015gaHdcBLUVvLxR1NVuC3P6/8b0e53c4-928f-4702-8e3a-fad0b6272379",
+   "ts": "2026-12-04T04:09:20Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "Dinis asked how session starts work (only the parent starts a session) and typed the line that let gen 1 start gen 2",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "8b0e53c4-928f-4702-8e3a-fad0b6272379"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T04:10:15Z/session_015gaHdcBLUVvLxR1NVuC3P6/eb2292db-ec64-4a80-af4b-711c8db9f7ae",
+   "ts": "2026-12-04T04:10:15Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Gen 1 started cl-8.maestro gen 2 once Dinis typed the start line (answered in 55 s)",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "eb2292db-ec64-4a80-af4b-711c8db9f7ae"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T04:11:14Z/session_015gaHdcBLUVvLxR1NVuC3P6/2609f73f-1a82-4215-8f27-b7412b24fb94",
+   "ts": "2026-12-04T04:11:14Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Dinis asked which agent to talk to about the AWS work",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "2609f73f-1a82-4215-8f27-b7412b24fb94"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "aws"
+   ]
+  },
+  {
+   "id": "2026-12-04T04:11:32Z/session_015gaHdcBLUVvLxR1NVuC3P6/842a7724-c8ed-487f-8db9-7f4062abed0f",
+   "ts": "2026-12-04T04:11:32Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "Pointed Dinis to cl-8.aws.lambda gen 1 for the Lambda design (answered in 18 s)",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "842a7724-c8ed-487f-8db9-7f4062abed0f"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "aws"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:12:42Z/session_015gaHddPegBXAZddY4eDGfx/d16703a6-9f2c-4a33-9004-b967ad7130ed",
+   "ts": "2026-12-04T11:12:42Z",
+   "account": "cl-8",
+   "session": "session_015gaHddPegBXAZddY4eDGfx",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Gen 2 started gen 3 at about 560k tokens and stopped at about 603k, past the 600k it had planned to hand over by",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d16703a6-9f2c-4a33-9004-b967ad7130ed"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle",
+    "context"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:23:55Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/8e1470d5-0d37-4998-abac-3578253ecd56",
+   "ts": "2026-12-04T11:23:55Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "Dinis set two focuses for the day: the Send cell and secure compute (as summarised in the agent's answer)",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "8e1470d5-0d37-4998-abac-3578253ecd56"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "send",
+    "aws",
+    "focus"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:24:14Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/7c760178-437b-49d1-be03-804f1488fbc0",
+   "ts": "2026-12-04T11:24:14Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Dinis asked for the link to the AWS Lambda session that wrote the architecture",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "7c760178-437b-49d1-be03-804f1488fbc0"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "aws"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:25:26Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/97a81d6a-06a1-4194-88fb-be62e867d3ac",
+   "ts": "2026-12-04T11:25:26Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "Wrote the two focuses into a brief (answered in 91 s)",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "97a81d6a-06a1-4194-88fb-be62e867d3ac"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "focus"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:26:04Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/fce33487-edd8-4118-8093-fcdc1c31e35f",
+   "ts": "2026-12-04T11:26:04Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "Sent Dinis the cl-8.aws.lambda gen 2 session link (answered in 110 s)",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "fce33487-edd8-4118-8093-fcdc1c31e35f"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "aws"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:27:10Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/20eca204-e869-4a80-927e-adf8cfc9f162",
+   "ts": "2026-12-04T11:27:10Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "Dinis added a third focus: a services cell",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "20eca204-e869-4a80-927e-adf8cfc9f162"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "services",
+    "focus"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:27:47Z/session_015gaHdc5WjbPFDfv3Y5PQNZ/f2968edb-af47-48c9-8806-8b25bb93fab3",
+   "ts": "2026-12-04T11:27:47Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "No services cell existed yet; pointed Dinis to cl-8.strategy gen 3 for it (answered in 37 s)",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "f2968edb-af47-48c9-8806-8b25bb93fab3"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T11:47:31Z/session_015gaHddHcnE8uWGmc7GcNug/3e9931f0-ac4f-4aee-8804-2f39226071f6",
+   "ts": "2026-12-04T11:47:31Z",
+   "account": "cl-8",
+   "session": "session_015gaHddHcnE8uWGmc7GcNug",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Gen 4 archived padel conductor gen 4 and started maestro gen 5 at about 241k tokens",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "3e9931f0-ac4f-4aee-8804-2f39226071f6"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:04:18Z/session_015gaHdajt19RHTLMM7xYs4X/ff02e0ce-baa8-4573-9196-a619c230f048",
+   "ts": "2026-12-04T13:04:18Z",
+   "account": "cl-8",
+   "session": "session_015gaHdajt19RHTLMM7xYs4X",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Gen 5 handed over to gen 6 at about 235k tokens",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ff02e0ce-baa8-4573-9196-a619c230f048"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:05:07Z/session_015gaHdajt19RHTLMM7xYs4X/4afec07c-affc-48e4-a87c-7d0b70abf419",
+   "ts": "2026-12-04T13:05:07Z",
+   "account": "cl-8",
+   "session": "session_015gaHdajt19RHTLMM7xYs4X",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "cl-8.account.conductor gen 4 reached about 308k tokens, past the 300k limit, because it checked its agents' usage but not its own; gen 5 was started",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4afec07c-affc-48e4-a87c-7d0b70abf419"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "account",
+    "recycle",
+    "context"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:44:58Z/session_015gaHdd9iXPgri233uMHsqM/05020be2-8dae-43f4-98d5-bfc380275fcb",
+   "ts": "2026-12-04T13:44:58Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd9iXPgri233uMHsqM",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "Reported that cl-8.decisions signed question 24 (the Send repository) as a record; Dinis's word was typed in cl-8.factory's session, not read at source by this reporter",
+   "from": "cl-8.decisions",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "05020be2-8dae-43f4-98d5-bfc380275fcb",
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "commit": "39a2c0f"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "send",
+    "decisions"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:49:17Z/session_015gaHdd9iXPgri233uMHsqM/1a59c1fa-fe1e-4c85-bcfb-c4639f89d2b3",
+   "ts": "2026-12-04T13:49:17Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd9iXPgri233uMHsqM",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Gen 6 started gen 7 at about 255k tokens, over the 250k hand-over line",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1a59c1fa-fe1e-4c85-bcfb-c4639f89d2b3"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "maestro",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:52:31Z/session_015gaHdd8cYVGbL6zq3HK43A/cfbeaab6-f033-46fd-8cf9-4597dd0067a9",
+   "ts": "2026-12-04T13:52:31Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "decision",
+   "summary": "Dinis asked for the reporter here: \"we need that one here so that we can start to have a collection of all sorts of metrics\"",
+   "from": "dinis",
+   "to": "cl-8.maestro",
+   "by_human": true,
+   "refs": {
+    "event": "cfbeaab6-f033-46fd-8cf9-4597dd0067a9"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "reporter"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:53:18Z/session_015gaHdd8cYVGbL6zq3HK43A/1d6e44b8-536b-4544-a11a-e0d6347b933e",
+   "ts": "2026-12-04T13:53:18Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "Answered that the reporter was only partly adopted and asked for the full version (answered in 47 s); record cl-8-reporter followed",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1d6e44b8-536b-4544-a11a-e0d6347b933e",
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "commit": "3e6eae7"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "reporter"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:53:43Z/session_015gaHdd8cYVGbL6zq3HK43A/1414691d-6c25-4a12-8e6b-659337b0bd42",
+   "ts": "2026-12-04T13:53:43Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "cl-8.decisions re-filed the api.send.sgit.ai question as four choices, for Dinis to answer in cl-8.aws.lambda's session",
+   "from": "cl-8.decisions",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1414691d-6c25-4a12-8e6b-659337b0bd42",
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "commit": "7e07e8b"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "aws",
+    "send"
+   ]
+  },
+  {
+   "id": "2026-12-04T13:58:21Z/session_015gaHdd8cYVGbL6zq3HK43A/3f27c5c7-8631-454a-ab50-c2a678ddfe6f",
+   "ts": "2026-12-04T13:58:21Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "handover",
+   "summary": "Started cl-8.aws.conductor gen 5 because gen 4 reached about 245k tokens",
+   "from": "cl-8.maestro",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "3f27c5c7-8631-454a-ab50-c2a678ddfe6f"
+   },
+   "status": "done",
+   "needs": "none",
+   "tags": [
+    "aws",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdcsLHCH4yFsxKTpVfd",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's push line for SovereignWebsite__IaC and his yes to F-CL8-8, typed in its own session",
+   "from": "cl-8.factory",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "factory",
+    "iac"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddctQDa6Tg9c1aVreK",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddctQDa6Tg9c1aVreK",
+   "agent": "cl-8.account.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on the same IaC push word in cl-8.factory gen 4's session; then retires factory gen 1's key (cl-8.decisions item 11)",
+   "from": "cl-8.account.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "account",
+    "factory"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdehBtWCnuykqLcSiot",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis to pick Way A or Way B for the Send site release; the SRI fix (security finding C1) waits on it",
+   "from": "cl-8.send.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "send",
+    "security"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdbDbNq5RRXHXWdxpia",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbDbNq5RRXHXWdxpia",
+   "agent": "cl-8.aws.iam@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's yes, via cl-8.decisions, to apply the reviewed change to the live role, and to confirm the role's trust policy (F1d)",
+   "from": "cl-8.aws.iam",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "aws",
+    "iam"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHda2gXZVF5MnamQUQdb",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHda2gXZVF5MnamQUQdb",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis: turn on Pages from GitHub Actions, sign off the F-0003 briefing (cde7ba4) and the post's closing line, and answer a naming question",
+   "from": "cl-8.services.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdbTqdgV6sq1RxKXA89",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbTqdgV6sq1RxKXA89",
+   "agent": "cl-8.services.research@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's sign-off of its F-0003 work",
+   "from": "cl-8.services.research",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdb2Xcny12F5bHcfvXy",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb2Xcny12F5bHcfvXy",
+   "agent": "cl-8.services.infographic@dinis",
+   "kind": "blocker",
+   "summary": "F-0002 delivery page waits on Dinis's sign-off and a repository Pages setting",
+   "from": "cl-8.services.infographic",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdcQvo9TB5PPeDBnKDE",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcQvo9TB5PPeDBnKDE",
+   "agent": "cl-8.tools.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Video Recorder waits on Dinis's digest item 6 and F-CL8-6",
+   "from": "cl-8.tools.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddWJGpefSjq2FFMHqq",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddWJGpefSjq2FFMHqq",
+   "agent": "cl-8.padel-movie.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Three drafts wait on Dinis",
+   "from": "cl-8.padel-movie.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddQQZa2daokF7mCxqM",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddQQZa2daokF7mCxqM",
+   "agent": "cl-8.padel.studio@dinis",
+   "kind": "blocker",
+   "summary": "Two asks wait on Dinis's yes",
+   "from": "cl-8.padel.studio",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdd9h2iufrhN1YdnAhJ",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd9h2iufrhN1YdnAhJ",
+   "agent": "a padel site keeper (name withheld)",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's answers to its questions 1 to 4 and 6",
+   "from": "a padel site keeper (name withheld)",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdejUZiaiKzifsJo8gc",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdejUZiaiKzifsJo8gc",
+   "agent": "a padel site agent (name withheld)",
+   "kind": "blocker",
+   "summary": "Two asks for Dinis open in cl-8.decisions",
+   "from": "a padel site agent (name withheld)",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  }
+ ]
+}

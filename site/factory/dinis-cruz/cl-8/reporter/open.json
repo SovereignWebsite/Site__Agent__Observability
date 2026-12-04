@@ -1,0 +1,273 @@
+{
+ "account": "cl-8",
+ "generated": "2026-12-04T14:01:03Z",
+ "open": [
+  {
+   "id": "2026-12-04T13:53:43Z/session_015gaHdd8cYVGbL6zq3HK43A/1414691d-6c25-4a12-8e6b-659337b0bd42",
+   "ts": "2026-12-04T13:53:43Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "cl-8.decisions re-filed the api.send.sgit.ai question as four choices, for Dinis to answer in cl-8.aws.lambda's session",
+   "from": "cl-8.decisions",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1414691d-6c25-4a12-8e6b-659337b0bd42",
+    "repo": "SovereignWebsite/Site__Agent__Decisions",
+    "commit": "7e07e8b"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "aws",
+    "send"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdcsLHCH4yFsxKTpVfd",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's push line for SovereignWebsite__IaC and his yes to F-CL8-8, typed in its own session",
+   "from": "cl-8.factory",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "factory",
+    "iac"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddctQDa6Tg9c1aVreK",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddctQDa6Tg9c1aVreK",
+   "agent": "cl-8.account.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on the same IaC push word in cl-8.factory gen 4's session; then retires factory gen 1's key (cl-8.decisions item 11)",
+   "from": "cl-8.account.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "account",
+    "factory"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdehBtWCnuykqLcSiot",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis to pick Way A or Way B for the Send site release; the SRI fix (security finding C1) waits on it",
+   "from": "cl-8.send.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "send",
+    "security"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdbDbNq5RRXHXWdxpia",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbDbNq5RRXHXWdxpia",
+   "agent": "cl-8.aws.iam@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's yes, via cl-8.decisions, to apply the reviewed change to the live role, and to confirm the role's trust policy (F1d)",
+   "from": "cl-8.aws.iam",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "aws",
+    "iam"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHda2gXZVF5MnamQUQdb",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHda2gXZVF5MnamQUQdb",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis: turn on Pages from GitHub Actions, sign off the F-0003 briefing (cde7ba4) and the post's closing line, and answer a naming question",
+   "from": "cl-8.services.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdbTqdgV6sq1RxKXA89",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbTqdgV6sq1RxKXA89",
+   "agent": "cl-8.services.research@dinis",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's sign-off of its F-0003 work",
+   "from": "cl-8.services.research",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdb2Xcny12F5bHcfvXy",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb2Xcny12F5bHcfvXy",
+   "agent": "cl-8.services.infographic@dinis",
+   "kind": "blocker",
+   "summary": "F-0002 delivery page waits on Dinis's sign-off and a repository Pages setting",
+   "from": "cl-8.services.infographic",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "services"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdcQvo9TB5PPeDBnKDE",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcQvo9TB5PPeDBnKDE",
+   "agent": "cl-8.tools.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Video Recorder waits on Dinis's digest item 6 and F-CL8-6",
+   "from": "cl-8.tools.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "tools"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddWJGpefSjq2FFMHqq",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddWJGpefSjq2FFMHqq",
+   "agent": "cl-8.padel-movie.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Three drafts wait on Dinis",
+   "from": "cl-8.padel-movie.conductor",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHddQQZa2daokF7mCxqM",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHddQQZa2daokF7mCxqM",
+   "agent": "cl-8.padel.studio@dinis",
+   "kind": "blocker",
+   "summary": "Two asks wait on Dinis's yes",
+   "from": "cl-8.padel.studio",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdd9h2iufrhN1YdnAhJ",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd9h2iufrhN1YdnAhJ",
+   "agent": "a padel site keeper (name withheld)",
+   "kind": "blocker",
+   "summary": "Waits on Dinis's answers to its questions 1 to 4 and 6",
+   "from": "a padel site keeper (name withheld)",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:01:03Z/session_015gaHdejUZiaiKzifsJo8gc",
+   "ts": "2026-12-04T14:01:03Z",
+   "account": "cl-8",
+   "session": "session_015gaHdejUZiaiKzifsJo8gc",
+   "agent": "a padel site agent (name withheld)",
+   "kind": "blocker",
+   "summary": "Two asks for Dinis open in cl-8.decisions",
+   "from": "a padel site agent (name withheld)",
+   "to": "dinis",
+   "by_human": false,
+   "refs": {
+    "source": "list_sessions post-turn summary"
+   },
+   "status": "open",
+   "needs": "dinis",
+   "tags": [
+    "padel"
+   ]
+  }
+ ]
+}

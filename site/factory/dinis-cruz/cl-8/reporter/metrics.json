@@ -1,0 +1,119 @@
+{
+ "account": "cl-8",
+ "generated": "2026-12-04T14:01:03Z",
+ "window": {
+  "from": "2026-12-03T14:35:06Z",
+  "to": "2026-12-04T14:01:03Z"
+ },
+ "sessions": {
+  "total": 116,
+  "by_status": {
+   "running": 9,
+   "archived": 73,
+   "idle": 33,
+   "retired": 1
+  },
+  "not_archived_by_bucket": {
+   "working": 9,
+   "blocked": 6,
+   "completed": 22,
+   "review_ready": 6
+  }
+ },
+ "agents": {
+  "roles": 40,
+  "generations": 114,
+  "recycles": 74,
+  "duplicate_starts": 2,
+  "most_generations": [
+   [
+    "cl-8.maestro@dinis",
+    7
+   ],
+   [
+    "cl-8.decisions@dinis",
+    7
+   ],
+   [
+    "cl-8.account.conductor@dinis",
+    6
+   ],
+   [
+    "cl-8.aws.iam@dinis",
+    6
+   ],
+   [
+    "cl-8.observability.conductor@dinis",
+    5
+   ],
+   [
+    "cl-8.crm.conductor@dinis",
+    5
+   ]
+  ]
+ },
+ "recycles_past_limit": [
+  {
+   "agent": "cl-8.maestro@dinis gen 2",
+   "tokens": "about 603k",
+   "planned": "600k",
+   "event": "34590334"
+  },
+  {
+   "agent": "cl-8.account.conductor@dinis gen 4",
+   "tokens": "about 308k",
+   "limit": "300k",
+   "event": "4afec07c"
+  }
+ ],
+ "cost_usd": {
+  "basis": "list price, cumulative total_cost_usd at each session's newest result read",
+  "maestro_by_gen": {
+   "g1": 56.16,
+   "g2": 43.15,
+   "g3": 8.56,
+   "g4": 6.76,
+   "g5": 10.64,
+   "g6": 9.49,
+   "g7": 4.9
+  },
+  "maestro_g7_note": "still running; 4.90 at its result 38d28729 (13:58:25Z)",
+  "maestro_total": 139.66,
+  "other_sessions": "not read this run"
+ },
+ "tokens": {
+  "context_usage": "not sampled this run; hand-over points read from the maestro line: gen 2 about 603k, gen 4 about 241k, gen 5 about 235k, gen 6 about 255k"
+ },
+ "time_to_answer_dinis_s": {
+  "samples": [
+   55,
+   18,
+   91,
+   110,
+   37,
+   47
+  ],
+  "median": 51.0,
+  "max": 110,
+  "scope": "Dinis's messages typed in the maestro line"
+ },
+ "open": {
+  "questions": 1,
+  "blockers": 12,
+  "waiting_on_dinis": 13
+ },
+ "records": {
+  "total": 32,
+  "by_kind": {
+   "message": 3,
+   "handover": 6,
+   "question": 3,
+   "action": 6,
+   "error": 1,
+   "decision": 1,
+   "blocker": 12
+  },
+  "by_human": 6
+ },
+ "scope": "Run 1: session records for all 116 cl-8 sessions (list_sessions); events (user, result) for the cl-8.maestro line only: gen 7 read in full, gens 1 to 6 newest page each. Other sessions start from a cursor next run."
+}
