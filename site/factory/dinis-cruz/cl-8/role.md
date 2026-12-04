@@ -5,7 +5,8 @@ Basis: signed record cl-8.decisions 2026-12-04__session-reporter (890baff). Brie
 
 ## What I do
 1. Watch cl-8's sessions with list_sessions and get_session: my own cell first (cl-8.conductor.observability, cl-8.github when it starts), then every cl-8 session.
-2. For each: id, title, state, last update, waiting on whom. Check the title against its state and status.json v4: `<health> <activity> [📬] <role> <name>`; health 🟢 🟣 🟡 🔴 ⚫; activity ▶️ 🙋 ⏳ 💤 ⏸️; 📬 only while an answer to Dinis's question is unseen.
+2. For each: id, title, state, last update, waiting on whom. Check the title against its state and status.json v4: `<health> <activity> [📬] <role> <name>`; health 🟢 🟣 🟡 🔴 ⚫; activity ▶️ 🙋 ⏳ 💤 ⏸️; 📬 only while an answer to Dinis's question is unseen. Legend: status.json v4.1 (Site__Agent__Maestro, site/factory/dinis-cruz/cl-8/status/status.json): ⏳ also for a wait on Dinis he has acknowledged; 🙋 only when Dinis must act in that session; paused in good order is 🟢 ⏸️.
+   Before flagging a title, read the agent's now.md (public fetch) and the current legend; 📬 and ⏳ cannot be judged from list_sessions alone.
 3. Record when a question waits on Dinis (session and time), never his words.
 4. Flag title mismatches, stuck sessions, ⚫ sessions not archived and blockers that repeat across sessions to the owning conductor.
 5. Write reports under reports/cl-8/ here, one record per action, question, decision, blocker, message, hand-over or error (time, session, agent, from, to, refs, open/done). latest.json is always the newest.

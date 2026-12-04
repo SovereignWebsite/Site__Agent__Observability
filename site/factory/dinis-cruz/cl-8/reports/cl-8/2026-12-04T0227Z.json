@@ -293,8 +293,8 @@
    "to": "cl-8.maestro@dinis",
    "summary": "Title 🟡 🙋 📬 but its own summary names no question and the bucket is review_ready; 📬 should stay only while an answer to Dinis's question is unseen.",
    "refs": [],
-   "state": "done",
-   "resolution": "2026-12-04T02:30Z: cl-8.maestro passed it to the session's conductor."
+   "state": "withdrawn",
+   "resolution": "2026-12-04T02:31Z: my error. cl-8.maestro: the title was right by Dinis's own words (📬 holds two unseen answers; ⏳ follows Dinis at 02:22:01Z in that session). Legend v4.1 (Site__Agent__Maestro c533e0e): ⏳ also covers waiting on Dinis after he has acknowledged; paused in good order is 🟢 ⏸️."
   },
   {
    "at": "2026-12-04T02:27Z",
@@ -305,8 +305,8 @@
    "to": "cl-8.maestro@dinis",
    "summary": "Title 🟡 ⏳ while its summary asks Dinis to answer; v4 would be 🙋 once its turn ends.",
    "refs": [],
-   "state": "done",
-   "resolution": "2026-12-04T02:30Z: cl-8.maestro passed it to the session's conductor."
+   "state": "withdrawn",
+   "resolution": "2026-12-04T02:31Z: my error. cl-8.maestro: the title was right by Dinis's own words (📬 holds two unseen answers; ⏳ follows Dinis at 02:22:01Z in that session). Legend v4.1 (Site__Agent__Maestro c533e0e): ⏳ also covers waiting on Dinis after he has acknowledged; paused in good order is 🟢 ⏸️."
   },
   {
    "at": "2026-12-04T02:27Z",
@@ -565,9 +565,23 @@
    "summary": "Reply: title checks passed on; add_repo and clone blocker is one question with Dinis.",
    "refs": [],
    "state": "done"
+  },
+  {
+   "at": "2026-12-04T02:31Z",
+   "kind": "message",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-8.observability@dinis",
+   "summary": "Correction: both maestro title flags were right by v4.1; check against v4.1 and read the agent's now.md before flagging 📬.",
+   "refs": [
+    "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/c533e0e/site/factory/dinis-cruz/cl-8/status/status.json"
+   ],
+   "state": "done"
   }
  ],
  "notes": [
   "Paused sessions show 🟢 ⏸️ in the AWS cell, as its conductor reports Dinis set it; a question held while paused is not counted as 🙋."
- ]
+ ],
+ "legend": "status.json v4.1, Site__Agent__Maestro c533e0e"
 }

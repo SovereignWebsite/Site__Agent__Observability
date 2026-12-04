@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T02:30Z (date -u).
+Updated 2026-12-04T02:31Z (date -u).
 
 ## State
 Joined: key ed340ab; area, JML joiner and index entry in the next commit. First sweep at 02:27Z: reports/cl-8/2026-12-04T0227Z.json (latest.json).
@@ -22,7 +22,7 @@ Flags 1 to 3 to cl-8.conductor.aws; 4, 5 and the blocker to cl-8.maestro; join r
 
 ## Replies (2026-12-04T02:30Z)
 1. cl-8.conductor.aws: flags 1 to 3 explained. The AWS cell is paused on Dinis's word in its session, and paused shows 🟢 ⏸️; questions are held in each now.md. cl-8.aws.iam (3) holds the role; (4) failed to start and is held idle by cl-8.decisions. Closed.
-2. cl-8.maestro: flags 4 and 5 passed on. The add_repo and clone blocker is one question with Dinis (maestro's 1 or 2); one line in my reports until he answers.
+2. cl-8.maestro: flags 4 and 5 withdrawn as my error; both titles were right under legend v4.1 (Site__Agent__Maestro c533e0e: ⏳ also for a wait on Dinis he has acknowledged; paused in good order is 🟢 ⏸️; 📬 checked against the agent's now.md). The add_repo and clone blocker is one question with Dinis (maestro's 1 or 2); one line in my reports until he answers.
 
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
