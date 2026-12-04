@@ -406,6 +406,19 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 4 Dec 11:23 wake ----
+WAKE_ARCH = []   # the abp and homepage wakes of 3 Dec were repointed to live sessions by 4 Dec 11:25; all 7 enabled wakes name live sessions
+ROT_NOTE = "Real-time mode (maestro, 2 Dec 13:05): few wakes remain, and about 50 sessions created in the 1 to 4 Dec rotations are not yet in this view, so their context and cost are not shown. On 4 Dec 11:25 all 7 enabled wakes pointed at live sessions (the two that pointed at archived sessions on 3 Dec were repointed)."
+GET11 = {"cl-6.maestro@dinis":(384543,35.49,"IDLE","Old articles: keep the notice pages and unpublish, or archive the old edition; Wikidata read line; dados.gov.pt robots.txt question; Collection reset line")}
+TIME11 = {"cl-6.maestro@dinis":"09:58"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET11: t[5],t[6],t[7],t[9]=GET11[n]; RD[n]="11:25 (4 Dec)"
+    if n in TIME11: t[8]=TIME11[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -466,6 +479,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME11: return "2026-12-04"
     if n in TIME10: return "2026-12-03"
     if n in TIME9: return "2026-12-02"
     if n in TIME8: return "2026-12-01" if n not in ("cl-6.translator@PrompTugal",) else "2026-11-30"
@@ -547,7 +561,7 @@ tr.hot{background:var(--hot)}tr.warn{background:var(--warn)}.skip{position:absol
 <li><strong>Close to 50% (45 to 50%):</strong> """ + e(", ".join(summary["near_half"]) or "none") + """.</li>
 <li><strong>Within 10% of the auto-compaction threshold (784,000 tokens):</strong> """ + e(", ".join(summary["near_compaction"]) or "none") + """.</li>
 <li><strong>More repositories than the rest:</strong> """ + e(", ".join(summary["more_repos_than_expected"]) or "none") + """. Its grant is not readable from here, so this is a count, not a breach.</li>
-<li><strong>A wake firing into an archived session:</strong> two found on 3 Dec at 11:25 (abp and homepage, listed under archived sessions).</li>
+<li><strong>A wake firing into an archived session:</strong> none on 4 Dec at 11:25 (the abp and homepage wakes that pointed at archived sessions on 3 Dec have been repointed).</li>
 <li><strong>Idle or blocked with a needs_action:</strong> """ + str(len(summary["idle_with_needs_action"])) + """ sessions: """ + e(", ".join(summary["idle_with_needs_action"])) + """.</li>
 <li><strong>Live with no wake found:</strong> """ + str(len(summary["live_without_wake"])) + """ sessions (the table says which).</li>
 </ul>

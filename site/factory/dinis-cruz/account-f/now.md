@@ -88,3 +88,6 @@ The current maestro is session_016CrbJMSzAa1985cd4uAnq7 (checked against the ses
 
 ## 3 Dec 11:23 wake (real-time mode)
 Current maestro: session_016CrbJM3hT3m6mFttzyj9V1 (tenth, 36.5%, replaces ...MSzAa1985cd4uAnq7, archived 10:51). Two enabled wakes point at ARCHIVED sessions: the abp wake (trig_01MzAd3...) and the homepage wake (trig_01DhEHh...). Blocked on a permission prompt: observability@PrompTugal (website add_repo P27), scout.lvt.2 (signing command), library successor (push). I did not read modes.md (no access), so I list the enabled wakes for the maestro to compare. About 40 sessions from the rotations are not in the view.
+
+## 4 Dec 11:23 wake (real-time mode)
+Current maestro: session_016CrbJK661QtBtfLBmMd5LP (eleventh, 38.5%; the tenth was archived 3 Dec 12:06). All 7 enabled wakes point at live sessions: the abp and homepage wakes flagged on 3 Dec were repointed, and security's too. Blocked on a permission prompt or access: reader (Wikidata list 4), dev.ios (GitHub App access to the iOS repo), sources.dev (push d9760b9, abcfc52), collection (force-push word). About 50 sessions from the rotations are not in the view.
