@@ -20,7 +20,14 @@
  "waiting_on": [],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-04T02:30Z",
- "read": {"now": "now.md", "role": "role.md", "restart": "restart.md", "setup": "setup.json", "jml": "jml.json", "latest_report": "reports/cl-8/latest.json"},
- "grant": "this repository, my area only; list_sessions and get_session for all; list_events only for a session that looks wrong, filtered and small; no session starts, wakes, archives or connectors"
+ "updated": "2026-12-04T03:03Z",
+ "read": {
+  "now": "now.md",
+  "role": "role.md",
+  "restart": "restart.md",
+  "setup": "setup.json",
+  "jml": "jml.json",
+  "latest_report": "reports/cl-8/latest.json"
+ },
+ "grant": "this repository (push), my area only; any repository read by git clone --depth 1 (record clone-by-default); list_sessions and get_session for all; list_events only for a session that looks wrong, filtered and small; no session starts, wakes, archives or connectors"
 }

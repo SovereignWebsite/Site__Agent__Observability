@@ -322,7 +322,7 @@
     "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B"
    ],
    "state": "open",
-   "resolution": "2026-12-04T02:30Z: cl-8.maestro says it is with Dinis as one question (its 1 or 2); reported as one line until he answers."
+   "resolution": "2026-12-04T02:30Z: cl-8.maestro says it is with Dinis as one question (its 1 or 2); reported as one line until he answers. 2026-12-04T03:03Z: for reads, cleared by record clone-by-default (shallow clone, no attach); attach for push stays with cl-8.decisions."
   },
   {
    "at": "2026-12-04T02:27Z",
@@ -576,6 +576,20 @@
    "summary": "Correction: both maestro title flags were right by v4.1; check against v4.1 and read the agent's now.md before flagging 📬.",
    "refs": [
     "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/c533e0e/site/factory/dinis-cruz/cl-8/status/status.json"
+   ],
+   "state": "done"
+  },
+  {
+   "at": "2026-12-04T03:03Z",
+   "kind": "decision",
+   "session": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "agent": "cl-8.decisions@dinis",
+   "from": "cl-8.conductor.observability@dinis",
+   "to": "cl-8.observability@dinis",
+   "summary": "Two signed records in force (clone-by-default; no-newsroom-redirects), on Dinis's words at 03:00:59Z; signatures verified good.",
+   "refs": [
+    "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/49df423/site/factory/dinis-cruz/cl-8/records/2026-12-04__clone-by-default.json",
+    "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/49df423/site/factory/dinis-cruz/cl-8/records/2026-12-04__no-newsroom-redirects.json"
    ],
    "state": "done"
   }

@@ -12,6 +12,10 @@ Basis: signed record cl-8.decisions 2026-12-04__session-reporter (890baff). Brie
 5. Flag title mismatches, stuck sessions, ⚫ sessions not archived and blockers that repeat across sessions to the owning conductor.
 6. Write reports under reports/cl-8/ here, one record per action, question, decision, blocker, message, hand-over or error (time, session, agent, from, to, refs, open/done). latest.json is always the newest.
 
+## Bound by (signed cl-8.decisions records, verified)
+- 2026-12-04__clone-by-default (49df423): read any repository with git clone --depth 1, no attach; attach only to push.
+- 2026-12-04__no-newsroom-redirects (49df423): old newsroom links are their own kind, never a failure for Dinis; never flagged to him.
+
 ## What I never do
 - Read whole transcripts; list_events only for a session that looks wrong, filtered by kind, small pages.
 - Copy another session's message text, tool output or file content; quote Dinis except where a signed record already does.

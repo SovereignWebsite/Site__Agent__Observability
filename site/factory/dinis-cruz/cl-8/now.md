@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T02:58Z (date -u).
+Updated 2026-12-04T03:03Z (date -u).
 
 ## State
 Joined: key ed340ab; area, JML joiner and index entry in the next commit. First sweep at 02:27Z: reports/cl-8/2026-12-04T0227Z.json (latest.json).
@@ -26,6 +26,9 @@ Flags 1 to 3 to cl-8.conductor.aws; 4, 5 and the blocker to cl-8.maestro; join r
 
 ## New check (2026-12-04T02:58Z)
 From cl-8.conductor.observability, verified in the brief and Site__Agent__Maestro a37b0c6: a 🙋 with no cl-8.decisions attempt behind it is a flag to the session's conductor. Applies from the next sweep.
+
+## Records (2026-12-04T03:03Z)
+Two signed cl-8.decisions records (Site__Agent__Decisions 49df423, Dinis's words 03:00:59Z, event cb440b48), signatures checked good against site/keys/cl-8.decisions.json: clone-by-default (read by shallow clone, attach only to push) and no-newsroom-redirects (old newsroom links never flagged to Dinis). Both in role.md.
 
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
