@@ -1,9 +1,9 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T11:22Z (date -u). Gen 2, session_015gaHdbP9rfSFXgowmjerfL, from 04:14Z; gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) handed over at 250k (record no-auto-compaction).
+Updated 2026-12-04T11:24Z (date -u). Gen 2, session_015gaHdbP9rfSFXgowmjerfL, from 04:14Z; gen 1 (session_015gaHdaHPKETBnJWtTqfZ2A) handed over at 250k (record no-auto-compaction).
 
 ## State
-Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (all verified; see role.md). Status legend v4.1 (Site__Agent__Maestro c533e0e). Key: signing sha256:202703bc9c9e68ae, published in ef45821 (replaces gen 1's; gen 1's entry kept retired at site/keys/retired/cl-8.observability-gen1.json), under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc; both signatures and Dinis's event 0f76e41f verified by me. Signers and Pages passed.
+Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (all verified; see role.md). Status legend v4.1 (Site__Agent__Maestro c533e0e). Key: signing sha256:202703bc9c9e68ae, published in ef45821 (replaces gen 1's; gen 1's entry kept retired at site/keys/retired/cl-8.observability-gen1.json), under record 2026-12-04__key-replacement-by-design interim, scope per Site__Agent__Decisions 361e2bc; both signatures and Dinis's event 0f76e41f verified by me. Signers and Pages passed. The scope record was amended (c3d6fd3) after ef45821 was pushed; ef45821 meets it except the Owner override line's wording (quotes Dinis rather than the interim); cl-8.decisions gen 4 confirmed, cl-8.security gen 3 judges whether it stands; no history rewrite.
 
 ## Latest
 0. 🟣 sweep 11:09Z to 11:11Z: reports/cl-8/2026-12-04T1111Z-purple.json. Six workers were 🟣 with keys published; all read 🟢 by about 11:10Z. Over 300k then: cl-8.maestro gen 2 (now archived), cl-8.aws.conductor gen 2, cl-8.padel-movie.conductor, cl-8.observability gen 1.
@@ -17,7 +17,7 @@ Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-a
 3. Titles outside v4.1: 🔨 on cl-8.crm.vault-share; no health colour on cl-8.factory.
 
 ## Current sessions to message
-cl-8.maestro gen 3 session_015gaHdc5WjbPFDfv3Y5PQNZ (from about 11:15Z; key Site__Agent__Maestro site/keys/cl-8.maestro-3.json 1435d96, as reported by my conductor; gen 2 archived); cl-8.decisions gen 3 session_015gaHdbUu8WvPme2i3fmRib (from about 04:19Z; gen 2 session_015gaHdbzyeJ1J3BfM2un89t; verify records against the key current at signing); my conductor cl-8.observability.conductor@dinis gen 3 session_015gaHdaPzvmaGBob3mqt8ui from 05:46Z (gen 2 session_015gaHde22wh7LCeAtrDpwwy retiring; renamed area-first from cl-8.conductor.observability).
+cl-8.maestro gen 3 session_015gaHdc5WjbPFDfv3Y5PQNZ (from about 11:15Z; key Site__Agent__Maestro site/keys/cl-8.maestro-3.json 1435d96, as reported by my conductor; gen 2 archived); cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF (from about 11:24Z; gen 4 session_015gaHdej5FnnKNiVs2KMuJf); my conductor cl-8.observability.conductor@dinis gen 3 session_015gaHdaPzvmaGBob3mqt8ui from 05:46Z (gen 2 session_015gaHde22wh7LCeAtrDpwwy retiring; renamed area-first from cl-8.conductor.observability).
 
 ## Next
 Titles: conductors now named area first (e.g. cl-8.aws.conductor), per Dinis relayed by cl-8.maestro gen 2 (Site__Agent__Maestro 834d746); check in the next title sweep. Full title sweep against v4.1 and each agent's now.md (latest.json is from 02:27Z); decisions-first check on every 🙋 (cl-8.conductor.tools, cl-8.security, cl-8.aws.lambda); context bands each run.

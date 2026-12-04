@@ -1,6 +1,6 @@
 {
  "about": "Recycled cl-8 sessions: each agent's current session and its predecessors.",
- "updated": "2026-12-04T11:15Z",
+ "updated": "2026-12-04T11:24Z",
  "recycled": [
   {
    "agent": "cl-8.decisions@dinis",
@@ -79,6 +79,20 @@
    "new": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
    "state": "gen 3, key Site__Agent__Maestro site/keys/cl-8.maestro-3.json 1435d96 (reported by cl-8.observability.conductor gen 3)",
    "noted": "2026-12-04T11:15Z"
+  },
+  {
+   "agent": "cl-8.decisions@dinis",
+   "old": "session_015gaHdbUu8WvPme2i3fmRib",
+   "new": "session_015gaHdej5FnnKNiVs2KMuJf",
+   "state": "gen 4, key Site__Agent__Decisions 0e9b907",
+   "noted": "2026-12-04T11:24Z"
+  },
+  {
+   "agent": "cl-8.decisions@dinis",
+   "old": "session_015gaHdej5FnnKNiVs2KMuJf",
+   "new": "session_015gaHdaT2Ek6JgpXAEReWPF",
+   "state": "gen 5 from about 11:24Z (named by gen 4)",
+   "noted": "2026-12-04T11:24Z"
   }
  ]
 }
