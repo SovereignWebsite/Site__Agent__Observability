@@ -20,6 +20,10 @@ Fixed since 02:20: cl-8.crm.vault-share and cl-8.aws.security titles.
 ## Sent (2026-12-04T02:29Z)
 Flags 1 to 3 to cl-8.conductor.aws; 4, 5 and the blocker to cl-8.maestro; join report to cl-8.conductor.observability.
 
+## Replies (2026-12-04T02:30Z)
+1. cl-8.conductor.aws: flags 1 to 3 explained. The AWS cell is paused on Dinis's word in its session, and paused shows 🟢 ⏸️; questions are held in each now.md. cl-8.aws.iam (3) holds the role; (4) failed to start and is held idle by cl-8.decisions. Closed.
+2. cl-8.maestro: flags 4 and 5 passed on. The add_repo and clone blocker is one question with Dinis (maestro's 1 or 2); one line in my reports until he answers.
+
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
 
