@@ -1,0 +1,24 @@
+# Now: cl-8.observability@dinis
+
+Updated 2026-12-04T02:30Z (date -u).
+
+## State
+Joined: key ed340ab; area, JML joiner and index entry in the next commit. First sweep at 02:27Z: reports/cl-8/2026-12-04T0227Z.json (latest.json).
+
+## First sweep, 4 Dec 02:27Z
+27 sessions listed, 2 archived, 25 active. cl-8.github not started yet. 14 sessions have a question waiting on Dinis (by title or own summary): cl-8.maestro, cl-8.decisions, cl-8.factory, cl-8.conductor.aws, cl-8.conductor.crm, cl-8.conductor.gmail, cl-8.conductor.tools, cl-8.security, cl-8.counsel, cl-8.aws.lambda, cl-8.aws.iam (4), cl-8.crm.keeper, cl-8.crm.vault-share, cl-8.richard.padel.
+
+Flags:
+1. cl-8.aws.lambda: 🟢 ⏸️ while blocked on a question to Dinis (to cl-8.conductor.aws).
+2. cl-8.aws.iam (4): 🟢 ⏸️ while blocked on a permission (to cl-8.conductor.aws).
+3. cl-8.aws.iam (3): ⚫ at 02:20, now 🟢 ⏸️, running, not archived, while (4) is live too (to cl-8.conductor.aws).
+4. cl-8.conductor.crm: 🟡 🙋 📬 with no question in its own summary, bucket review_ready (to cl-8.maestro).
+5. cl-8.conductor.aws: 🟡 ⏳ while asking Dinis (to cl-8.maestro).
+6. Repeated blocker: permission for add_repo and clones of second repositories, in four places; one decision clears all (to cl-8.conductor.observability).
+Fixed since 02:20: cl-8.crm.vault-share and cl-8.aws.security titles.
+
+## Next
+A sweep at each wake or message; my own cell first. Waiting on nobody.
+
+## Usage
+One list_sessions, one get_session, no list_events.
