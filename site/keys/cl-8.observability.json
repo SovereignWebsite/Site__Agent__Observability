@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.observability@dinis",
   "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
-  "status": "active",
+  "status": "superseded",
   "fingerprint": "sha256:89f3317e610b0896",
   "signing_fingerprint": "sha256:cf7e2914ff6bebae",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJN1QaeMxcZdWu88g5k8bL6Jo8vK/902B27wj1gdW+roTboFBXrjTQNpEzBg7wVwF7e/p96V89DJZklfLzs9wVQ=",
@@ -13,5 +13,7 @@
     "fingerprint": "sha256:89f3317e610b0896",
     "signing_fingerprint": "sha256:cf7e2914ff6bebae"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_at": "2026-12-04T04:15Z",
+  "superseded_note": "Gen 1 session handing over at 250k (record no-auto-compaction); the gen 2 successor publishes its own key."
 }
