@@ -503,7 +503,8 @@
    "clouds": "not stated",
    "regions": [],
    "public_endpoints": [],
-   "notes": "not readable from this session"
+   "notes": "not readable from this session",
+   "note": "planned, not created; not a gap"
   },
   {
    "repository": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
@@ -1071,7 +1072,6 @@
  ],
  "run_state": "not readable: GitHub API refuses unattached repositories from this session; waits on the Actions collector (cl-8.github at Site__Agent__GitHub)",
  "gaps": [
-  "SovereignWebsite/AgileCell__Platform__AWS: clone failed (authentication prompt), so private or not existing; not mapped.",
   "No workflow run results or deploy history (GitHub API blocked); only the live version.json of each Pages site shows its last deployed commit, and each matches the cloned dev tip.",
   "SGraph-AI__App__Send Lambda deploy region comes from secrets (AWS_DEFAULT_REGION, SGRAPH_SEND__AWS_REGION): value not stated in files.",
   "SGraph-AI__App__Send: /api/info/version reports v1.35.0 on dev, main and prod hosts, while sgraph_ai_app_send/version on dev reads v0.34.6; how the two relate is not stated.",
@@ -1080,5 +1080,17 @@
   "SGraph-AI__App__Send Jekyll Pages site URL: not stated.",
   "The four Lambda cells and the base deploy no Lambda function: their workflows publish only GitHub Pages sites and GitHub Releases; AWS work is paused per Site__Agent__AWS cl-8/lambda/now.md.",
   "Version paths for vault, workspace and sgraph.ai hosts not tried (root only)."
- ]
+ ],
+ "planned": [
+  {
+   "repository": "SovereignWebsite/AgileCell__Platform__AWS",
+   "state": "planned, not created (cl-8.aws.conductor gen 3, relayed 11:36Z)"
+  }
+ ],
+ "owner_answers": {
+  "at": "2026-12-04T11:36Z",
+  "relayed_by": "cl-8.observability.conductor gen 4",
+  "send": "no corrections; test gates, OIDC and staging go into its plan; cannot list runs (no repository attached; SGraph-AI__App__Send outside its scope); version mismatch to its first product worker; Lambda region unknown to it",
+  "aws": "AgileCell__Platform__AWS planned, not created"
+ }
 }
