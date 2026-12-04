@@ -1,0 +1,203 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.observability@dinis",
+  "account": "cl-8",
+  "cell": "cells monitoring",
+  "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
+  "at": "2026-12-04T02:30Z",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed and session title",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "ed340ab",
+        "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' ed340ab",
+        "out": "cl-8.observability@dinis"
+      },
+      "note": "Session title: 🟣 ▶️ 🔭 cl-8.observability@dinis (set_session_title)."
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session link",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
+        "path": "site/factory/dinis-cruz/cl-8/agent.json"
+      },
+      "note": "First session of this agent; no predecessor."
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key, public half published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "ed340ab",
+        "path": "site/keys/cl-8.observability.json"
+      },
+      "note": "signing sha256:cf7e2914ff6bebae; first commit holds only the key file."
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "A commit of this session verifies against that key alone",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "commit": "ed340ab"
+      },
+      "note": "Signed with an SSH signature; the deploy's signer check result not yet seen."
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index entry",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/"
+      },
+      "note": "agent.json, now.md, role.md, restart.md, setup.json; entry in site/factory/index.json."
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/role.md"
+      },
+      "note": "Only Dinis in my own session; a signed cl-8.decisions record also counts."
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "The words that started me",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__session-reporter.json"
+      },
+      "note": "Record 890baff, quoting Dinis at 02:19:03Z (event f7f85d3d)."
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to, and cell",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/agent.json"
+      },
+      "note": "cl-8.conductor.observability@dinis; cells monitoring cell."
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I do and never do",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/role.md"
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "Each ABP in force read",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {},
+      "note": "Block-01 item C conditions read as quoted in the record; the ABP itself not yet read."
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "Each CLAUDE.md read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "CLAUDE.md"
+      },
+      "note": "This repository's."
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No HOLD.md",
+      "status": "done",
+      "proof": "public",
+      "evidence": {},
+      "note": "None in this repository at join."
+    },
+    {
+      "group": "repositories",
+      "id": "repos",
+      "label": "Repositories and access",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/setup.json"
+      },
+      "note": "Push to this repository; public reads of Conductor and Decisions by fetch and clone."
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors attached, granted, used",
+      "status": "done",
+      "proof": "self",
+      "evidence": {},
+      "note": "None used; none to be used (record condition)."
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "proof": "self",
+      "evidence": {},
+      "note": "Only my own session signing key, outside the repository."
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "proof": "self",
+      "evidence": {},
+      "note": ""
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Scheduled tasks that wake me",
+      "status": "n/a",
+      "proof": "self",
+      "evidence": {},
+      "note": "None yet."
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "label": "May I start or archive sessions, on whose word",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "path": "site/factory/dinis-cruz/cl-8/role.md"
+      },
+      "note": "No: read-only on sessions; flags go to the owning conductor."
+    }
+  ]
+}
