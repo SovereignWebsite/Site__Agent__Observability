@@ -76,7 +76,7 @@ main{{max-width:78rem;margin:0 auto;padding:2rem 1rem 3rem}}h1{{font-size:1.8rem
 .mark{{font:600 .78rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}}p,li{{max-width:62rem}}
 .tiles{{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.75rem;margin:1rem 0}}
 .tile{{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.75rem}}.tile b{{display:block;font-size:1.6rem}}.tile span{{color:var(--muted);font-size:.85rem}}
-.wrap{{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}}
+.wrap{{overflow-x:auto;outline-offset:2px;border:1px solid var(--line);border-radius:8px;background:var(--card)}}
 table{{border-collapse:collapse;width:100%;font-size:.85rem}}th,td{{padding:.35rem .5rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}}
 thead th{{position:sticky;top:0;background:var(--card)}}td.n{{text-align:right;font-variant-numeric:tabular-nums}}
 tr.hot{{background:var(--hot)}}tr.warn{{background:var(--warn)}}.skip{{position:absolute;left:-999px}}.skip:focus{{left:1rem;top:1rem}}
@@ -103,14 +103,14 @@ code{{font-size:.8rem}}
 </div>
 <h2>Sessions by context used</h2>
 <p>Bars run to 400k; the marks are 250k, 300k and 375k. Record 2026-12-04__recycle-at-375k moves the recycle line to 375k for the agent Dinis named; 250k stands for the rest until he settles the scope. Red rows are at or over 300k, amber 250k to 300k.</p>
-<div class="wrap"><table><thead><tr><th scope="col">Agent</th><th scope="col">Title</th><th scope="col">Status</th><th scope="col">Bucket</th><th scope="col">Tokens</th><th scope="col">Context</th><th scope="col">Session</th></tr></thead><tbody>
+<div class="wrap" tabindex="0" role="region" aria-label="Sessions by context used"><table><thead><tr><th scope="col">Agent</th><th scope="col">Title</th><th scope="col">Status</th><th scope="col">Bucket</th><th scope="col">Tokens</th><th scope="col">Context</th><th scope="col">Session</th></tr></thead><tbody>
 {srows}
 </tbody></table></div>
 <h2>Open flags</h2>
 <ul>{flags}</ul>
 <h2>Repositories and deploys</h2>
 <p>Each repository's tip on its branch against the version its live site reports. Amber rows: the live site does not match the tip.</p>
-<div class="wrap"><table><thead><tr><th scope="col">Repository</th><th scope="col">Branch</th><th scope="col">Tip</th><th scope="col">Live version</th><th scope="col">Matches tip</th><th scope="col">Built</th><th scope="col">Endpoints</th></tr></thead><tbody>
+<div class="wrap" tabindex="0" role="region" aria-label="Repositories and deploys"><table><thead><tr><th scope="col">Repository</th><th scope="col">Branch</th><th scope="col">Tip</th><th scope="col">Live version</th><th scope="col">Matches tip</th><th scope="col">Built</th><th scope="col">Endpoints</th></tr></thead><tbody>
 {chr(10).join(rrows)}
 </tbody></table></div>
 <h2>Live checks not answering 200</h2>
