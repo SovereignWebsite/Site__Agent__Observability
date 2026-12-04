@@ -1,0 +1,307 @@
+{
+ "schema": "cl-8.observability.context/1",
+ "at": "2026-12-04T04:13Z",
+ "agent": "cl-8.observability@dinis",
+ "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
+ "basis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/062a395/site/factory/dinis-cruz/cl-8/records/2026-12-04__no-auto-compaction.json",
+ "source": "list_sessions and get_session for every active cl-8 session, read 04:12Z to 04:13Z; no transcripts read",
+ "over_300k": [
+  {
+   "agent": "cl-8.crm.vault-share",
+   "session": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "link": "https://claude.ai/code/session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "title": "🟢 🔨 🛠️ cl-8.crm.vault-share@dinis",
+   "used_tokens": 761084,
+   "parent_conductor": "cl-8.conductor.crm (gen 1 parent; gen 2 now session_015gaHddpBJatmvaSUYJtvHE)",
+   "note": "URGENT: 23k from compaction at 784k; running; 🔨 is not in the v4.1 legend"
+  },
+  {
+   "agent": "cl-8.conductor.crm gen 1",
+   "session": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "link": "https://claude.ai/code/session_015gaHdcZVV6eJMcbsqMd5rM",
+   "title": "🟢 ▶️ 📬 🧭 cl-8.conductor.crm@dinis",
+   "used_tokens": 735420,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "URGENT: 49k from compaction; running; gen 2 started 04:11Z"
+  },
+  {
+   "agent": "cl-8.factory",
+   "session": "session_015gaHddopy7Uj8n2ps4xuff",
+   "link": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
+   "title": "♻️ ⏳ 🏭 cl-8.factory@dinis",
+   "used_tokens": 603480,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "handing over; asks how its successor starts; no health colour in title"
+  },
+  {
+   "agent": "cl-8.aws.lambda",
+   "session": "session_015gaHddsKKyg5jsbpfZCg1s",
+   "link": "https://claude.ai/code/session_015gaHddsKKyg5jsbpfZCg1s",
+   "title": "🟡 🙋 📬 🛠️ cl-8.aws.lambda@dinis",
+   "used_tokens": 589640,
+   "parent_conductor": "cl-8.conductor.aws (gen 1 parent; gen 2 now session_015gaHdaDUQUAkjchynTGfhK)",
+   "note": "no ♻️"
+  },
+  {
+   "agent": "cl-8.jml",
+   "session": "session_015gaHddTnU9KgfprcGnoNLs",
+   "link": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
+   "title": "🟢 ⏳ ♻️ 🪪 cl-8.jml@dinis",
+   "used_tokens": 548559,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "♻️ set"
+  },
+  {
+   "agent": "cl-8.aws.security",
+   "session": "session_015gaHdcUdXmn14M2QAsbqe8",
+   "link": "https://claude.ai/code/session_015gaHdcUdXmn14M2QAsbqe8",
+   "title": "🟢 ⏸️ 🛡️ cl-8.aws.security@dinis",
+   "used_tokens": 532970,
+   "parent_conductor": "cl-8.conductor.aws (gen 1 parent; gen 2 now session_015gaHdaDUQUAkjchynTGfhK)",
+   "note": "paused; no ♻️; security reviewer: title, state, context only"
+  },
+  {
+   "agent": "cl-8.crm.keeper",
+   "session": "session_015gaHddP7RoPk3QurNh7zcG",
+   "link": "https://claude.ai/code/session_015gaHddP7RoPk3QurNh7zcG",
+   "title": "🟢 ⏳ 🛠️ cl-8.crm.keeper@dinis",
+   "used_tokens": 530350,
+   "parent_conductor": "cl-8.conductor.crm (gen 1 parent; gen 2 now session_015gaHddpBJatmvaSUYJtvHE)",
+   "note": "no ♻️"
+  },
+  {
+   "agent": "cl-8.strategy",
+   "session": "session_015gaHdegf9H28BaMyWdBy8s",
+   "link": "https://claude.ai/code/session_015gaHdegf9H28BaMyWdBy8s",
+   "title": "🟢 ⏳ ♟️ cl-8.strategy@dinis",
+   "used_tokens": 469328,
+   "parent_conductor": "cl-8.conductor.account (gen 1 parent; gen 2 now session_015gaHdaH8gcxwjxGyHyP14L)",
+   "note": "asks who starts its successor; no ♻️"
+  },
+  {
+   "agent": "cl-8.aws.iam (3)",
+   "session": "session_015gaHdbWfJ2e3YLUoTYnbHz",
+   "link": "https://claude.ai/code/session_015gaHdbWfJ2e3YLUoTYnbHz",
+   "title": "🟢 ⏸️ 🛠️ cl-8.aws.iam@dinis (3)",
+   "used_tokens": 457273,
+   "parent_conductor": "cl-8.conductor.aws (gen 1 parent; gen 2 now session_015gaHdaDUQUAkjchynTGfhK)",
+   "note": "paused; no ♻️"
+  },
+  {
+   "agent": "cl-8.conductor.aws gen 1",
+   "session": "session_015gaHddXbuY55ww7xDEEZis",
+   "link": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+   "title": "🟡 ⏳ 🧭 cl-8.conductor.aws@dinis",
+   "used_tokens": 452963,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "gen 2 started 04:11Z; gen 1 title not yet ⚫ or ♻️"
+  },
+  {
+   "agent": "cl-8.accountant",
+   "session": "session_015gaHdb5u2jLRdPWwdEs5qb",
+   "link": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+   "title": "🟢 ⏳ 🧮 cl-8.accountant@dinis",
+   "used_tokens": 449024,
+   "parent_conductor": "cl-8.conductor.account (gen 1 parent; gen 2 now session_015gaHdaH8gcxwjxGyHyP14L)",
+   "note": "asks whether to start a successor; no ♻️"
+  },
+  {
+   "agent": "cl-8.conductor.account gen 1",
+   "session": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "link": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
+   "title": "⚫ 🧭 cl-8.conductor.account@dinis (gen 1)",
+   "used_tokens": 433596,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "handing to gen 2; running"
+  },
+  {
+   "agent": "cl-8.crm.email",
+   "session": "session_015gaHdbb8gkq5EEmUCCKJVC",
+   "link": "https://claude.ai/code/session_015gaHdbb8gkq5EEmUCCKJVC",
+   "title": "🟢 💤 🛠️ cl-8.crm.email@dinis",
+   "used_tokens": 405530,
+   "parent_conductor": "cl-8.conductor.crm (gen 1 parent; gen 2 now session_015gaHddpBJatmvaSUYJtvHE)",
+   "note": "no ♻️; bucket blocked with questions while title shows 💤"
+  },
+  {
+   "agent": "cl-8.conductor.observability gen 1",
+   "session": "session_015gaHdaTBfP1hCsVzgMLbdX",
+   "link": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+   "title": "⚫ ⏸️ ♻️ 🧭 cl-8.conductor.observability@dinis (1), now (2)",
+   "used_tokens": 357643,
+   "parent_conductor": "cl-8.maestro (gen 1 parent; gen 2 now session_015gaHddPegBXAZddY4eDGfx)",
+   "note": "recycled; ⚫ but not archived"
+  },
+  {
+   "agent": "cl-8.security",
+   "session": "session_015gaHddcx8PKamMQtxSQBJJ",
+   "link": "https://claude.ai/code/session_015gaHddcx8PKamMQtxSQBJJ",
+   "title": "🟡 🙋 🛡️ cl-8.security@dinis",
+   "used_tokens": 343080,
+   "parent_conductor": "cl-8.conductor.account (gen 1 parent; gen 2 now session_015gaHdaH8gcxwjxGyHyP14L)",
+   "note": "no ♻️; security reviewer: title, state, context only"
+  },
+  {
+   "agent": "cl-8.counsel",
+   "session": "session_015gaHdb9CD4BV8MNpyGauUt",
+   "link": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+   "title": "🟢 💤 📜 cl-8.counsel@dinis",
+   "used_tokens": 341174,
+   "parent_conductor": "cl-8.conductor.account (gen 1 parent; gen 2 now session_015gaHdaH8gcxwjxGyHyP14L)",
+   "note": "no ♻️"
+  },
+  {
+   "agent": "cl-8.maestro gen 1",
+   "session": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "link": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+   "title": "⚫ [archived] cl-8.maestro@dinis (gen 1), now cl-8.maestro@dinis (gen 2)",
+   "used_tokens": 333166,
+   "parent_conductor": "Dinis (top of the tree; started from the web)",
+   "note": "window 400k, compaction at 367k (34k away); title says archived but the session is not archived (idle)"
+  },
+  {
+   "agent": "cl-8.decisions gen 2",
+   "session": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "link": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+   "title": "🟢 ♻️ ⚖️ cl-8.decisions@dinis (gen 2)",
+   "used_tokens": 317522,
+   "parent_conductor": "cl-8.decisions gen 1 (archived), under cl-8.maestro",
+   "note": "♻️ set"
+  }
+ ],
+ "between_250k_and_300k": [
+  {
+   "agent": "cl-8.richard.padel",
+   "session": "session_015gaHdaNsTJTu8i8SdLaA4H",
+   "used_tokens": 295815,
+   "parent_conductor": "cl-8.conductor.crm (gen 1 parent; gen 2 now session_015gaHddpBJatmvaSUYJtvHE)"
+  }
+ ],
+ "under_250k": [
+  {
+   "agent": "cl-8.conductor.tools",
+   "session": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+   "used_tokens": 230056
+  },
+  {
+   "agent": "cl-8.conductor.gmail",
+   "session": "session_015gaHdePq8A4TsnZ8vE948w",
+   "used_tokens": 226128
+  },
+  {
+   "agent": "cl-8.aws.iam (4)",
+   "session": "session_015gaHdchzCrmpn4meJMJwgk",
+   "used_tokens": 239475
+  },
+  {
+   "agent": "cl-8.abp",
+   "session": "session_015gaHdcZxXDiojSYYZHfQcK",
+   "used_tokens": 185176
+  },
+  {
+   "agent": "cl-8.crm.padel",
+   "session": "session_015gaHddwycBDMoA4tbDqXAW",
+   "used_tokens": 171086
+  },
+  {
+   "agent": "cl-8.conductor.observability gen 2",
+   "session": "session_015gaHde22wh7LCeAtrDpwwy",
+   "used_tokens": 132841
+  },
+  {
+   "agent": "cl-8.observability (me)",
+   "session": "session_015gaHdaHPKETBnJWtTqfZ2A",
+   "used_tokens": 232276
+  },
+  {
+   "agent": "cl-8.maestro gen 2",
+   "session": "session_015gaHddPegBXAZddY4eDGfx",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.account gen 2",
+   "session": "session_015gaHdaH8gcxwjxGyHyP14L",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.aws gen 2",
+   "session": "session_015gaHdaDUQUAkjchynTGfhK",
+   "used_tokens": 0
+  },
+  {
+   "agent": "cl-8.conductor.crm gen 2",
+   "session": "session_015gaHddpBJatmvaSUYJtvHE",
+   "used_tokens": 0
+  }
+ ],
+ "archived": [
+  "session_015gaHdcsm5cEHeD8hpajT8B (cl-8.decisions gen 1)",
+  "session_015gaHdcRUHrKxkorkTftf2W (cl-8.mail.gmail)",
+  "session_015gaHdaUWntkFBAo8h7sovE",
+  "session_015gaHdcGPLcxEsmA31PCVLd"
+ ],
+ "flags": [
+  "Two sessions near compaction at 784k: cl-8.crm.vault-share 761k (running) and cl-8.conductor.crm gen 1 735k (running).",
+  "cl-8.maestro gen 1 at 333k of a 400k window (compaction 367k); title says [archived] but status is idle, not archived.",
+  "Recycled but not archived: cl-8.conductor.observability gen 1 (⚫), cl-8.maestro gen 1.",
+  "Two agents ask who starts their successor (cl-8.strategy, cl-8.accountant) and cl-8.factory asks the same: one blocker repeated three times.",
+  "Titles outside the v4.1 legend: 🔨 on cl-8.crm.vault-share; cl-8.factory has no health colour."
+ ],
+ "incidents": [
+  {
+   "at": "about 2026-12-04T03:02Z",
+   "kind": "compaction",
+   "agent": "cl-8.decisions@dinis gen 1",
+   "state": "recorded; session archived"
+  }
+ ],
+ "own_usage": {
+  "used_tokens_at_read": 232276,
+  "note": "near 250k; handover follows"
+ },
+ "recycled": [
+  {
+   "agent": "cl-8.decisions@dinis",
+   "old": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "new": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "new_key": "Site__Agent__Decisions b162b43",
+   "state": "recycled (after compaction about 03:02Z)",
+   "noted": "2026-12-04T03:15Z"
+  },
+  {
+   "agent": "cl-8.conductor.observability@dinis",
+   "old": "session_015gaHdaTBfP1hCsVzgMLbdX",
+   "new": "session_015gaHde22wh7LCeAtrDpwwy",
+   "state": "recycled at 329k, 03:07Z",
+   "noted": "2026-12-04T03:15Z"
+  },
+  {
+   "agent": "cl-8.maestro@dinis",
+   "old": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "new": "session_015gaHddPegBXAZddY4eDGfx",
+   "state": "gen 2 from 04:09Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.account@dinis",
+   "old": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "new": "session_015gaHdaH8gcxwjxGyHyP14L",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.aws@dinis",
+   "old": "session_015gaHddXbuY55ww7xDEEZis",
+   "new": "session_015gaHdaDUQUAkjchynTGfhK",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.crm@dinis",
+   "old": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "new": "session_015gaHddpBJatmvaSUYJtvHE",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
+  }
+ ]
+}

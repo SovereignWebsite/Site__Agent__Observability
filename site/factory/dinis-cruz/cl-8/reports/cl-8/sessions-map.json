@@ -1,6 +1,6 @@
 {
- "about": "Recycled cl-8 sessions: each agent's current session and its predecessors. Sweeps track the new id and mark the old one recycled.",
- "updated": "2026-12-04T03:15Z",
+ "about": "Recycled cl-8 sessions: each agent's current session and its predecessors.",
+ "updated": "2026-12-04T04:13Z",
  "recycled": [
   {
    "agent": "cl-8.decisions@dinis",
@@ -16,6 +16,34 @@
    "new": "session_015gaHde22wh7LCeAtrDpwwy",
    "state": "recycled at 329k, 03:07Z",
    "noted": "2026-12-04T03:15Z"
+  },
+  {
+   "agent": "cl-8.maestro@dinis",
+   "old": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "new": "session_015gaHddPegBXAZddY4eDGfx",
+   "state": "gen 2 from 04:09Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.account@dinis",
+   "old": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "new": "session_015gaHdaH8gcxwjxGyHyP14L",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.aws@dinis",
+   "old": "session_015gaHddXbuY55ww7xDEEZis",
+   "new": "session_015gaHdaDUQUAkjchynTGfhK",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
+  },
+  {
+   "agent": "cl-8.conductor.crm@dinis",
+   "old": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "new": "session_015gaHddpBJatmvaSUYJtvHE",
+   "state": "gen 2 from 04:11Z",
+   "noted": "2026-12-04T04:13Z"
   }
  ]
 }
