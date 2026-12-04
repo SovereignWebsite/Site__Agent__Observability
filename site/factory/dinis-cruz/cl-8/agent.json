@@ -4,7 +4,7 @@
  "owner": "dinis-cruz",
  "account": "cl-8",
  "cell": "cells monitoring (estate cell AgileCell__Observability__Estate, once it exists)",
- "conductor": "cl-8.conductor.observability@dinis (https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX)",
+ "conductor": "cl-8.conductor.observability@dinis (https://claude.ai/code/session_015gaHde22wh7LCeAtrDpwwy, from 03:07Z 4 Dec; previous session_015gaHdaTBfP1hCsVzgMLbdX recycled at 329k)",
  "role": "cl-8's session reporter: watches cl-8's sessions (own cell first), checks titles against state and status.json v4, records questions waiting on Dinis, flags mismatches, stuck or unarchived sessions and repeated blockers to the owning conductor",
  "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
  "started_by": "cl-8.conductor.observability@dinis, on signed record cl-8.decisions 2026-12-04__session-reporter (890baff)",
@@ -16,11 +16,11 @@
   "published": "site/keys/cl-8.observability.json (first commit ed340ab, signed with it)"
  },
  "state": "active",
- "focus": "First sweep done (reports/cl-8/2026-12-04T0227Z.json); flags sent to conductors",
+ "focus": "Session sweep (titles, questions, blockers) and context sweep (record no-auto-compaction) at each run; latest: reports/cl-8/latest.json and context-latest.json",
  "waiting_on": [],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-04T03:03Z",
+ "updated": "2026-12-04T03:07Z",
  "read": {
   "now": "now.md",
   "role": "role.md",

@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T03:03Z (date -u).
+Updated 2026-12-04T03:07Z (date -u).
 
 ## State
 Joined: key ed340ab; area, JML joiner and index entry in the next commit. First sweep at 02:27Z: reports/cl-8/2026-12-04T0227Z.json (latest.json).
@@ -32,6 +32,9 @@ Two signed cl-8.decisions records (Site__Agent__Decisions 49df423, Dinis's words
 
 ## Context sweep (2026-12-04T03:06Z)
 Record no-auto-compaction (062a395, signature good). 26 sessions read: 16 over 300k (including cl-8.decisions' outgoing session at 726k, compacted about 03:02Z), 1 between 250k and 300k (cl-8.counsel), 15 of those 17 without ♻️ in the title. cl-8.maestro at 244k of a 400k window (compaction at 367k). Report: reports/cl-8/2026-12-04T0306Z-context.json. Alerts to cl-8.maestro and cl-8.decisions.
+
+## Conductor recycled (2026-12-04T03:07Z)
+cl-8.conductor.observability is now session_015gaHde22wh7LCeAtrDpwwy (checked: its parent is the old session). Reports go there.
 
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
