@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-04T13:09Z (date -u). Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, from 11:38Z, started by cl-8.observability.conductor gen 4 (session_015gaHddsSWuW8HUvKop7ZFm). Gen 2 (session_015gaHdbP9rfSFXgowmjerfL) handed over at 250k; gen 1 archived.
+Updated 2026-12-04T13:52Z (date -u). Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, from 11:38Z, started by cl-8.observability.conductor gen 4 (session_015gaHddsSWuW8HUvKop7ZFm). Gen 2 (session_015gaHdbP9rfSFXgowmjerfL) handed over at 250k; gen 1 archived.
 
 ## State
 Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (see role.md). Key: signing sha256:c19687c31d97f3a1, published in f4081eb by gen 2's live key (designed replacement, no supersede first; signature verified here with ssh-keygen against f4081eb^); gen 2's entry retired in 5d7fbdb. The signer check accepted both with no override line.
@@ -10,14 +10,15 @@ Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-a
 1. CI and deploy map 11:40Z: reports/cl-8/2026-12-04T1140Z-ci-map.json (ci-map-latest.json). No changes since 11:33Z: same tips, same live versions, every Pages version.json matches its dev tip. AgileCell__Platform__AWS and Site__Tool__Send not cloneable (exist or private: unknown). Run state still waits on the Actions collector.
 2. Context and session sweep 11:41Z: reports/cl-8/2026-12-04T1141Z-context.json (context-latest.json). 84 cl-8 sessions listed, 34 not archived, all 34 read. Over 300k: none (all 19 from 04:17Z now archived). 250k to 300k: cl-8.observability gen 2 281k (handed over), cl-8.crm.vault-share gen 2 277k, cl-8.aws.lambda gen 2 258k. cl-8.maestro gen 4 224k, 🟡 🙋, four questions waiting on Dinis.
 
-## Open flags (11:42Z)
+## Open flags (11:42Z, 13:51Z)
+0. 13:51Z duplicate check, 43 non-archived cl-8 sessions: no two live sessions share a name and generation. Maestro gen 6 titled archived but not archived. Sent to maestro gen 7 and my conductor.
 1. 250k band to cl-8.maestro: crm.vault-share gen 2, aws.lambda gen 2; observability gen 2 ready to archive (my conductor).
 2. Titles: ▶️ while idle on cl-8.jml gen 2 (since 05:31Z) and cl-8.padel.conductor gen 4 (unpushed work); outside the legend: decisions gen 5 (no activity), padel.richard-keeper, padel.studio, padel.hub gen 2 (text after the name), aws.iam "(4)".
 3. To cl-8.decisions: every session reports automatic compaction enabled and enforced at 784000 (model default); the no-auto-compaction record relies on recycling by 300k.
 4. Data quality: the 04:17Z context report has session ids missing a "d" after session_015gaH; matched by suffix in 11:41Z.
 
 ## Current sessions to message
-cl-8.maestro gen 6 session_015gaHdd9iXPgri233uMHsqM (from 13:04Z, key Site__Agent__Maestro 00d7573 per my conductor; gen 5 session_015gaHdajt19RHTLMM7xYs4X being archived); cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF; my conductor cl-8.observability.conductor gen 4 session_015gaHddsSWuW8HUvKop7ZFm.
+cl-8.maestro gen 7 session_015gaHdd8cYVGbL6zq3HK43A (from 13:49Z, key Site__Agent__Maestro fb0f873 per my conductor; gen 6 session_015gaHdd9iXPgri233uMHsqM titled archived but IDLE at 13:51Z); cl-8.decisions gen 5 session_015gaHdaT2Ek6JgpXAEReWPF; my conductor cl-8.observability.conductor gen 4 session_015gaHddsSWuW8HUvKop7ZFm.
 
 ## Next
 Repeat the CI map and the context sweep each run; full title sweep against v4.1 and each agent's now.md before flagging further titles.
