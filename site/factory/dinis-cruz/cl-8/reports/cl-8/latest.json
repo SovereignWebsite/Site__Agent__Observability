@@ -597,5 +597,22 @@
  "notes": [
   "Paused sessions show 🟢 ⏸️ in the AWS cell, as its conductor reports Dinis set it; a question held while paused is not counted as 🙋."
  ],
- "legend": "status.json v4.1, Site__Agent__Maestro c533e0e"
+ "legend": "status.json v4.1, Site__Agent__Maestro c533e0e",
+ "recycled": [
+  {
+   "agent": "cl-8.decisions@dinis",
+   "old": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "new": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "new_key": "Site__Agent__Decisions b162b43",
+   "state": "recycled (after compaction about 03:02Z)",
+   "noted": "2026-12-04T03:15Z"
+  },
+  {
+   "agent": "cl-8.conductor.observability@dinis",
+   "old": "session_015gaHdaTBfP1hCsVzgMLbdX",
+   "new": "session_015gaHde22wh7LCeAtrDpwwy",
+   "state": "recycled at 329k, 03:07Z",
+   "noted": "2026-12-04T03:15Z"
+  }
+ ]
 }
