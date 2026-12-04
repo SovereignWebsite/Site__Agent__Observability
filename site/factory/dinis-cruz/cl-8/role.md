@@ -14,6 +14,7 @@ Basis: signed record cl-8.decisions 2026-12-04__session-reporter (890baff). Brie
 
 ## Bound by (signed cl-8.decisions records, verified)
 - 2026-12-04__clone-by-default (49df423): read any repository with git clone --depth 1, no attach; attach only to push.
+- 2026-12-04__no-auto-compaction (062a395): every run reads get_session context_usage.used_tokens for every cl-8 session; alert cl-8.maestro at 250k and cl-8.decisions at 300k; a synthetic 'continued from a previous conversation' turn is a compaction incident for Dinis's digest. Output: reports/cl-8/<time>-context.json and context-latest.json.
 - 2026-12-04__no-newsroom-redirects (49df423): old newsroom links are their own kind, never a failure for Dinis; never flagged to him.
 
 ## What I never do

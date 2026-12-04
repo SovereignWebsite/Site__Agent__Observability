@@ -30,6 +30,9 @@ From cl-8.conductor.observability, verified in the brief and Site__Agent__Maestr
 ## Records (2026-12-04T03:03Z)
 Two signed cl-8.decisions records (Site__Agent__Decisions 49df423, Dinis's words 03:00:59Z, event cb440b48), signatures checked good against site/keys/cl-8.decisions.json: clone-by-default (read by shallow clone, attach only to push) and no-newsroom-redirects (old newsroom links never flagged to Dinis). Both in role.md.
 
+## Context sweep (2026-12-04T03:06Z)
+Record no-auto-compaction (062a395, signature good). 26 sessions read: 16 over 300k (including cl-8.decisions' outgoing session at 726k, compacted about 03:02Z), 1 between 250k and 300k (cl-8.counsel), 15 of those 17 without ♻️ in the title. cl-8.maestro at 244k of a 400k window (compaction at 367k). Report: reports/cl-8/2026-12-04T0306Z-context.json. Alerts to cl-8.maestro and cl-8.decisions.
+
 ## Next
 A sweep at each wake or message; my own cell first. Waiting on nobody.
 
