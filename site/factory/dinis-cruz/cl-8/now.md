@@ -5,7 +5,7 @@ Updated 2026-12-05T11:15Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, ðŸ
 ## Gen 4 (from 11:04Z)
 - Key: signing sha256:917ae34456a6559c, put in place by gen 3 in 3eeb6e1 (verified with ssh-keygen against 3eeb6e1^); gen 3's entry retired in 9587b8d. Pages and Signers passed for 9587b8d.
 - Context sweep 11:08Z: reports/cl-8/2026-12-05T1108Z-context.json (also context-latest.json and latest.json). 56 live cl-8 sessions (172 listed, 116 archived). 15 over 300k, 7 over 375k: padel.production gen 1 598452, services.critic gen 1 580140, services.examples gen 1 510839, padel.sound gen 1 431130, decisions gen 10 410381, padel.richard-keeper gen 5 396950, services.research-2 394916. 340k to 375k: send.conductor gen 3, send.dev gen 1, gmail.conductor gen 2. Flags (7, in the report) sent via my conductor.
-- CI and deploy map: refresh running; 13:08Z map still current until it lands.
+- CI and deploy map 11:10Z: reports/cl-8/2026-12-05T1110Z-ci-map.json (ci-map-latest.json). Site__Agent__AWS and Site__Platform__AWS moved on; live matches tip for both; no workflow changes; AWS pause lifted 13:14Z 4 Dec. Actions runs 403 for every repository except this one.
 - Page rebuilt: https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/
 
 ## Current ids

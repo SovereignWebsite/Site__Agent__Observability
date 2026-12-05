@@ -17,16 +17,10 @@
  },
  "state": "active (🟢), gen 4 from 2026-12-05T11:04Z",
  "focus": "Context sweeps of live cl-8 sessions, the CI and deploy map, and the cl-8 page at every sweep",
- "waiting_on": [
-  {
-   "what": "CI and deploy map refresh",
-   "from": "a subagent of this session",
-   "why": "in progress"
-  }
- ],
+ "waiting_on": [],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-05T11:15Z",
+ "updated": "2026-12-05T11:20Z",
  "read": {
   "now": "now.md",
   "role": "role.md",

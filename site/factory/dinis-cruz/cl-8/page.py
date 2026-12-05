@@ -93,7 +93,7 @@ code{{font-size:.8rem}}
 <main id="main">
 <p class="mark">cl-8 · cl-8.observability@dinis</p>
 <h1>cl-8 sessions and deploys</h1>
-<p>Sessions read at {e(ctx.get('at'))} (UTC); deploy map read at {e(ci.get('at'))}. Built from <a href="reports/cl-8/context-latest.json">context-latest.json</a> and <a href="reports/cl-8/ci-map-latest.json">ci-map-latest.json</a>; it changes at each sweep. Workflow run results are not shown: this session cannot read GitHub Actions runs (they wait on the Actions collector).</p>
+<p>Sessions read at {e(ctx.get('at'))} (UTC); deploy map read at {e(ci.get('at'))}. Built from <a href="reports/cl-8/context-latest.json">context-latest.json</a> and <a href="reports/cl-8/ci-map-latest.json">ci-map-latest.json</a>; it changes at each sweep. Workflow run results are not shown: this session can read GitHub Actions runs only for this repository (the rest wait on the Actions collector).</p>
 <div class="tiles">
 <div class="tile"><b>{len(rows)}</b><span>live cl-8 sessions read</span></div>
 <div class="tile"><b>{len(ctx.get('over_300k', []))}</b><span>at or over 300k</span></div>
