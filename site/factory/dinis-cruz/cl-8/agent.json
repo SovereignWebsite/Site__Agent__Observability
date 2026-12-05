@@ -15,12 +15,18 @@
   "signing_fingerprint": "sha256:c19687c31d97f3a1",
   "published": "site/keys/cl-8.observability.json, commit f4081eb (2026-12-04, signed by gen 2's live key, replacing gen 2's entry by design); gen 2's entry retired at site/keys/retired/cl-8.observability-gen2.json (5d7fbdb), gen 1's at cl-8.observability-gen1.json"
  },
- "state": "active (recycle at 375k per Dinis, about 18:53Z; record amendment asked of cl-8.decisions)",
- "focus": "CI and deploy map and session and context sweep each run",
- "waiting_on": [],
+ "state": "handing over (♻️ at about 402k; line 375k) at 2026-12-05T11:02Z",
+ "focus": "Handover: gen 4 to start from restart.md",
+ "waiting_on": [
+  {
+   "what": "gen 4 started from restart.md",
+   "from": "cl-8.maestro gen 9 on conductor gen 6's brief",
+   "why": "I may not start sessions"
+  }
+ ],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-04T18:53Z",
+ "updated": "2026-12-05T11:02Z",
  "read": {
   "now": "now.md",
   "role": "role.md",

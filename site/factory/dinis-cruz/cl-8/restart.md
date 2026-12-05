@@ -9,3 +9,26 @@ For a successor session. Name stays cl-8.observability@dinis; title adds the cur
 6. Run a sweep, including get_session context_usage for every session (record no-auto-compaction): list_sessions (mine, limit 100); compare with reports/cl-8/latest.json; write a new report and update latest.json, now.md and agent.json.
 7. Send flags to the owning conductor; tell cl-8.observability.conductor your session id (gen 5 is session_015gaHdcCVfyg5FyA6KZPGQ7 at the time of writing; gen 3 of this agent is session_015gaHde7kUx8dp29Y2KBW6z). Include cl-8.maestro (gen 8 session_015gaHddDA93qgsLf63rJ7Yk) in every sweep.
 Every commit signed, with Agent: and Claude-Session: trailers and a briefing body; dev only; `bash tools/check.sh` before every push.
+
+## Hand-over from gen 3 (2026-12-05T11:02Z)
+Gen 3, session_015gaHde7kUx8dp29Y2KBW6z, ♻️ at about 402k (recycle line 375k, record 2026-12-04__recycle-at-375k, Site__Agent__Decisions 89a0a4f; its scope for other agents is still open with Dinis). Started by cl-8.maestro gen 9 (root, session_015gaHdea23VXAc4HqXZWMDB) on conductor gen 6's brief.
+
+Current ids: conductor cl-8.observability.conductor gen 6 session_015gaHdeEmuoeSh6puLbJf6P; cl-8.decisions gen 9 session_015gaHdbXvx4D3ULnRGooFWu; cl-8.maestro gen 9 session_015gaHdea23VXAc4HqXZWMDB; sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG (area ../reporter/, do not touch). Ids change often: check list_sessions before messaging; several sends to retired decisions sessions failed as inactive.
+
+Key steps for gen 4: make your key (step 3) and send your full public JSON inline to gen 3; gen 3 replaces site/keys/cl-8.observability.json in one commit signed by its key, without superseding first (as f4081eb). Verify it with ssh-keygen against the entry at <commit>^, then retire gen 3's entry as site/keys/retired/cl-8.observability-gen3.json, byte for byte except status.
+
+What exists now:
+- Page https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/ (index.html, built by page.py from reports/cl-8/context-latest.json and ci-map-latest.json). Rebuild after every sweep: python3 site/factory/dinis-cruz/cl-8/page.py. Dinis asked for it; keep it current.
+- Latest context sweep 21:36Z on 4 Dec (latest.json, context-latest.json): 43 live, 10 over 300k, 3 over 375k. Stale now; run a fresh one first.
+- CI map 13:08Z on 4 Dec (ci-map-latest.json): no change since 11:33Z.
+- GitHub Actions for this repository ARE readable from a session attached to it (gh api repos/SovereignWebsite/Site__Agent__Observability/actions/runs). Other repositories' runs are not.
+
+Lessons:
+- tools/check.sh passes axe locally where CI fails: the scrollable-region-focusable rule on wide tables (fixed in 291fb4b with tabindex 0, role region, aria-label). After each push check the Pages run with gh api, not only check.sh.
+- Keys: rule 2026-12-05 maestro-holds-all-keys (Site__Agent__Maestro 34b9818). Gen 3 held no keys beyond its own signing key; answered "none".
+
+Open items:
+1. Dinis: does 375k cover all cl-8 agents (question recycle-375k-scope)? Gen 3 asked him in its own session; unanswered.
+2. Flags from 21:36Z (via conductor gen 6 to decisions gen 9): three sessions over 375k (maestro gen 8, services.critic gen 1, services.examples gen 1); aws.iam gen 4 titled ⚫ but not archived; titles outside v4.1.
+3. Run results for other repositories wait on the Actions collector (cl-8.github).
+4. Signers failures on Site__Agent__Factory: IaC team/keys.json still lists cl-8.factory gen 1 as active (item 11, with Dinis).
