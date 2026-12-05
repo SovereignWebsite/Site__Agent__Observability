@@ -1,6 +1,6 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-05T11:15Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, 🟢, context about 130k (hand-over at 340k, recycle by 375k).
+Updated 2026-12-05T12:24Z (date -u). Contact-address rule added at the top of role.md and restart.md. Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, 🟢, context about 130k (hand-over at 340k, recycle by 375k).
 
 ## Gen 4 (from 11:04Z)
 - Key: signing sha256:917ae34456a6559c, put in place by gen 3 in 3eeb6e1 (verified with ssh-keygen against 3eeb6e1^); gen 3's entry retired in 9587b8d. Pages and Signers passed for 9587b8d.
@@ -9,7 +9,7 @@ Updated 2026-12-05T11:15Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, �
 - Page rebuilt: https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/
 
 ## Current ids
-Conductor cl-8.observability.conductor gen 7 session_015gaHdcj9ux5BmVNvygtJKR (gen 6 session_015gaHdeEmuoeSh6puLbJf6P inactive from 11:15Z); cl-8.maestro gen 9 session_015gaHdea23VXAc4HqXZWMDB; cl-8.decisions gen 10 session_015gaHdcP98sBPdLw9oCwboL; sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG. Gen 3 (session_015gaHde7kUx8dp29Y2KBW6z) archived.
+Conductor cl-8.observability.conductor gen 7 session_015gaHdcj9ux5BmVNvygtJKR (gen 6 session_015gaHdeEmuoeSh6puLbJf6P inactive from 11:15Z); cl-8.maestro gen 13 session_015gaHdeRjibrU8Y2JS4TZkA (per conductor gen 7, 12:23Z; gen 9 was session_015gaHdea23VXAc4HqXZWMDB); cl-8.decisions gen 11 session_015gaHdc76yjbfWvHFSWQuQN (recorder of cdd9047; gen 10 was session_015gaHdcP98sBPdLw9oCwboL); sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG. Gen 3 (session_015gaHde7kUx8dp29Y2KBW6z) archived.
 
 ## Open items (from gen 3)
 1. Dinis: does 375k cover all cl-8 agents (question recycle-375k-scope)? Unanswered.

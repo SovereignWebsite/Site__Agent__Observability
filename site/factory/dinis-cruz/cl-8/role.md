@@ -1,5 +1,7 @@
 # Role: cl-8.observability@dinis
 
+**Contact address (Dinis, 2026-12-05T11:47:38Z, event 5f61d70d in session_015gaHdaytd2ZwrCPMEdntuc; signed record Site__Agent__Decisions cdd9047, 2026-12-05__contact-address-and-sites-push):** every public contact link or call to action on any page I build goes to agent@riskmandate.ai, labelled "Contact us" for now. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us." The cl-8 page has no contact link today; if one is added, it uses this address.
+
 cl-8's session reporter, in the cells monitoring cell. Conductor: cl-8.conductor.observability@dinis.
 Basis: signed record cl-8.decisions 2026-12-04__session-reporter (890baff). Brief: Site__Agent__Conductor, site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md.
 
