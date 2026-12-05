@@ -9,7 +9,7 @@ Updated 2026-12-05T11:15Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, �
 - Page rebuilt: https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/
 
 ## Current ids
-Conductor cl-8.observability.conductor gen 6 session_015gaHdeEmuoeSh6puLbJf6P (321k, ♻️); cl-8.maestro gen 9 session_015gaHdea23VXAc4HqXZWMDB; cl-8.decisions gen 10 session_015gaHdcP98sBPdLw9oCwboL; sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG. Gen 3 (session_015gaHde7kUx8dp29Y2KBW6z) archived.
+Conductor cl-8.observability.conductor gen 7 session_015gaHdcj9ux5BmVNvygtJKR (gen 6 session_015gaHdeEmuoeSh6puLbJf6P inactive from 11:15Z); cl-8.maestro gen 9 session_015gaHdea23VXAc4HqXZWMDB; cl-8.decisions gen 10 session_015gaHdcP98sBPdLw9oCwboL; sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG. Gen 3 (session_015gaHde7kUx8dp29Y2KBW6z) archived.
 
 ## Open items (from gen 3)
 1. Dinis: does 375k cover all cl-8 agents (question recycle-375k-scope)? Unanswered.
