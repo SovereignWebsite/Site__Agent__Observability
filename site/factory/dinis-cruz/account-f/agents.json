@@ -1,10 +1,10 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-12-04T11:24Z",
+ "as_of": "2026-12-05T11:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
-  "Real-time mode (maestro, 2 Dec 13:05): few wakes remain, and about 50 sessions created in the 1 to 4 Dec rotations are not yet in this view, so their context and cost are not shown. On 4 Dec 11:25 all 7 enabled wakes pointed at live sessions (the two that pointed at archived sessions on 3 Dec were repointed).",
+  "Real-time mode (maestro, 2 Dec 13:05): few wakes remain, and about 60 sessions created in the 1 to 5 Dec rotations are not yet in this view, so their context and cost are not shown. On 5 Dec 11:25 all 7 enabled wakes pointed at live sessions. The current maestro is the twelfth (session_016CrbJNbUBdrASP1X3mRwgr).",
   "Grants: the ABP grants are in repositories outside my grant, so repositories attached are counted, not compared with a grant. The maestro's sessions.json and cost-events.json were read once (22:26) and are not yet joined row by row.",
   "Wakes: the newest 20 wakes of this account read at 22:25; older ones not re-read. Planned wakes come from the maestro's pending-wakes.md (public read-only clone, 26 Nov 22:26, SovereignWebsite/Site__Agent__Maestro__Claude__6, github.com)."
  ],
@@ -25,8 +25,9 @@
  "summary": {
   "sessions_live": 52,
   "archived_listed": 21,
-  "reported_cost_usd_total": 2535.12,
+  "reported_cost_usd_total": 2555.89,
   "handover_due": [
+   "cl-6.maestro@dinis",
    "cl-6.conductor@PrompTugal",
    "cl-6.security@dinis",
    "cl-6.reviewer@PrompTugal",
@@ -90,15 +91,16 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 384543,
-   "context_pct": 38.5,
-   "reported_cost_usd": 35.49,
+   "context_used": 595518,
+   "context_pct": 59.6,
+   "reported_cost_usd": 56.26,
    "status": "IDLE",
-   "last_activity": "09:58",
-   "context_read": "11:25 (4 Dec)",
-   "needs_action": "Old articles: keep the notice pages and unpublish, or archive the old edition; Wikidata read line; dados.gov.pt robots.txt question; Collection reset line",
+   "last_activity": "09:50",
+   "context_read": "11:25 (5 Dec)",
+   "needs_action": "Read the 41 old base-gov-pt texts for personal names; lift the freeze in cl-6.dev; Collection reset line; delete the fringe Route 53 record; HTTPS test on outreach",
    "wake": "36 * * * * (UTC, hourly)",
    "flags": [
+    "handover due (past 50% of the window)",
     "waiting on a person with a needs_action"
    ]
   },

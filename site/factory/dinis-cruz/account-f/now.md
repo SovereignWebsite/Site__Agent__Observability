@@ -91,3 +91,6 @@ Current maestro: session_016CrbJM3hT3m6mFttzyj9V1 (tenth, 36.5%, replaces ...MSz
 
 ## 4 Dec 11:23 wake (real-time mode)
 Current maestro: session_016CrbJK661QtBtfLBmMd5LP (eleventh, 38.5%; the tenth was archived 3 Dec 12:06). All 7 enabled wakes point at live sessions: the abp and homepage wakes flagged on 3 Dec were repointed, and security's too. Blocked on a permission prompt or access: reader (Wikidata list 4), dev.ios (GitHub App access to the iOS repo), sources.dev (push d9760b9, abcfc52), collection (force-push word). About 50 sessions from the rotations are not in the view.
+
+## 5 Dec 11:23 wake (real-time mode)
+Current maestro: the twelfth, session_016CrbJNbUBdrASP1X3mRwgr (replaced the eleventh 4 Dec 21:42), at 59.6% (595,518) after about 14 hours: handover due. All 7 enabled wakes still point at live sessions. Still blocked and already flagged: dev.ios (GitHub App permission for the iOS repo), reader (Wikidata list 4), collection (reset line), cell-sources (push 9439645), vault (key pin). About 60 sessions from the rotations are not in the view.
