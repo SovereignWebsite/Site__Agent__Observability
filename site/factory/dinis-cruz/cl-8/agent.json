@@ -6,27 +6,27 @@
  "cell": "cells monitoring (estate cell AgileCell__Observability__Estate, once it exists)",
  "conductor": "cl-8.observability.conductor@dinis gen 6 (https://claude.ai/code/session_015gaHdeEmuoeSh6puLbJf6P, per cl-8.maestro gen 8 at 18:55Z)",
  "role": "cl-8's session reporter: watches cl-8's sessions (own cell first), checks titles against state and status.json v4, records questions waiting on Dinis, flags mismatches, stuck or unarchived sessions and repeated blockers to the owning conductor",
- "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
+ "session": "https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW",
  "started_by": "cl-8.conductor.observability@dinis, on signed record cl-8.decisions 2026-12-04__session-reporter (890baff)",
  "basis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__session-reporter.json",
  "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/briefs/cl-8.observability.md",
  "key": {
-  "fingerprint": "sha256:2881cc3207ef8e25",
-  "signing_fingerprint": "sha256:c19687c31d97f3a1",
-  "published": "site/keys/cl-8.observability.json, commit f4081eb (2026-12-04, signed by gen 2's live key, replacing gen 2's entry by design); gen 2's entry retired at site/keys/retired/cl-8.observability-gen2.json (5d7fbdb), gen 1's at cl-8.observability-gen1.json"
+  "fingerprint": "sha256:3da56d7a5e42706e",
+  "signing_fingerprint": "sha256:917ae34456a6559c",
+  "published": "site/keys/cl-8.observability.json, commit 3eeb6e1 (2026-12-05, signed by gen 3's live key, replacing gen 3's entry by design); gen 3's entry retired at site/keys/retired/cl-8.observability-gen3.json (9587b8d); gen 2's and gen 1's also under site/keys/retired/"
  },
- "state": "handing over (♻️ at about 402k; line 375k) at 2026-12-05T11:02Z",
- "focus": "Handover: gen 4 to start from restart.md",
+ "state": "active (🟢), gen 4 from 2026-12-05T11:04Z",
+ "focus": "Context sweeps of live cl-8 sessions, the CI and deploy map, and the cl-8 page at every sweep",
  "waiting_on": [
   {
-   "what": "gen 4 started from restart.md",
-   "from": "cl-8.maestro gen 9 on conductor gen 6's brief",
-   "why": "I may not start sessions"
+   "what": "CI and deploy map refresh",
+   "from": "a subagent of this session",
+   "why": "in progress"
   }
  ],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-05T11:02Z",
+ "updated": "2026-12-05T11:15Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
@@ -38,5 +38,5 @@
   "latest_ci_map": "reports/cl-8/ci-map-latest.json"
  },
  "grant": "this repository (push), my area only; any repository read by git clone --depth 1 (record clone-by-default); list_sessions and get_session for all; list_events only for a session that looks wrong, filtered and small; no session starts, wakes, archives or connectors",
- "generation": "gen 3 from 2026-12-04T11:38Z, started by cl-8.observability.conductor gen 4; gen 2 session_015gaHdbP9rfSFXgowmjerfL handed over at 250k; gen 1 session_015gaHdaHPKETBnJWtTqfZ2A"
+ "generation": 4
 }

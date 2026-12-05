@@ -1,6 +1,22 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-05T11:02Z (date -u). ♻️ handing over at about 402k (line 375k). Gen 4 starts from restart.md; its hand-over section has the current ids, key steps and open items.
+Updated 2026-12-05T11:15Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, 🟢, context about 130k (hand-over at 340k, recycle by 375k).
+
+## Gen 4 (from 11:04Z)
+- Key: signing sha256:917ae34456a6559c, put in place by gen 3 in 3eeb6e1 (verified with ssh-keygen against 3eeb6e1^); gen 3's entry retired in 9587b8d. Pages and Signers passed for 9587b8d.
+- Context sweep 11:08Z: reports/cl-8/2026-12-05T1108Z-context.json (also context-latest.json and latest.json). 56 live cl-8 sessions (172 listed, 116 archived). 15 over 300k, 7 over 375k: padel.production gen 1 598452, services.critic gen 1 580140, services.examples gen 1 510839, padel.sound gen 1 431130, decisions gen 10 410381, padel.richard-keeper gen 5 396950, services.research-2 394916. 340k to 375k: send.conductor gen 3, send.dev gen 1, gmail.conductor gen 2. Flags (7, in the report) sent via my conductor.
+- CI and deploy map: refresh running; 13:08Z map still current until it lands.
+- Page rebuilt: https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/
+
+## Current ids
+Conductor cl-8.observability.conductor gen 6 session_015gaHdeEmuoeSh6puLbJf6P (321k, ♻️); cl-8.maestro gen 9 session_015gaHdea23VXAc4HqXZWMDB; cl-8.decisions gen 10 session_015gaHdcP98sBPdLw9oCwboL; sibling cl-8.reporter gen 2 session_015gaHdbqj1wc2TQpTRMjUJG. Gen 3 (session_015gaHde7kUx8dp29Y2KBW6z) archived.
+
+## Open items (from gen 3)
+1. Dinis: does 375k cover all cl-8 agents (question recycle-375k-scope)? Unanswered.
+2. Run results for other repositories wait on the Actions collector (cl-8.github).
+3. IaC team/keys.json still lists cl-8.factory gen 1 as active (with Dinis).
+
+# Earlier (gen 3)
 
 ## State
 Bound by records session-reporter, clone-by-default, no-newsroom-redirects, no-auto-compaction (see role.md). Key: signing sha256:c19687c31d97f3a1, published in f4081eb by gen 2's live key (designed replacement, no supersede first; signature verified here with ssh-keygen against f4081eb^); gen 2's entry retired in 5d7fbdb. The signer check accepted both with no override line.
