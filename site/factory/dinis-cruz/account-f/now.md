@@ -94,3 +94,6 @@ Current maestro: session_016CrbJK661QtBtfLBmMd5LP (eleventh, 38.5%; the tenth wa
 
 ## 5 Dec 11:23 wake (real-time mode)
 Current maestro: the twelfth, session_016CrbJNbUBdrASP1X3mRwgr (replaced the eleventh 4 Dec 21:42), at 59.6% (595,518) after about 14 hours: handover due. All 7 enabled wakes still point at live sessions. Still blocked and already flagged: dev.ios (GitHub App permission for the iOS repo), reader (Wikidata list 4), collection (reset line), cell-sources (push 9439645), vault (key pin). About 60 sessions from the rotations are not in the view.
+
+## 6 Dec 11:23 wake (real-time mode)
+Maestro (twelfth) is at 59.4% (594,325), unchanged since 5 Dec and already flagged; its title asks Dinis to recycle it. All 7 enabled wakes name live sessions. dev.ios (GitHub App permission) and sources.dev (push 9439645) have waited about 44 hours without a reply. New: the images cell (lead and genai helper) is blocked on a quote approval and a repository name.

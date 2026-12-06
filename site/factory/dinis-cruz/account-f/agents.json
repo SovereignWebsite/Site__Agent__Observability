@@ -1,6 +1,6 @@
 {
  "agent": "cl-6.observability@dinis",
- "as_of": "2026-12-05T11:24Z",
+ "as_of": "2026-12-06T11:24Z",
  "window_tokens": 1000000,
  "method": "list_sessions, get_session and list_triggers only; no transcript read. Cost is the figure each session reports (usage.cost_usd), not an invoice. Context is used_tokens at the time read.",
  "not_known": [
@@ -25,7 +25,7 @@
  "summary": {
   "sessions_live": 52,
   "archived_listed": 21,
-  "reported_cost_usd_total": 2555.89,
+  "reported_cost_usd_total": 2660.9,
   "handover_due": [
    "cl-6.maestro@dinis",
    "cl-6.conductor@PrompTugal",
@@ -91,13 +91,13 @@
    "model": "opus",
    "environment": "E1",
    "repos_attached": 1,
-   "context_used": 595518,
-   "context_pct": 59.6,
-   "reported_cost_usd": 56.26,
+   "context_used": 594325,
+   "context_pct": 59.4,
+   "reported_cost_usd": 161.27,
    "status": "IDLE",
-   "last_activity": "09:50",
-   "context_read": "11:25 (5 Dec)",
-   "needs_action": "Read the 41 old base-gov-pt texts for personal names; lift the freeze in cl-6.dev; Collection reset line; delete the fringe Route 53 record; HTTPS test on outreach",
+   "last_activity": "10:58",
+   "context_read": "11:25 (6 Dec)",
+   "needs_action": "Images repo name; recycle the maestro; refresh abp and data",
    "wake": "36 * * * * (UTC, hourly)",
    "flags": [
     "handover due (past 50% of the window)",

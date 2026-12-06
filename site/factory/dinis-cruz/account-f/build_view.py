@@ -431,6 +431,17 @@ for t in R:
     _R.append(tuple(t))
 R=_R
 
+# ---- delta of the 6 Dec 11:23 wake ----
+GET13 = {"cl-6.maestro@dinis":(594325,161.27,"IDLE","Images repo name; recycle the maestro; refresh abp and data")}
+TIME13 = {"cl-6.maestro@dinis":"10:58"}
+_R=[]
+for t in R:
+    t=list(t); n=t[0]
+    if n in GET13: t[5],t[6],t[7],t[9]=GET13[n]; RD[n]="11:25 (6 Dec)"
+    if n in TIME13: t[8]=TIME13[n]
+    _R.append(tuple(t))
+R=_R
+
 rows = []
 for n, proj, model, env, repos, ctx, cost, st, upd, needs, wake in R:
     pct = ctx / WINDOW
@@ -491,6 +502,7 @@ def _nw(w):
             if t > now and (best is None or t < best): best = t
     return best.strftime("%Y-%m-%dT%H:%MZ") if best else None   # Europe/Lisbon equals UTC in November
 def _date_of(n, upd):
+    if n in TIME13: return "2026-12-06"
     if n in TIME12: return "2026-12-05"
     if n in TIME11: return "2026-12-04"
     if n in TIME10: return "2026-12-03"
@@ -574,7 +586,7 @@ tr.hot{background:var(--hot)}tr.warn{background:var(--warn)}.skip{position:absol
 <li><strong>Close to 50% (45 to 50%):</strong> """ + e(", ".join(summary["near_half"]) or "none") + """.</li>
 <li><strong>Within 10% of the auto-compaction threshold (784,000 tokens):</strong> """ + e(", ".join(summary["near_compaction"]) or "none") + """.</li>
 <li><strong>More repositories than the rest:</strong> """ + e(", ".join(summary["more_repos_than_expected"]) or "none") + """. Its grant is not readable from here, so this is a count, not a breach.</li>
-<li><strong>A wake firing into an archived session:</strong> none on 5 Dec at 11:25 (the abp and homepage wakes that pointed at archived sessions on 3 Dec have been repointed).</li>
+<li><strong>A wake firing into an archived session:</strong> none on 6 Dec at 11:25 (the abp and homepage wakes that pointed at archived sessions on 3 Dec have been repointed).</li>
 <li><strong>Idle or blocked with a needs_action:</strong> """ + str(len(summary["idle_with_needs_action"])) + """ sessions: """ + e(", ".join(summary["idle_with_needs_action"])) + """.</li>
 <li><strong>Live with no wake found:</strong> """ + str(len(summary["live_without_wake"])) + """ sessions (the table says which).</li>
 </ul>
