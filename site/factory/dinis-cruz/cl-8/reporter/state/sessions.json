@@ -1,1050 +1,2103 @@
 {
-"account": "cl-8",
-"updated": "2026-12-04T14:01:03Z",
-"sessions": [
-{
-"id": "session_015gaHdcCVfyg5FyA6KZPGQ7",
-"agent": "cl-8.observability.conductor@dinis",
-"gen": "5",
-"created": "2026-12-04T13:57:02Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdd8cYVGbL6zq3HK43A"
-},
-{
-"id": "session_015gaHddb6kDxdPvVNfYvsUL",
-"agent": "cl-8.crm.keeper@dinis",
-"gen": "3",
-"created": "2026-12-04T13:56:57Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdbTvr2EMXtmrerPnpw"
-},
-{
-"id": "session_015gaHdaTyo6r68iNpZYKicw",
-"agent": "cl-8.reporter@dinis",
-"gen": "1",
-"created": "2026-12-04T13:55:24Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHddsSWuW8HUvKop7ZFm"
-},
-{
-"id": "session_015gaHdbJjwWv9QB11EuHFS8",
-"agent": "cl-8.aws.lambda@dinis",
-"gen": "4",
-"created": "2026-12-04T13:54:11Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdcJPtHHKNwrCtitCpD"
-},
-{
-"id": "session_015gaHdbTvr2EMXtmrerPnpw",
-"agent": "cl-8.crm.conductor@dinis",
-"gen": "5",
-"created": "2026-12-04T13:51:27Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdd8cYVGbL6zq3HK43A"
-},
-{
-"id": "session_015gaHddhjMSaX5sc4bmTjwY",
-"agent": "cl-8.factory@dinis",
-"gen": "4",
-"created": "2026-12-04T13:49:38Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddctQDa6Tg9c1aVreK"
-},
-{
-"id": "session_015gaHdd8cYVGbL6zq3HK43A",
-"agent": "cl-8.maestro@dinis",
-"gen": "7",
-"created": "2026-12-04T13:48:59Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdd9iXPgri233uMHsqM"
-},
-{
-"id": "session_015gaHdcsLHCH4yFsxKTpVfd",
-"agent": "cl-8.factory@dinis",
-"gen": "4",
-"created": "2026-12-04T13:48:44Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHdc2LVRxQFYUF97v8ap"
-},
-{
-"id": "session_015gaHddctQDa6Tg9c1aVreK",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "6",
-"created": "2026-12-04T13:48:17Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHdd9iXPgri233uMHsqM"
-},
-{
-"id": "session_015gaHdb97zuJAz9EFRaiFqT",
-"agent": "cl-8.decisions@dinis",
-"gen": "7",
-"created": "2026-12-04T13:45:27Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdc2LVRxQFYUF97v8ap"
-},
-{
-"id": "session_015gaHdehBtWCnuykqLcSiot",
-"agent": "cl-8.send.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T13:27:51Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHdd9iXPgri233uMHsqM"
-},
-{
-"id": "session_015gaHdbDbNq5RRXHXWdxpia",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "6",
-"created": "2026-12-04T13:26:09Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdcJPtHHKNwrCtitCpD"
-},
-{
-"id": "session_015gaHdcJPtHHKNwrCtitCpD",
-"agent": "cl-8.aws.conductor@dinis",
-"gen": "4",
-"created": "2026-12-04T13:20:46Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdd9iXPgri233uMHsqM"
-},
-{
-"id": "session_015gaHdbQM39s4g7i2CPbd2U",
-"agent": "cl-8.aws.lambda@dinis",
-"gen": "3",
-"created": "2026-12-04T13:16:19Z",
-"status": "retired",
-"bucket": "completed",
-"parent": "session_015gaHdeQDC5PR1nZiS9cSMY"
-},
-{
-"id": "session_015gaHdbCJ176yiktrFscLVC",
-"agent": "cl-8.services.critic@dinis",
-"gen": "1",
-"created": "2026-12-04T13:11:58Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHda2gXZVF5MnamQUQdb"
-},
-{
-"id": "session_015gaHddtDeh6DyGY2xuXJ6p",
-"agent": "cl-8.security@dinis",
-"gen": "4",
-"created": "2026-12-04T13:10:58Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHdc2LVRxQFYUF97v8ap"
-},
-{
-"id": "session_015gaHddqpXd9CNMXEwaYn6v",
-"agent": "cl-8.jml@dinis",
-"gen": "3",
-"created": "2026-12-04T13:06:23Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdc2LVRxQFYUF97v8ap"
-},
-{
-"id": "session_015gaHdc2LVRxQFYUF97v8ap",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "5",
-"created": "2026-12-04T13:04:41Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdajt19RHTLMM7xYs4X"
-},
-{
-"id": "session_015gaHdbvNKdjcjKkAi44zZi",
-"agent": "cl-8.services.outreach@dinis",
-"gen": "1",
-"created": "2026-12-04T13:04:27Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHda2gXZVF5MnamQUQdb"
-},
-{
-"id": "session_015gaHdd9iXPgri233uMHsqM",
-"agent": "cl-8.maestro@dinis",
-"gen": "6",
-"created": "2026-12-04T13:03:58Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdajt19RHTLMM7xYs4X"
-},
-{
-"id": "session_015gaHdbTqdgV6sq1RxKXA89",
-"agent": "cl-8.services.research@dinis",
-"gen": "1",
-"created": "2026-12-04T13:03:34Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHda2gXZVF5MnamQUQdb"
-},
-{
-"id": "session_015gaHdeYnsAiFaExCXD1mR4",
-"agent": "cl-8.strategy@dinis",
-"gen": "4",
-"created": "2026-12-04T13:03:29Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdcLuCbFVF89fH5VnSP"
-},
-{
-"id": "session_015gaHdbfLw6EnR8ZdHSyTsY",
-"agent": "cl-8.factory@dinis",
-"gen": "3",
-"created": "2026-12-04T12:03:30Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcLuCbFVF89fH5VnSP"
-},
-{
-"id": "session_015gaHdbRDPCrjwaUKz5MBt1",
-"agent": "cl-8.decisions@dinis",
-"gen": "6",
-"created": "2026-12-04T12:00:49Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcLuCbFVF89fH5VnSP"
-},
-{
-"id": "session_015gaHdadq8MiE7qXBxYh6sC",
-"agent": "cl-8.services.site@dinis",
-"gen": "1",
-"created": "2026-12-04T11:59:12Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHda2gXZVF5MnamQUQdb"
-},
-{
-"id": "session_015gaHdb2Xcny12F5bHcfvXy",
-"agent": "cl-8.services.infographic@dinis",
-"gen": "1",
-"created": "2026-12-04T11:59:10Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHda2gXZVF5MnamQUQdb"
-},
-{
-"id": "session_015gaHdcz2NV2ikbGRtZYxtM",
-"agent": "cl-8.padel.keeper-1@dinis",
-"gen": "2",
-"created": "2026-12-04T11:55:54Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddX1h3d1SezUCzvd98"
-},
-{
-"id": "session_015gaHdebAFpuvbp8m1V6Jkh",
-"agent": "cl-8.padel.keeper-2@dinis",
-"gen": "2",
-"created": "2026-12-04T11:54:54Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddX1h3d1SezUCzvd98"
-},
-{
-"id": "session_015gaHda2gXZVF5MnamQUQdb",
-"agent": "cl-8.services.conductor@dinis",
-"gen": "1",
-"created": "2026-12-04T11:51:58Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHdajt19RHTLMM7xYs4X"
-},
-{
-"id": "session_015gaHdajt19RHTLMM7xYs4X",
-"agent": "cl-8.maestro@dinis",
-"gen": "5",
-"created": "2026-12-04T11:47:16Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddHcnE8uWGmc7GcNug"
-},
-{
-"id": "session_015gaHdc8Dx7dnSZk21zfsTn",
-"agent": "cl-8.crm.vault-share@dinis",
-"gen": "3",
-"created": "2026-12-04T11:44:51Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdc2ZP2gJ3QKeyGGoFA"
-},
-{
-"id": "session_015gaHddX1h3d1SezUCzvd98",
-"agent": "cl-8.padel.conductor@dinis",
-"gen": "5",
-"created": "2026-12-04T11:44:23Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHddHcnE8uWGmc7GcNug"
-},
-{
-"id": "session_015gaHde7kUx8dp29Y2KBW6z",
-"agent": "cl-8.observability@dinis",
-"gen": "3",
-"created": "2026-12-04T11:37:59Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHddsSWuW8HUvKop7ZFm"
-},
-{
-"id": "session_015gaHddsSWuW8HUvKop7ZFm",
-"agent": "cl-8.observability.conductor@dinis",
-"gen": "4",
-"created": "2026-12-04T11:30:03Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHddHcnE8uWGmc7GcNug"
-},
-{
-"id": "session_015gaHdau1wC43cgN1Ns3JUv",
-"agent": "cl-8.send.conductor@dinis",
-"gen": "1",
-"created": "2026-12-04T11:27:00Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddHcnE8uWGmc7GcNug"
-},
-{
-"id": "session_015gaHdcHHexG8mZXeo28uvu",
-"agent": "cl-8.counsel@dinis",
-"gen": "4",
-"created": "2026-12-04T11:26:42Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdcLuCbFVF89fH5VnSP"
-},
-{
-"id": "session_015gaHddHcnE8uWGmc7GcNug",
-"agent": "cl-8.maestro@dinis",
-"gen": "4",
-"created": "2026-12-04T11:24:58Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
-},
-{
-"id": "session_015gaHdaT2Ek6JgpXAEReWPF",
-"agent": "cl-8.decisions@dinis",
-"gen": "5",
-"created": "2026-12-04T11:21:38Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcLuCbFVF89fH5VnSP"
-},
-{
-"id": "session_015gaHdc2ZP2gJ3QKeyGGoFA",
-"agent": "cl-8.crm.conductor@dinis",
-"gen": "4",
-"created": "2026-12-04T11:17:26Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
-},
-{
-"id": "session_015gaHdd9h2iufrhN1YdnAhJ",
-"agent": "cl-8.padel.keeper-3@dinis",
-"gen": "2",
-"created": "2026-12-04T11:16:49Z",
-"status": "idle",
-"bucket": "blocked",
-"parent": "session_015gaHdeYmtKmGjaKrq7DXeC"
-},
-{
-"id": "session_015gaHddvrdqREsYqPwNbU5g",
-"agent": "cl-8.gmail.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T11:16:19Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
-},
-{
-"id": "session_015gaHdeQDC5PR1nZiS9cSMY",
-"agent": "cl-8.aws.conductor@dinis",
-"gen": "3",
-"created": "2026-12-04T11:16:06Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
-},
-{
-"id": "session_015gaHddQQZa2daokF7mCxqM",
-"agent": "cl-8.padel.studio@dinis",
-"gen": "2",
-"created": "2026-12-04T11:13:55Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdeYmtKmGjaKrq7DXeC"
-},
-{
-"id": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
-"agent": "cl-8.maestro@dinis",
-"gen": "3",
-"created": "2026-12-04T11:12:18Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdeYmtKmGjaKrq7DXeC",
-"agent": "cl-8.padel.conductor@dinis",
-"gen": "4",
-"created": "2026-12-04T11:11:20Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdc7K91XkRiAPebnUUA",
-"agent": "cl-8.padel.hub@dinis",
-"gen": "2",
-"created": "2026-12-04T11:10:48Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdeQofMTaZn9xBixQFT"
-},
-{
-"id": "session_015gaHddWJGpefSjq2FFMHqq",
-"agent": "cl-8.padel-movie.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T11:10:34Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdejUZiaiKzifsJo8gc",
-"agent": "cl-8.padel.site-1@dinis",
-"gen": "3",
-"created": "2026-12-04T05:47:50Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdeQofMTaZn9xBixQFT"
-},
-{
-"id": "session_015gaHdaPzvmaGBob3mqt8ui",
-"agent": "cl-8.observability.conductor@dinis",
-"gen": "3",
-"created": "2026-12-04T05:46:50Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdeQofMTaZn9xBixQFT",
-"agent": "cl-8.padel.conductor@dinis",
-"gen": "3",
-"created": "2026-12-04T05:42:38Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHda4GWque7gxxxpoPY6",
-"agent": "cl-8.padel.keeper-2@dinis",
-"gen": "1",
-"created": "2026-12-04T05:38:40Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
-},
-{
-"id": "session_015gaHdeStBKpELvanVn9Z9u",
-"agent": "cl-8.padel.hub@dinis",
-"gen": "1",
-"created": "2026-12-04T05:33:47Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
-},
-{
-"id": "session_015gaHdcLuCbFVF89fH5VnSP",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "4",
-"created": "2026-12-04T05:28:11Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdcghaKqpKJLf8mTVN5",
-"agent": "cl-8.padel.keeper-3@dinis",
-"gen": "1",
-"created": "2026-12-04T05:27:13Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
-},
-{
-"id": "session_015gaHda9ej7JdDUENo5DZCf",
-"agent": "cl-8.security@dinis",
-"gen": "3",
-"created": "2026-12-04T05:26:15Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHde9KEfvqqTuoLKHH9q"
-},
-{
-"id": "session_015gaHddrXwTbavVx4cHCebA",
-"agent": "cl-8.padel.keeper-1@dinis",
-"gen": "1",
-"created": "2026-12-04T05:22:51Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
-},
-{
-"id": "session_015gaHdcDJJKCov5a4S1bRT9",
-"agent": "cl-8.strategy@dinis",
-"gen": "3",
-"created": "2026-12-04T05:22:32Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHde9KEfvqqTuoLKHH9q"
-},
-{
-"id": "session_015gaHddPm7zGFFN1FYMdhnb",
-"agent": "cl-8.counsel@dinis",
-"gen": "3",
-"created": "2026-12-04T05:18:05Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHde9KEfvqqTuoLKHH9q"
-},
-{
-"id": "session_015gaHddPGrMTExWQgNhgP6Q",
-"agent": "cl-8.padel.studio@dinis",
-"gen": "1",
-"created": "2026-12-04T05:17:58Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
-},
-{
-"id": "session_015gaHdej5FnnKNiVs2KMuJf",
-"agent": "cl-8.decisions@dinis",
-"gen": "4",
-"created": "2026-12-04T05:14:30Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHde9KEfvqqTuoLKHH9q"
-},
-{
-"id": "session_015gaHdeXpKwvfzkyhoDLj3q",
-"agent": "cl-8.padel.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T05:11:30Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdemNfmXNfF7UugFWYF",
-"agent": "cl-8.crm.conductor@dinis",
-"gen": "3",
-"created": "2026-12-04T04:43:29Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdcDbQSK4x5X3hzeCyA",
-"agent": "cl-8.padel-movie.conductor@dinis",
-"gen": "1",
-"created": "2026-12-04T04:37:25Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdaMqSy6JLNaA8gS4iW",
-"agent": "cl-8.padel.conductor@dinis",
-"gen": "1",
-"created": "2026-12-04T04:37:07Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdbEjbYSNAgsLpBkn5K",
-"agent": "cl-8.maestro@dinis",
-"gen": "3x",
-"created": "2026-12-04T04:34:45Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdaZyD3rVj3oZUxB9Yw",
-"agent": "cl-8.crm.keeper@dinis",
-"gen": "2",
-"created": "2026-12-04T04:34:12Z",
-"status": "idle",
-"bucket": "review_ready",
-"parent": "session_015gaHddpBJatmvaSUYJtvHE"
-},
-{
-"id": "session_015gaHde9KEfvqqTuoLKHH9q",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "3",
-"created": "2026-12-04T04:32:31Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdaqMRPfJnq6f1ExsdB",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "5",
-"created": "2026-12-04T04:32:28Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaDUQUAkjchynTGfhK"
-},
-{
-"id": "session_015gaHdcwVZYmcsy91Rk6Dop",
-"agent": "cl-8.crm.vault-share@dinis",
-"gen": "2",
-"created": "2026-12-04T04:26:25Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddpBJatmvaSUYJtvHE"
-},
-{
-"id": "session_015gaHdbcRKb5nw8s6wrQtbB",
-"agent": "cl-8.counsel@dinis",
-"gen": "2",
-"created": "2026-12-04T04:26:03Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdaJQLBk1oWMS6ra58S",
-"agent": "cl-8.security@dinis",
-"gen": "2",
-"created": "2026-12-04T04:24:40Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdaRJ4XWRXuEQRXoduz",
-"agent": "cl-8.accountant@dinis",
-"gen": "2",
-"created": "2026-12-04T04:23:25Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdaBHhiGkSDYWqQD3hU",
-"agent": "cl-8.padel.site-1@dinis",
-"gen": "2",
-"created": "2026-12-04T04:22:17Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddpBJatmvaSUYJtvHE"
-},
-{
-"id": "session_015gaHdeZ8xfepASeTCKrrg9",
-"agent": "cl-8.aws.security@dinis",
-"gen": "2",
-"created": "2026-12-04T04:21:14Z",
-"status": "running",
-"bucket": "working",
-"parent": "session_015gaHdaDUQUAkjchynTGfhK"
-},
-{
-"id": "session_015gaHdaR9tLprcnyqQgdPvZ",
-"agent": "cl-8.strategy@dinis",
-"gen": "2",
-"created": "2026-12-04T04:21:04Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdc359FhQu6j1UGGfvJ",
-"agent": "cl-8.factory@dinis",
-"gen": "2",
-"created": "2026-12-04T04:19:46Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdcQvo9TB5PPeDBnKDE",
-"agent": "cl-8.tools.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T04:18:40Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdcbLMYM8sA1PekTWrW",
-"agent": "cl-8.crm.email@dinis",
-"gen": "2",
-"created": "2026-12-04T04:18:23Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddpBJatmvaSUYJtvHE"
-},
-{
-"id": "session_015gaHdaXuvjWwSSnuJj5bG6",
-"agent": "cl-8.aws.lambda@dinis",
-"gen": "2",
-"created": "2026-12-04T04:17:24Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaDUQUAkjchynTGfhK"
-},
-{
-"id": "session_015gaHdbUu8WvPme2i3fmRib",
-"agent": "cl-8.decisions@dinis",
-"gen": "3",
-"created": "2026-12-04T04:16:34Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdefQEeaKzryW71D7VL",
-"agent": "cl-8.jml@dinis",
-"gen": "2",
-"created": "2026-12-04T04:15:00Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaH8gcxwjxGyHyP14L"
-},
-{
-"id": "session_015gaHdbP9rfSFXgowmjerfL",
-"agent": "cl-8.observability@dinis",
-"gen": "2",
-"created": "2026-12-04T04:14:51Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHde22wh7LCeAtrDpwwy"
-},
-{
-"id": "session_015gaHddpBJatmvaSUYJtvHE",
-"agent": "cl-8.crm.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T04:11:54Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdaDUQUAkjchynTGfhK",
-"agent": "cl-8.aws.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T04:11:38Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHdaH8gcxwjxGyHyP14L",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T04:11:06Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddPegBXAZddY4eDGfx"
-},
-{
-"id": "session_015gaHddPegBXAZddY4eDGfx",
-"agent": "cl-8.maestro@dinis",
-"gen": "2",
-"created": "2026-12-04T04:09:53Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdcRUHrKxkorkTftf2W",
-"agent": "cl-8.mail.gmail@dinis",
-"gen": "1",
-"created": "2026-12-04T03:09:16Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdePq8A4TsnZ8vE948w"
-},
-{
-"id": "session_015gaHde22wh7LCeAtrDpwwy",
-"agent": "cl-8.observability.conductor@dinis",
-"gen": "2",
-"created": "2026-12-04T03:06:23Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaTBfP1hCsVzgMLbdX"
-},
-{
-"id": "session_015gaHdbzyeJ1J3BfM2un89t",
-"agent": "cl-8.decisions@dinis",
-"gen": "2",
-"created": "2026-12-04T03:05:13Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcsm5cEHeD8hpajT8B"
-},
-{
-"id": "session_015gaHdaHPKETBnJWtTqfZ2A",
-"agent": "cl-8.observability@dinis",
-"gen": "1",
-"created": "2026-12-04T02:26:25Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdaTBfP1hCsVzgMLbdX"
-},
-{
-"id": "session_015gaHdchzCrmpn4meJMJwgk",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "4",
-"created": "2026-12-04T02:15:29Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHdaTBfP1hCsVzgMLbdX",
-"agent": "cl-8.observability.conductor@dinis",
-"gen": "1",
-"created": "2026-12-04T02:02:39Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdaNsTJTu8i8SdLaA4H",
-"agent": "cl-8.padel.site-1@dinis",
-"gen": "1",
-"created": "2026-12-04T01:56:33Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
-},
-{
-"id": "session_015gaHddwycBDMoA4tbDqXAW",
-"agent": "cl-8.crm.padel@dinis",
-"gen": "1",
-"created": "2026-12-04T01:52:27Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
-},
-{
-"id": "session_015gaHdbb8gkq5EEmUCCKJVC",
-"agent": "cl-8.crm.email@dinis",
-"gen": "1",
-"created": "2026-12-03T18:55:57Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
-},
-{
-"id": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
-"agent": "cl-8.crm.vault-share@dinis",
-"gen": "1",
-"created": "2026-12-03T18:55:55Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
-},
-{
-"id": "session_015gaHddP7RoPk3QurNh7zcG",
-"agent": "cl-8.crm.keeper@dinis",
-"gen": "1",
-"created": "2026-12-03T18:55:54Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
-},
-{
-"id": "session_015gaHddQeT7QWt6cZ5W8Lpa",
-"agent": "cl-8.tools.conductor@dinis",
-"gen": "1",
-"created": "2026-12-03T18:51:43Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdePq8A4TsnZ8vE948w",
-"agent": "cl-8.gmail.conductor@dinis",
-"gen": "1",
-"created": "2026-12-03T18:38:05Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdcZVV6eJMcbsqMd5rM",
-"agent": "cl-8.crm.conductor@dinis",
-"gen": "1",
-"created": "2026-12-03T18:38:03Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdb9CD4BV8MNpyGauUt",
-"agent": "cl-8.counsel@dinis",
-"gen": "1",
-"created": "2026-12-03T15:47:11Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdbahPggyFfBF7gmLWZ"
-},
-{
-"id": "session_015gaHdb5u2jLRdPWwdEs5qb",
-"agent": "cl-8.accountant@dinis",
-"gen": "1",
-"created": "2026-12-03T15:47:09Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdbahPggyFfBF7gmLWZ"
-},
-{
-"id": "session_015gaHdegf9H28BaMyWdBy8s",
-"agent": "cl-8.strategy@dinis",
-"gen": "1",
-"created": "2026-12-03T15:47:07Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdbahPggyFfBF7gmLWZ"
-},
-{
-"id": "session_015gaHddcx8PKamMQtxSQBJJ",
-"agent": "cl-8.security@dinis",
-"gen": "1",
-"created": "2026-12-03T15:47:06Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdbahPggyFfBF7gmLWZ"
-},
-{
-"id": "session_015gaHdcZxXDiojSYYZHfQcK",
-"agent": "cl-8.abp@dinis",
-"gen": "1",
-"created": "2026-12-03T15:46:25Z",
-"status": "idle",
-"bucket": "completed",
-"parent": "session_015gaHdbahPggyFfBF7gmLWZ"
-},
-{
-"id": "session_015gaHdbWfJ2e3YLUoTYnbHz",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "3",
-"created": "2026-12-03T15:44:57Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHdaUWntkFBAo8h7sovE",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "2",
-"created": "2026-12-03T15:36:37Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHdbahPggyFfBF7gmLWZ",
-"agent": "cl-8.account.conductor@dinis",
-"gen": "1",
-"created": "2026-12-03T15:30:07Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdcUdXmn14M2QAsbqe8",
-"agent": "cl-8.aws.security@dinis",
-"gen": "1",
-"created": "2026-12-03T15:27:50Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHdcGPLcxEsmA31PCVLd",
-"agent": "cl-8.aws.iam@dinis",
-"gen": "1",
-"created": "2026-12-03T15:26:37Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHddsKKyg5jsbpfZCg1s",
-"agent": "cl-8.aws.lambda@dinis",
-"gen": "1",
-"created": "2026-12-03T15:01:14Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHddXbuY55ww7xDEEZis"
-},
-{
-"id": "session_015gaHddXbuY55ww7xDEEZis",
-"agent": "cl-8.aws.conductor@dinis",
-"gen": "1",
-"created": "2026-12-03T14:51:47Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHddTnU9KgfprcGnoNLs",
-"agent": "cl-8.jml@dinis",
-"gen": "1",
-"created": "2026-12-03T14:43:31Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdcsm5cEHeD8hpajT8B",
-"agent": "cl-8.decisions@dinis",
-"gen": "1",
-"created": "2026-12-03T14:43:29Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHddopy7Uj8n2ps4xuff",
-"agent": "cl-8.factory@dinis",
-"gen": "1",
-"created": "2026-12-03T14:43:28Z",
-"status": "archived",
-"bucket": "completed",
-"parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
-},
-{
-"id": "session_015gaHdcBLUVvLxR1NVuC3P6",
-"agent": "cl-8.maestro@dinis",
-"gen": "1",
-"created": "2026-12-03T14:35:06Z",
-"status": "archived",
-"bucket": "completed",
-"parent": null
-}
-]
+ "account": "cl-8",
+ "updated": "2026-12-10T15:58:24Z",
+ "sessions": [
+  {
+   "id": "session_015gaHdaCQfhTdAiDdQQpp3V",
+   "agent": "cl-8.reporter@dinis",
+   "gen": 4,
+   "created": "2026-12-10T15:52:14.999113Z",
+   "status": "SESSION_STATUS_RUNNING",
+   "bucket": "SESSION_STATUS_BUCKET_WORKING",
+   "parent": "session_015gaHdcj9ux5BmVNvygtJKR"
+  },
+  {
+   "id": "session_015gaHdaU41jneuNaMQrTutd",
+   "agent": "cl-8.crm.ux@dinis",
+   "gen": 2,
+   "created": "2026-12-10T15:49:15.123792Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdbi9cJrnoUcsbn5Ca3",
+   "agent": "cl-8.crm.llm-dev@dinis",
+   "gen": 2,
+   "created": "2026-12-10T15:39:13.019438Z",
+   "status": "SESSION_STATUS_RUNNING",
+   "bucket": "SESSION_STATUS_BUCKET_WORKING",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdaQtFk6pL6CqHCGeWd",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 12,
+   "created": "2026-12-10T15:25:22.321437Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHdbE5euENZzjyDDNUjk",
+   "agent": "cl-8.reporter@dinis",
+   "gen": 3,
+   "created": "2026-12-10T15:18:39.396890Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcj9ux5BmVNvygtJKR"
+  },
+  {
+   "id": "session_015gaHdeEZWfjN6rkoyfY4m4",
+   "agent": "cl-8.accountant@dinis",
+   "gen": 3,
+   "created": "2026-12-10T15:12:58.075863Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHdcmssPiGHn7Ky1YQHM",
+   "agent": "cl-8.security@dinis",
+   "gen": 6,
+   "created": "2026-12-10T15:12:55.104496Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHdegAdq9ovmRr1zZcLc",
+   "agent": "cl-8.abp@dinis",
+   "gen": 3,
+   "created": "2026-12-10T15:12:53.088089Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHddDPY7Hj8NUaJLXp8Y",
+   "agent": "cl-8.jml@dinis",
+   "gen": 4,
+   "created": "2026-12-10T15:12:50.692148Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHddsfu92d7TYtyPoMKy",
+   "agent": "cl-8.crm.cell@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:24.650717Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHddvaGg6DX8nB7d4dQS",
+   "agent": "cl-8.crm.outreach@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:22.711332Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdegq4rmUfQKWBBAd1j",
+   "agent": "cl-8.crm.designer@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:20.761361Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdbAfWvh92VdSqCMxgd",
+   "agent": "cl-8.crm.librarian@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:18.837374Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHddhCNBy6vdyMcxjDsg",
+   "agent": "cl-8.crm.ontologist@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:16.596581Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdekuPZEmMgxZjCDfUy",
+   "agent": "cl-8.crm.researcher@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:11:14.581198Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdc2J1nZnbk9zBLXrzi",
+   "agent": "cl-8.crm.qa@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:43.476340Z",
+   "status": "SESSION_STATUS_RUNNING",
+   "bucket": "SESSION_STATUS_BUCKET_WORKING",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdeC6RnLKSKJmd7a61L",
+   "agent": "cl-8.crm.security@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:41.326307Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHddMqnPVQsUs91NeEir",
+   "agent": "cl-8.crm.ios@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:39.337156Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdaycG3HMGKV9kkMpvM",
+   "agent": "cl-8.crm.llm-dev@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:36.920850Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdcP8dzbvnoFoNFM8EE",
+   "agent": "cl-8.crm.ux@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:34.817328Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdd7nhGWd2Ub11t4N54",
+   "agent": "cl-8.crm.blackhat-eu@dinis",
+   "gen": 1,
+   "created": "2026-12-10T15:07:32.838924Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  {
+   "id": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 7,
+   "created": "2026-12-10T15:01:34.371208Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHddqLWG9CBjk4r8CuQU",
+   "agent": "cl-8.licence-to-operate@dinis",
+   "gen": 1,
+   "created": "2026-12-10T14:48:58.502066Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddk5VTBshofoAQwwfw"
+  },
+  {
+   "id": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 14,
+   "created": "2026-12-05T14:41:20.238944Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeRjibrU8Y2JS4TZkA"
+  },
+  {
+   "id": "session_015gaHddwhW44AdfrWk9qJ1C",
+   "agent": "cl-8.services.research@dinis",
+   "gen": 4,
+   "created": "2026-12-05T12:44:09.199610Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHdeRjibrU8Y2JS4TZkA"
+  },
+  {
+   "id": "session_015gaHdbipo1HmeQVyoHB2vM",
+   "agent": "cl-8.services.critic@dinis",
+   "gen": 4,
+   "created": "2026-12-05T12:36:32.328273Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeRjibrU8Y2JS4TZkA"
+  },
+  {
+   "id": "session_015gaHdbipHjKamFmxk5mvwe",
+   "agent": "cl-8.aws.security@dinis",
+   "gen": 5,
+   "created": "2026-12-05T12:29:43.630953Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHdaHq72uQvRe1upoUy7"
+  },
+  {
+   "id": "session_015gaHdcnDhmqcvb4jN2717H",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 10,
+   "created": "2026-12-05T12:27:22.384529Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdaHq72uQvRe1upoUy7"
+  },
+  {
+   "id": "session_015gaHdaHq72uQvRe1upoUy7",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 8,
+   "created": "2026-12-05T12:24:17.372906Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdeRjibrU8Y2JS4TZkA"
+  },
+  {
+   "id": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 13,
+   "created": "2026-12-05T12:19:08.728489Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHdbAYLQVCGvFATZ6eM1",
+   "agent": "cl-8.services.critic@dinis",
+   "gen": 3,
+   "created": "2026-12-05T12:11:24.761566Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHdcjJLteJcbn47dqMNV",
+   "agent": "cl-8.padel.[coach]@dinis",
+   "gen": 3,
+   "created": "2026-12-05T12:07:41.076477Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdaJajqW52PB8Mpscit"
+  },
+  {
+   "id": "session_015gaHddUQuwPexsb6nPw6hS",
+   "agent": "cl-8.crm.padel@dinis",
+   "gen": 2,
+   "created": "2026-12-05T12:06:06.067818Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaJajqW52PB8Mpscit"
+  },
+  {
+   "id": "session_015gaHdeqHKDVq7fBqpiVtcm",
+   "agent": "cl-8.services.visualisation@dinis",
+   "gen": 2,
+   "created": "2026-12-05T12:05:20.941929Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHdaJajqW52PB8Mpscit",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 10,
+   "created": "2026-12-05T12:02:27.542278Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHdbYaPwD21S9Kmghn66",
+   "agent": "cl-8.services.pipeline@dinis",
+   "gen": 3,
+   "created": "2026-12-05T12:00:01.187430Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHddLPifEPy1dPoLXwV5",
+   "agent": "cl-8.sites.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:59:58.783895Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdeqbABeyUAz3Ef5d6b"
+  },
+  {
+   "id": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 12,
+   "created": "2026-12-05T11:52:32.717472Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda4X9yGgV1LiWZvAWs"
+  },
+  {
+   "id": "session_015gaHde9X95DJqRgoFdaXsk",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 9,
+   "created": "2026-12-05T11:34:07.924853Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHda4X9yGgV1LiWZvAWs"
+  },
+  {
+   "id": "session_015gaHdaCHyJe72L4edxSyiZ",
+   "agent": "cl-8.send.qa@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:32:28.269143Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddgtGLrYuDsywAiHYh"
+  },
+  {
+   "id": "session_015gaHdaLmCvdUUK9v77CkEm",
+   "agent": "cl-8.send.dev@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:31:56.097425Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddgtGLrYuDsywAiHYh"
+  },
+  {
+   "id": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 11,
+   "created": "2026-12-05T11:29:51.369768Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHddWgqxy6hm3S6iQMDs",
+   "agent": "cl-8.services.pipeline@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:24:18.298378Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdeJi3tqqGV7rbTKotz",
+   "agent": "cl-8.services.sgsend@dinis",
+   "gen": 1,
+   "created": "2026-12-05T11:23:13.219529Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHddwmU9B4p4NTNAcRnw",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 6,
+   "created": "2026-12-05T11:22:15.578318Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdaUtrwouuMcSobpt3n",
+   "agent": "cl-8.padel.sound@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:19:22.580458Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdapcGAXXGhEpFgwQUA",
+   "agent": "cl-8.padel.production@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:19:19.993564Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdcge6mPjm18HUdPNrj",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 6,
+   "created": "2026-12-05T11:19:17.138876Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdarNghcMS2WabocXRB",
+   "agent": "cl-8.services.visualisation@dinis",
+   "gen": 1,
+   "created": "2026-12-05T11:19:14.994839Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHda9Rpmc85jrSVQqsNx",
+   "agent": "cl-8.services.examples@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:19:12.803008Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHddk3WXDqi7BESApoqw",
+   "agent": "cl-8.services.research@dinis",
+   "gen": 3,
+   "created": "2026-12-05T11:19:10.499401Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdazqvNRmVJ1oUdVydu",
+   "agent": "cl-8.services.critic@dinis",
+   "gen": 2,
+   "created": "2026-12-05T11:19:08.105489Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdbu7APNtd5gNLgg298",
+   "agent": "cl-8.crm.keeper@dinis",
+   "gen": 4,
+   "created": "2026-12-05T11:17:33.774160Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcgpWoA5qS4UHkGAHT"
+  },
+  {
+   "id": "session_015gaHdbGdwiXy4d87etVY13",
+   "agent": "cl-8.gmail.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-05T11:14:54.506801Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 11,
+   "created": "2026-12-05T11:14:52.047461Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddiUFxstPbF6ZtXsTS"
+  },
+  {
+   "id": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 10,
+   "created": "2026-12-05T11:12:34.230453Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHdd3vGf4LfPafmcgrhr",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "gen": 4,
+   "created": "2026-12-05T11:12:25.692450Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcgpWoA5qS4UHkGAHT"
+  },
+  {
+   "id": "session_015gaHddgtGLrYuDsywAiHYh",
+   "agent": "cl-8.send.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-05T11:11:51.013178Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHdbqV8AZt1aL4eFHUZU",
+   "agent": "cl-8.crm.email@dinis",
+   "gen": 3,
+   "created": "2026-12-05T11:08:42.887011Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcgpWoA5qS4UHkGAHT"
+  },
+  {
+   "id": "session_015gaHdcj9ux5BmVNvygtJKR",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 7,
+   "created": "2026-12-05T11:07:49.879166Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHdaytd2ZwrCPMEdntuc",
+   "agent": "cl-8.sites.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-05T11:07:07.906496Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHdavm77kQ9CXGsQkLPW",
+   "agent": "cl-8.observability@dinis",
+   "gen": 4,
+   "created": "2026-12-05T11:04:40.595865Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHdcgpWoA5qS4UHkGAHT",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 6,
+   "created": "2026-12-05T11:04:37.881621Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdea23VXAc4HqXZWMDB"
+  },
+  {
+   "id": "session_015gaHddNK4Y1MtG4bVRxzhV",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 6,
+   "created": "2026-12-05T10:58:54.925294Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdea23VXAc4HqXZWMDB",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 9,
+   "created": "2026-12-05T10:58:52.527308Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": null
+  },
+  {
+   "id": "session_015gaHdaMrwS4PYYJgYYYoVz",
+   "agent": "cl-8.services.audiogenius@dinis",
+   "gen": 1,
+   "created": "2026-12-05T10:56:53.903601Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdagj1SczNugxyGHbBb",
+   "agent": "cl-8.services.bookvault@dinis",
+   "gen": 1,
+   "created": "2026-12-05T10:50:34.191593Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdd5mtxvXC1CGCpZdk2",
+   "agent": "cl-8.services.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-05T10:50:25.671585Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcCTCEaqhgxb63trzo",
+   "agent": "cl-8.aws.security@dinis",
+   "gen": 4,
+   "created": "2026-12-05T02:08:52.249003Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdb5M2uY7U4jBUuU7J7",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 9,
+   "created": "2026-12-05T01:20:27.818566Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbePP9ENwc1yPdmBmn",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 7,
+   "created": "2026-12-05T01:20:18.845989Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbiNk8NjBJmntbmiVr",
+   "agent": "cl-8.[coach].padel@dinis",
+   "gen": 4,
+   "created": "2026-12-05T01:17:51.977644Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcZRGPPKaPF78xRGbZ",
+   "agent": "cl-8.send.synthetic@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:35.563175Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdd4rKeL7u7q6oECoMi",
+   "agent": "cl-8.send.security@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:33.006867Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbZpYurT6FchcwVGP4",
+   "agent": "cl-8.send.qa@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:30.598672Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdehAAWJBQp1kzDn4d2",
+   "agent": "cl-8.send.dev@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:27.945356Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdaaRVhScuJ3e4cqZ7w",
+   "agent": "cl-8.send.designer@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:25.431846Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHddRZ28d4Yw1DTny74e",
+   "agent": "cl-8.send.architect@dinis",
+   "gen": 1,
+   "created": "2026-12-05T01:14:02.718920Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdanrMFsC7ojW4bCPYN",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 9,
+   "created": "2026-12-05T01:01:33.390181Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdefCLNQSfRuReRhYW5",
+   "agent": "cl-8.vault@dinis",
+   "gen": 1,
+   "created": "2026-12-05T00:58:37.801728Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_REVIEW_READY",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdaRUybWW8v7yYExmCS",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 6,
+   "created": "2026-12-05T00:39:51.750994Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHde2TFBnd7sqAYdj7HW",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 8,
+   "created": "2026-12-05T00:36:25.686058Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddaUYgr8jqKsQ7Qm1z"
+  },
+  {
+   "id": "session_015gaHdcDRjmiJow8VpnfFiN",
+   "agent": "cl-8.padel.studio@dinis",
+   "gen": 4,
+   "created": "2026-12-05T00:34:09.197182Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcoWbDKw6qbj3Mqn3g",
+   "agent": "cl-8.send.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-05T00:23:46.254087Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcyoy1M3UswcUBDz3C",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 8,
+   "created": "2026-12-04T23:05:47.799354Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcTfz8nXU1yyqX2Lo8",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 7,
+   "created": "2026-12-04T22:31:56.636793Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddaUYgr8jqKsQ7Qm1z"
+  },
+  {
+   "id": "session_015gaHddB5dT1NJSAKZL85RB",
+   "agent": "cl-8.padel.studio@dinis",
+   "gen": 3,
+   "created": "2026-12-04T21:59:49.878956Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHde5ptsTJtGtSdEitTb",
+   "agent": "cl-8.abp@dinis",
+   "gen": 2,
+   "created": "2026-12-04T21:55:00.835552Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 10,
+   "created": "2026-12-04T21:51:20.160436Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdc6fCYFdkSiRnqhAXN",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 8,
+   "created": "2026-12-04T21:50:42.220454Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbiGo9AW4hvog7AfFN",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 7,
+   "created": "2026-12-04T21:42:19.717400Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdeTBXsZzqpxiEseTNc",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 5,
+   "created": "2026-12-04T21:40:57.834682Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdd87HkCP4SctrnRdpY",
+   "agent": "cl-8.padel.sound@dinis",
+   "gen": 1,
+   "created": "2026-12-04T21:40:07.633365Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdczrDp1b7qigEx8xQz",
+   "agent": "cl-8.padel.production@dinis",
+   "gen": 1,
+   "created": "2026-12-04T21:40:06.071178Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdafPPeZ9wpweZx4MA6",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 5,
+   "created": "2026-12-04T21:38:16.069746Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdaKJA8inZsA3boVCfr",
+   "agent": "cl-8.security@dinis",
+   "gen": 5,
+   "created": "2026-12-04T21:37:44.316065Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdadjRiMbzp1q6aamXB",
+   "agent": "cl-8.higgsfield@dinis",
+   "gen": 1,
+   "created": "2026-12-04T21:36:43.891706Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdadKMu5qdPqyVJyWuw",
+   "agent": "cl-8.suno@dinis",
+   "gen": 1,
+   "created": "2026-12-04T21:36:42.220105Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdd2HndnXQN854PZtmJ",
+   "agent": "cl-8.factory@dinis",
+   "gen": 6,
+   "created": "2026-12-04T21:33:58.103738Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHddhXxR8Z7J76bVmoaZ",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 7,
+   "created": "2026-12-04T19:22:21.357051Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHddGc1aVRRb23PMKzNn",
+   "agent": "cl-8.services.research@dinis",
+   "gen": 2,
+   "created": "2026-12-04T19:21:55.562998Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbXvx4D3ULnRGooFWu",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 9,
+   "created": "2026-12-04T19:21:33.494856Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddctQDa6Tg9c1aVreK"
+  },
+  {
+   "id": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T19:19:50.020577Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdeEmuoeSh6puLbJf6P",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 6,
+   "created": "2026-12-04T18:54:33.654405Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHddjkA2gJGbr43kJ4c4",
+   "agent": "cl-8.observability@dinis",
+   "gen": 4,
+   "created": "2026-12-04T18:53:52.585885Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_FAILED",
+   "parent": "session_015gaHdcCVfyg5FyA6KZPGQ7"
+  },
+  {
+   "id": "session_015gaHddeJEykHrvPBevLfhn",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 4,
+   "created": "2026-12-04T17:44:56.270727Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdbVVMV6aX3eS3S65wv",
+   "agent": "cl-8.services.pipeline@dinis",
+   "gen": 1,
+   "created": "2026-12-04T17:25:41.606525Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdcyStdgvXLTuigHj5p",
+   "agent": "cl-8.services.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T17:25:23.053963Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHdeTwvZq3sGVGF2Usyy",
+   "agent": "cl-8.services.examples@dinis",
+   "gen": 1,
+   "created": "2026-12-04T17:24:19.553044Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdcFvZGPS1i6WRbZmhx",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 8,
+   "created": "2026-12-04T15:51:03.150980Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddctQDa6Tg9c1aVreK"
+  },
+  {
+   "id": "session_015gaHdavbvtoCPjq1ZSUnMK",
+   "agent": "cl-8.factory@dinis",
+   "gen": 5,
+   "created": "2026-12-04T15:05:38.317024Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddctQDa6Tg9c1aVreK"
+  },
+  {
+   "id": "session_015gaHddSHvV6MjQaWhk1yJM",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 6,
+   "created": "2026-12-04T15:02:36.417902Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddDA93qgsLf63rJ7Yk"
+  },
+  {
+   "id": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 8,
+   "created": "2026-12-04T14:57:35.531392Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd8cYVGbL6zq3HK43A"
+  },
+  {
+   "id": "session_015gaHdeixZRk7UBadfnF47C",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 3,
+   "created": "2026-12-04T14:56:38.867780Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddX1h3d1SezUCzvd98"
+  },
+  {
+   "id": "session_015gaHdbqj1wc2TQpTRMjUJG",
+   "agent": "cl-8.reporter@dinis",
+   "gen": 2,
+   "created": "2026-12-04T14:27:19.155337Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcCVfyg5FyA6KZPGQ7"
+  },
+  {
+   "id": "session_015gaHddaUYgr8jqKsQ7Qm1z",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 5,
+   "created": "2026-12-04T13:58:05.731704Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd8cYVGbL6zq3HK43A"
+  },
+  {
+   "id": "session_015gaHdeEMrhqBsvxexHLMme",
+   "agent": "cl-8.aws.security@dinis",
+   "gen": 3,
+   "created": "2026-12-04T13:57:25.522820Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcJPtHHKNwrCtitCpD"
+  },
+  {
+   "id": "session_015gaHdcCVfyg5FyA6KZPGQ7",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 5,
+   "created": "2026-12-04T13:57:02.039859Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd8cYVGbL6zq3HK43A"
+  },
+  {
+   "id": "session_015gaHddb6kDxdPvVNfYvsUL",
+   "agent": "cl-8.crm.keeper@dinis",
+   "gen": 3,
+   "created": "2026-12-04T13:56:57.343570Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbTvr2EMXtmrerPnpw"
+  },
+  {
+   "id": "session_015gaHdaTyo6r68iNpZYKicw",
+   "agent": "cl-8.reporter@dinis",
+   "gen": 1,
+   "created": "2026-12-04T13:55:24.085627Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddsSWuW8HUvKop7ZFm"
+  },
+  {
+   "id": "session_015gaHdbJjwWv9QB11EuHFS8",
+   "agent": "cl-8.aws.lambda@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:54:11.188266Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHdcJPtHHKNwrCtitCpD"
+  },
+  {
+   "id": "session_015gaHdbTvr2EMXtmrerPnpw",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 5,
+   "created": "2026-12-04T13:51:27.596618Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd8cYVGbL6zq3HK43A"
+  },
+  {
+   "id": "session_015gaHddhjMSaX5sc4bmTjwY",
+   "agent": "cl-8.factory@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:49:38.920412Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddctQDa6Tg9c1aVreK"
+  },
+  {
+   "id": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 7,
+   "created": "2026-12-04T13:48:59.127114Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd9iXPgri233uMHsqM"
+  },
+  {
+   "id": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:48:44.374882Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc2LVRxQFYUF97v8ap"
+  },
+  {
+   "id": "session_015gaHddctQDa6Tg9c1aVreK",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 6,
+   "created": "2026-12-04T13:48:17.136627Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd9iXPgri233uMHsqM"
+  },
+  {
+   "id": "session_015gaHdb97zuJAz9EFRaiFqT",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 7,
+   "created": "2026-12-04T13:45:27.197187Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc2LVRxQFYUF97v8ap"
+  },
+  {
+   "id": "session_015gaHdehBtWCnuykqLcSiot",
+   "agent": "cl-8.send.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T13:27:51.793939Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd9iXPgri233uMHsqM"
+  },
+  {
+   "id": "session_015gaHdbDbNq5RRXHXWdxpia",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 6,
+   "created": "2026-12-04T13:26:09.052810Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcJPtHHKNwrCtitCpD"
+  },
+  {
+   "id": "session_015gaHdcJPtHHKNwrCtitCpD",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:20:46.375693Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdd9iXPgri233uMHsqM"
+  },
+  {
+   "id": "session_015gaHdbQM39s4g7i2CPbd2U",
+   "agent": "cl-8.aws.lambda@dinis",
+   "gen": 3,
+   "created": "2026-12-04T13:16:19.389054Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeQDC5PR1nZiS9cSMY"
+  },
+  {
+   "id": "session_015gaHdbCJ176yiktrFscLVC",
+   "agent": "cl-8.services.critic@dinis",
+   "gen": 1,
+   "created": "2026-12-04T13:11:58.912221Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHddtDeh6DyGY2xuXJ6p",
+   "agent": "cl-8.security@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:10:58.672509Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc2LVRxQFYUF97v8ap"
+  },
+  {
+   "id": "session_015gaHddqpXd9CNMXEwaYn6v",
+   "agent": "cl-8.jml@dinis",
+   "gen": 3,
+   "created": "2026-12-04T13:06:23.553696Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc2LVRxQFYUF97v8ap"
+  },
+  {
+   "id": "session_015gaHdc2LVRxQFYUF97v8ap",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 5,
+   "created": "2026-12-04T13:04:41.425898Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdajt19RHTLMM7xYs4X"
+  },
+  {
+   "id": "session_015gaHdbvNKdjcjKkAi44zZi",
+   "agent": "cl-8.services.outreach@dinis",
+   "gen": 1,
+   "created": "2026-12-04T13:04:27.824746Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdd9iXPgri233uMHsqM",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 6,
+   "created": "2026-12-04T13:03:58.838528Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdajt19RHTLMM7xYs4X"
+  },
+  {
+   "id": "session_015gaHdbTqdgV6sq1RxKXA89",
+   "agent": "cl-8.services.research@dinis",
+   "gen": 1,
+   "created": "2026-12-04T13:03:34.502917Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdeYnsAiFaExCXD1mR4",
+   "agent": "cl-8.strategy@dinis",
+   "gen": 4,
+   "created": "2026-12-04T13:03:29.293739Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcLuCbFVF89fH5VnSP"
+  },
+  {
+   "id": "session_015gaHdbfLw6EnR8ZdHSyTsY",
+   "agent": "cl-8.factory@dinis",
+   "gen": 3,
+   "created": "2026-12-04T12:03:30.227232Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcLuCbFVF89fH5VnSP"
+  },
+  {
+   "id": "session_015gaHdbRDPCrjwaUKz5MBt1",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 6,
+   "created": "2026-12-04T12:00:49.110396Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcLuCbFVF89fH5VnSP"
+  },
+  {
+   "id": "session_015gaHdadq8MiE7qXBxYh6sC",
+   "agent": "cl-8.services.site@dinis",
+   "gen": 1,
+   "created": "2026-12-04T11:59:12.597691Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdb2Xcny12F5bHcfvXy",
+   "agent": "cl-8.services.infographic@dinis",
+   "gen": 1,
+   "created": "2026-12-04T11:59:10.868891Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHda2gXZVF5MnamQUQdb"
+  },
+  {
+   "id": "session_015gaHdcz2NV2ikbGRtZYxtM",
+   "agent": "cl-8.padel.[coach]@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:55:54.436710Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddX1h3d1SezUCzvd98"
+  },
+  {
+   "id": "session_015gaHdebAFpuvbp8m1V6Jkh",
+   "agent": "cl-8.padel.[coach]@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:54:54.263639Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddX1h3d1SezUCzvd98"
+  },
+  {
+   "id": "session_015gaHda2gXZVF5MnamQUQdb",
+   "agent": "cl-8.services.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-04T11:51:58.586250Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdajt19RHTLMM7xYs4X"
+  },
+  {
+   "id": "session_015gaHdajt19RHTLMM7xYs4X",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 5,
+   "created": "2026-12-04T11:47:16.325624Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddHcnE8uWGmc7GcNug"
+  },
+  {
+   "id": "session_015gaHdc8Dx7dnSZk21zfsTn",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "gen": 3,
+   "created": "2026-12-04T11:44:51.214299Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc2ZP2gJ3QKeyGGoFA"
+  },
+  {
+   "id": "session_015gaHddX1h3d1SezUCzvd98",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 5,
+   "created": "2026-12-04T11:44:23.088045Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddHcnE8uWGmc7GcNug"
+  },
+  {
+   "id": "session_015gaHde7kUx8dp29Y2KBW6z",
+   "agent": "cl-8.observability@dinis",
+   "gen": 3,
+   "created": "2026-12-04T11:37:59.311061Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddsSWuW8HUvKop7ZFm"
+  },
+  {
+   "id": "session_015gaHddsSWuW8HUvKop7ZFm",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-04T11:30:03.320612Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddHcnE8uWGmc7GcNug"
+  },
+  {
+   "id": "session_015gaHdau1wC43cgN1Ns3JUv",
+   "agent": "cl-8.send.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-04T11:27:00.487486Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddHcnE8uWGmc7GcNug"
+  },
+  {
+   "id": "session_015gaHdcHHexG8mZXeo28uvu",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 4,
+   "created": "2026-12-04T11:26:42.139880Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcLuCbFVF89fH5VnSP"
+  },
+  {
+   "id": "session_015gaHddHcnE8uWGmc7GcNug",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 4,
+   "created": "2026-12-04T11:24:58.813414Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
+  },
+  {
+   "id": "session_015gaHdaT2Ek6JgpXAEReWPF",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 5,
+   "created": "2026-12-04T11:21:38.117726Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcLuCbFVF89fH5VnSP"
+  },
+  {
+   "id": "session_015gaHdc2ZP2gJ3QKeyGGoFA",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-04T11:17:26.235543Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
+  },
+  {
+   "id": "session_015gaHdd9h2iufrhN1YdnAhJ",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:16:49.523335Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeYmtKmGjaKrq7DXeC"
+  },
+  {
+   "id": "session_015gaHddvrdqREsYqPwNbU5g",
+   "agent": "cl-8.gmail.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:16:19.543544Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
+  },
+  {
+   "id": "session_015gaHdeQDC5PR1nZiS9cSMY",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T11:16:06.115152Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdc5WjbPFDfv3Y5PQNZ"
+  },
+  {
+   "id": "session_015gaHddQQZa2daokF7mCxqM",
+   "agent": "cl-8.padel.studio@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:13:55.523757Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeYmtKmGjaKrq7DXeC"
+  },
+  {
+   "id": "session_015gaHdc5WjbPFDfv3Y5PQNZ",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 3,
+   "created": "2026-12-04T11:12:18.441372Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdeYmtKmGjaKrq7DXeC",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-04T11:11:20.186480Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdc7K91XkRiAPebnUUA",
+   "agent": "cl-8.padel.hub@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:10:48.386157Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeQofMTaZn9xBixQFT"
+  },
+  {
+   "id": "session_015gaHddWJGpefSjq2FFMHqq",
+   "agent": "cl-8.padel-movie.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T11:10:34.306188Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdejUZiaiKzifsJo8gc",
+   "agent": "cl-8.[coach].padel@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:47:50.518922Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeQofMTaZn9xBixQFT"
+  },
+  {
+   "id": "session_015gaHdaPzvmaGBob3mqt8ui",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:46:50.221548Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdeQofMTaZn9xBixQFT",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:42:38.162946Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHda4GWque7gxxxpoPY6",
+   "agent": "cl-8.padel.[coach]@dinis",
+   "gen": 1,
+   "created": "2026-12-04T05:38:40.827803Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
+  },
+  {
+   "id": "session_015gaHdeStBKpELvanVn9Z9u",
+   "agent": "cl-8.padel.hub@dinis",
+   "gen": 1,
+   "created": "2026-12-04T05:33:47.837339Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
+  },
+  {
+   "id": "session_015gaHdcLuCbFVF89fH5VnSP",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 4,
+   "created": "2026-12-04T05:28:11.667819Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdcghaKqpKJLf8mTVN5",
+   "agent": "cl-8.padel.[coach]-keeper@dinis",
+   "gen": 1,
+   "created": "2026-12-04T05:27:13.051793Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
+  },
+  {
+   "id": "session_015gaHda9ej7JdDUENo5DZCf",
+   "agent": "cl-8.security@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:26:15.180548Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHde9KEfvqqTuoLKHH9q"
+  },
+  {
+   "id": "session_015gaHddrXwTbavVx4cHCebA",
+   "agent": "cl-8.padel.[coach]@dinis",
+   "gen": 1,
+   "created": "2026-12-04T05:22:51.974286Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
+  },
+  {
+   "id": "session_015gaHdcDJJKCov5a4S1bRT9",
+   "agent": "cl-8.strategy@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:22:32.965334Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHde9KEfvqqTuoLKHH9q"
+  },
+  {
+   "id": "session_015gaHddPm7zGFFN1FYMdhnb",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 3,
+   "created": "2026-12-04T05:18:05.329225Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHde9KEfvqqTuoLKHH9q"
+  },
+  {
+   "id": "session_015gaHddPGrMTExWQgNhgP6Q",
+   "agent": "cl-8.padel.studio@dinis",
+   "gen": 1,
+   "created": "2026-12-04T05:17:58.626377Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdeXpKwvfzkyhoDLj3q"
+  },
+  {
+   "id": "session_015gaHdej5FnnKNiVs2KMuJf",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 4,
+   "created": "2026-12-04T05:14:30.293417Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHde9KEfvqqTuoLKHH9q"
+  },
+  {
+   "id": "session_015gaHdeXpKwvfzkyhoDLj3q",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T05:11:30.466162Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdemNfmXNfF7UugFWYF",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T04:43:29.582544Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdcDbQSK4x5X3hzeCyA",
+   "agent": "cl-8.padel-movie.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-04T04:37:25.421591Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdaMqSy6JLNaA8gS4iW",
+   "agent": "cl-8.padel.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-04T04:37:07.453572Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdbEjbYSNAgsLpBkn5K",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 3,
+   "created": "2026-12-04T04:34:45.108706Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdaZyD3rVj3oZUxB9Yw",
+   "agent": "cl-8.crm.keeper@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:34:12.955173Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddpBJatmvaSUYJtvHE"
+  },
+  {
+   "id": "session_015gaHde9KEfvqqTuoLKHH9q",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 3,
+   "created": "2026-12-04T04:32:31.854105Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdaqMRPfJnq6f1ExsdB",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 5,
+   "created": "2026-12-04T04:32:28.449920Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaDUQUAkjchynTGfhK"
+  },
+  {
+   "id": "session_015gaHdcwVZYmcsy91Rk6Dop",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:26:25.200992Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddpBJatmvaSUYJtvHE"
+  },
+  {
+   "id": "session_015gaHdbcRKb5nw8s6wrQtbB",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:26:03.846601Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdaJQLBk1oWMS6ra58S",
+   "agent": "cl-8.security@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:24:40.517639Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdaRJ4XWRXuEQRXoduz",
+   "agent": "cl-8.accountant@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:23:25.357188Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdaBHhiGkSDYWqQD3hU",
+   "agent": "cl-8.[coach].padel@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:22:17.667738Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddpBJatmvaSUYJtvHE"
+  },
+  {
+   "id": "session_015gaHdeZ8xfepASeTCKrrg9",
+   "agent": "cl-8.aws.security@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:21:14.697874Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaDUQUAkjchynTGfhK"
+  },
+  {
+   "id": "session_015gaHdaR9tLprcnyqQgdPvZ",
+   "agent": "cl-8.strategy@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:21:04.977269Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdc359FhQu6j1UGGfvJ",
+   "agent": "cl-8.factory@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:19:46.356295Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdcQvo9TB5PPeDBnKDE",
+   "agent": "cl-8.tools.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:18:40.469869Z",
+   "status": "SESSION_STATUS_IDLE",
+   "bucket": "SESSION_STATUS_BUCKET_BLOCKED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdcbLMYM8sA1PekTWrW",
+   "agent": "cl-8.crm.email@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:18:23.322445Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddpBJatmvaSUYJtvHE"
+  },
+  {
+   "id": "session_015gaHdaXuvjWwSSnuJj5bG6",
+   "agent": "cl-8.aws.lambda@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:17:24.124489Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaDUQUAkjchynTGfhK"
+  },
+  {
+   "id": "session_015gaHdbUu8WvPme2i3fmRib",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 3,
+   "created": "2026-12-04T04:16:34.157264Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdefQEeaKzryW71D7VL",
+   "agent": "cl-8.jml@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:15:00.534547Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaH8gcxwjxGyHyP14L"
+  },
+  {
+   "id": "session_015gaHdbP9rfSFXgowmjerfL",
+   "agent": "cl-8.observability@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:14:51.950160Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHde22wh7LCeAtrDpwwy"
+  },
+  {
+   "id": "session_015gaHddpBJatmvaSUYJtvHE",
+   "agent": "cl-8.crm.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:11:54.807118Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdaDUQUAkjchynTGfhK",
+   "agent": "cl-8.aws.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:11:38.811195Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHdaH8gcxwjxGyHyP14L",
+   "agent": "cl-8.account.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:11:06.146747Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddPegBXAZddY4eDGfx"
+  },
+  {
+   "id": "session_015gaHddPegBXAZddY4eDGfx",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 2,
+   "created": "2026-12-04T04:09:53.083162Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdcRUHrKxkorkTftf2W",
+   "agent": "cl-8.mail.gmail@dinis",
+   "gen": null,
+   "created": "2026-12-04T03:09:16.744280Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdePq8A4TsnZ8vE948w"
+  },
+  {
+   "id": "session_015gaHde22wh7LCeAtrDpwwy",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 2,
+   "created": "2026-12-04T03:06:23.604977Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaTBfP1hCsVzgMLbdX"
+  },
+  {
+   "id": "session_015gaHdbzyeJ1J3BfM2un89t",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 2,
+   "created": "2026-12-04T03:05:13.018498Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcsm5cEHeD8hpajT8B"
+  },
+  {
+   "id": "session_015gaHdaHPKETBnJWtTqfZ2A",
+   "agent": "cl-8.observability@dinis",
+   "gen": 1,
+   "created": "2026-12-04T02:26:25.752934Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdaTBfP1hCsVzgMLbdX"
+  },
+  {
+   "id": "session_015gaHdchzCrmpn4meJMJwgk",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 4,
+   "created": "2026-12-04T02:15:29.547116Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHdaTBfP1hCsVzgMLbdX",
+   "agent": "cl-8.observability.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-04T02:02:39.723297Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdaNsTJTu8i8SdLaA4H",
+   "agent": "cl-8.[coach].padel@dinis",
+   "gen": 1,
+   "created": "2026-12-04T01:56:33.674582Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
+  },
+  {
+   "id": "session_015gaHddwycBDMoA4tbDqXAW",
+   "agent": "cl-8.crm.padel@dinis",
+   "gen": 1,
+   "created": "2026-12-04T01:52:27.940114Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
+  },
+  {
+   "id": "session_015gaHdbb8gkq5EEmUCCKJVC",
+   "agent": "cl-8.crm.email@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:55:57.642660Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
+  },
+  {
+   "id": "session_015gaHdaHP4ie9ZFmFvBAP2Y",
+   "agent": "cl-8.crm.vault-share@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:55:55.782778Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
+  },
+  {
+   "id": "session_015gaHddP7RoPk3QurNh7zcG",
+   "agent": "cl-8.crm.keeper@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:55:54.056881Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcZVV6eJMcbsqMd5rM"
+  },
+  {
+   "id": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+   "agent": "cl-8.tools.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:51:43.752673Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdePq8A4TsnZ8vE948w",
+   "agent": "cl-8.gmail.conductor@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:38:05.802221Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdcZVV6eJMcbsqMd5rM",
+   "agent": "cl-8.conductor.crm@dinis",
+   "gen": 1,
+   "created": "2026-12-03T18:38:03.355206Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdb9CD4BV8MNpyGauUt",
+   "agent": "cl-8.counsel@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:47:11.659616Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbahPggyFfBF7gmLWZ"
+  },
+  {
+   "id": "session_015gaHdb5u2jLRdPWwdEs5qb",
+   "agent": "cl-8.accountant@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:47:09.775739Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbahPggyFfBF7gmLWZ"
+  },
+  {
+   "id": "session_015gaHdegf9H28BaMyWdBy8s",
+   "agent": "cl-8.strategy@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:47:07.943777Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbahPggyFfBF7gmLWZ"
+  },
+  {
+   "id": "session_015gaHddcx8PKamMQtxSQBJJ",
+   "agent": "cl-8.security@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:47:06.158808Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbahPggyFfBF7gmLWZ"
+  },
+  {
+   "id": "session_015gaHdcZxXDiojSYYZHfQcK",
+   "agent": "cl-8.abp@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:46:25.438238Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdbahPggyFfBF7gmLWZ"
+  },
+  {
+   "id": "session_015gaHdbWfJ2e3YLUoTYnbHz",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 3,
+   "created": "2026-12-03T15:44:57.555703Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHdaUWntkFBAo8h7sovE",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 2,
+   "created": "2026-12-03T15:36:37.286778Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHdbahPggyFfBF7gmLWZ",
+   "agent": "cl-8.conductor.account@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:30:07.114897Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdcUdXmn14M2QAsbqe8",
+   "agent": "cl-8.aws.security@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:27:50.155672Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHdcGPLcxEsmA31PCVLd",
+   "agent": "cl-8.aws.iam@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:26:37.441766Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHddsKKyg5jsbpfZCg1s",
+   "agent": "cl-8.aws.lambda@dinis",
+   "gen": 1,
+   "created": "2026-12-03T15:01:14.786022Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHddXbuY55ww7xDEEZis"
+  },
+  {
+   "id": "session_015gaHddXbuY55ww7xDEEZis",
+   "agent": "cl-8.conductor.aws@dinis",
+   "gen": 1,
+   "created": "2026-12-03T14:51:47.255276Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHddTnU9KgfprcGnoNLs",
+   "agent": "cl-8.jml@dinis",
+   "gen": 1,
+   "created": "2026-12-03T14:43:31.136842Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdcsm5cEHeD8hpajT8B",
+   "agent": "cl-8.decisions@dinis",
+   "gen": 1,
+   "created": "2026-12-03T14:43:29.808237Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHddopy7Uj8n2ps4xuff",
+   "agent": "cl-8.factory@dinis",
+   "gen": 1,
+   "created": "2026-12-03T14:43:28.404386Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": "session_015gaHdcBLUVvLxR1NVuC3P6"
+  },
+  {
+   "id": "session_015gaHdcBLUVvLxR1NVuC3P6",
+   "agent": "cl-8.maestro@dinis",
+   "gen": 1,
+   "created": "2026-12-03T14:35:06.103472Z",
+   "status": "SESSION_STATUS_ARCHIVED",
+   "bucket": "SESSION_STATUS_BUCKET_COMPLETED",
+   "parent": null
+  }
+ ]
 }

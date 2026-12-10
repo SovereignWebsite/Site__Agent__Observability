@@ -1,12 +1,12 @@
 {
  "name": "cl-8.reporter",
  "signs_as": "cl-8.reporter@dinis",
- "generation": 3,
+ "generation": 4,
  "owner": "dinis-cruz",
  "account": "cl-8",
  "role": "cl-8's reporter: the after-the-fact trail. Reads every cl-8 session's events (user, result) from saved cursors and writes one record per action, decision, question, blocker, message, hand-over and error, with metrics",
- "session": "https://claude.ai/code/session_015gaHdbE5euENZzjyDDNUjk",
- "conductor": "cl-8.observability.conductor@dinis gen 7 (session_015gaHdcj9ux5BmVNvygtJKR); it started gen 3",
+ "session": "https://claude.ai/code/session_015gaHdaCQfhTdAiDdQQpp3V",
+ "conductor": "cl-8.observability.conductor@dinis gen 7 (session_015gaHdcj9ux5BmVNvygtJKR); it started gen 4",
  "basis": [
   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__cl-8-reporter.json (3e6eae7)",
   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/30252df/site/factory/dinis-cruz/cl-8/records/2026-12-04__reporter-push-after-security.json (30252df)",
@@ -17,28 +17,31 @@
  "sibling": "cl-8.observability@dinis gen 3 (session_015gaHde7kUx8dp29Y2KBW6z), the state sweeper: ../agent.json, ../reports/cl-8/latest.json, ../reports/cl-8/context-latest.json, ../reports/cl-8/ci-map-latest.json (it links this area in its now.md, d18f98f)",
  "key": {
   "file": "site/keys/cl-8.reporter.json",
-  "commit": "1d63d51",
-  "signing_fingerprint": "sha256:98af5462b2dbe9cc",
+  "commit": "ad5cbbc",
+  "signing_fingerprint": "sha256:12c93a32d1c66fbe",
   "retired": [
    "site/keys/retired/cl-8.reporter-gen1.json (a4e3e7f)",
-   "site/keys/retired/cl-8.reporter-gen2.json (92e45c4)"
+   "site/keys/retired/cl-8.reporter-gen2.json (92e45c4)",
+   "site/keys/retired/cl-8.reporter-gen3.json (e07bccd)"
   ]
  },
  "state": "active",
- "waiting_on": [],
- "updated": "2026-12-10T15:58Z",
+ "waiting_on": [
+  "cl-8.security gen 5: review of run 4 before push"
+ ],
+ "updated": "2026-12-10T16:20Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
   "restart": "restart.md",
-  "latest_report": "reports/2026-12-10.md",
-  "records": "reports/2026-12-10.json",
+  "latest_report": "reports/2026-12-10-run4.md",
+  "records": "reports/2026-12-10-run4.json",
   "open": "open.json",
   "metrics": "metrics.json",
   "cursors": "state/cursors.json",
   "sessions": "state/sessions.json"
  },
- "predecessor": "gen 2, session_015gaHdbqj1wc2TQpTRMjUJG, handed over at about 254k",
+ "predecessor": "gen 3, session_015gaHdbE5euENZzjyDDNUjk, handed over at about 285k (6173c15)",
  "reviewer": "cl-8.security gen 5 (session_015gaHdaKJA8inZsA3boVCfr, key Site__Agent__Security site/keys/cl-8.security.json) until Dinis says otherwise or it names its successor",
  "recycle": "380k for every agent (Dinis, 7 Dec 2026 ~15:16 UTC, Site__Agent__Maestro CLAUDE.md)"
 }
