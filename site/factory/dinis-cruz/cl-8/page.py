@@ -9,26 +9,31 @@ ci = json.load(open(os.path.join(R, 'ci-map-latest.json')))
 e = lambda s: html.escape(str(s if s is not None else ''))
 URL = 'https://observability.agents.sovereignweb.site/factory/dinis-cruz/cl-8/'
 TITLE = 'cl-8 sessions and deploys: observability'
-DESC = 'Live view of cl-8: every session with its context used against the 250k, 300k and 375k lines, open flags, and each repository with its deployed version.'
-MAX = 400000
+DESC = 'Live view of cl-8: every session with its context used against its recycle point (380k, maestros 700k), open flags, and each repository with its deployed version.'
+MAX = 800000
+line = lambda s: 700000 if 'maestro' in (s.get('agent') or '') else 380000
 
 rows = []
-for band in ('over_300k', 'between_250k_and_300k', 'under_250k'):
+for band in ('at_or_over_recycle', 'under_recycle'):
     for s in ctx.get(band, []):
         rows.append(s)
 rows.sort(key=lambda s: -(s.get('used_tokens') or 0))
 
-def bar(t):
-    t = t or 0
+def band(s):
+    t, L = s.get('used_tokens') or 0, line(s)
+    return 'hot' if t >= L else 'warn' if t >= 0.9 * L else ''
+
+def bar(s):
+    t = s.get('used_tokens') or 0
     w = min(100, t * 100 / MAX)
-    cls = 'b3' if t >= 300000 else 'b2' if t >= 250000 else 'b1'
-    marks = ''.join(f'<span class="m" style="left:{v*100/MAX:.1f}%"></span>' for v in (250000, 300000, 375000))
+    cls = {'hot': 'b3', 'warn': 'b2'}.get(band(s), 'b1')
+    marks = f'<span class="m" style="left:{line(s)*100/MAX:.1f}%"></span>'
     return f'<div class="bar" aria-hidden="true"><span class="f {cls}" style="width:{w:.1f}%"></span>{marks}</div>'
 
 srows = '\n'.join(
-    f"<tr class='{'hot' if (s.get('used_tokens') or 0) >= 300000 else 'warn' if (s.get('used_tokens') or 0) >= 250000 else ''}'>"
+    f"<tr class='{band(s)}'>"
     f"<th scope='row'>{e(s.get('agent'))}</th><td>{e(s.get('title'))}</td><td>{e(s.get('status'))}</td>"
-    f"<td>{e(s.get('status_bucket'))}</td><td class='n'>{(s.get('used_tokens') or 0):,}</td><td>{bar(s.get('used_tokens'))}</td>"
+    f"<td>{e(s.get('status_bucket'))}</td><td class='n'>{(s.get('used_tokens') or 0):,}</td><td>{bar(s)}</td>"
     f"<td><code>{e(s.get('session'))}</code></td></tr>" for s in rows)
 
 flags = '\n'.join(f"<li>{e(f.get('flag') if isinstance(f, dict) else f)}{(' <em>(to ' + e(f.get('owner')) + ')</em>') if isinstance(f, dict) and f.get('owner') else ''}</li>" for f in ctx.get('flags', []))
@@ -96,13 +101,13 @@ code{{font-size:.8rem}}
 <p>Sessions read at {e(ctx.get('at'))} (UTC); deploy map read at {e(ci.get('at'))}. Built from <a href="reports/cl-8/context-latest.json">context-latest.json</a> and <a href="reports/cl-8/ci-map-latest.json">ci-map-latest.json</a>; it changes at each sweep. Workflow run results are not shown: this session can read GitHub Actions runs only for this repository (the rest wait on the Actions collector).</p>
 <div class="tiles">
 <div class="tile"><b>{len(rows)}</b><span>live cl-8 sessions read</span></div>
-<div class="tile"><b>{len(ctx.get('over_300k', []))}</b><span>at or over 300k</span></div>
-<div class="tile"><b>{len(ctx.get('between_250k_and_300k', []))}</b><span>250k to 300k</span></div>
+<div class="tile"><b>{sum(band(s) == 'hot' for s in rows)}</b><span>at or over recycle point</span></div>
+<div class="tile"><b>{sum(band(s) == 'warn' for s in rows)}</b><span>within 10% of it</span></div>
 <div class="tile"><b>{len(ci.get('repositories', []))}</b><span>repositories mapped</span></div>
 <div class="tile"><b>{len(checks) - len(bad)}/{len(checks)}</b><span>live checks answering 200</span></div>
 </div>
 <h2>Sessions by context used</h2>
-<p>Bars run to 400k; the marks are 250k, 300k and 375k. Record 2026-12-04__recycle-at-375k moves the recycle line to 375k for the agent Dinis named; 250k stands for the rest until he settles the scope. Red rows are at or over 300k, amber 250k to 300k.</p>
+<p>Bars run to 800k; the mark on each bar is that session's recycle point: 380k for every agent, 700k for maestros (Dinis, 7 Dec; written in Site__Agent__Maestro CLAUDE.md). Sessions Dinis is actively working in do not recycle. Red rows are at or over their point, amber within 10% of it.</p>
 <div class="wrap" tabindex="0" role="region" aria-label="Sessions by context used"><table><thead><tr><th scope="col">Agent</th><th scope="col">Title</th><th scope="col">Status</th><th scope="col">Bucket</th><th scope="col">Tokens</th><th scope="col">Context</th><th scope="col">Session</th></tr></thead><tbody>
 {srows}
 </tbody></table></div>

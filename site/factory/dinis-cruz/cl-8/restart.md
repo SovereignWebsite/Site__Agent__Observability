@@ -1,5 +1,7 @@
 # Restart: cl-8.observability@dinis
 
+**Recycle point (Dinis, 7 Dec 2026 ~15:16 UTC, written in Site__Agent__Maestro CLAUDE.md; brief Site__Agent__Conductor b566836):** check own get_session context_usage at each turn start; ♻️ and hand-over in this file at 380k (maestros 700k). Sweeps alert at those points. Supersedes 250k, 300k, 340k and 375k wherever they appear below.
+
 **Contact address (Dinis, 2026-12-05T11:47:38Z, event 5f61d70d in session_015gaHdaytd2ZwrCPMEdntuc; signed record Site__Agent__Decisions cdd9047, 2026-12-05__contact-address-and-sites-push):** every public contact link or call to action on any page I build goes to agent@riskmandate.ai, labelled "Contact us" for now. His words: "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us." The cl-8 page has no contact link today; if one is added, it uses this address.
 
 For a successor session. Name stays cl-8.observability@dinis; title adds the current generation, e.g. (gen 3).
@@ -30,7 +32,7 @@ Lessons:
 - Keys: rule 2026-12-05 maestro-holds-all-keys (Site__Agent__Maestro 34b9818). Gen 3 held no keys beyond its own signing key; answered "none".
 
 Open items:
-1. Dinis: does 375k cover all cl-8 agents (question recycle-375k-scope)? Gen 3 asked him in its own session; unanswered.
+1. Answered: recycle at 380k for every agent, 700k for maestros (Dinis, 7 Dec ~15:16 UTC; Site__Agent__Maestro CLAUDE.md; brief b566836). Sessions Dinis is actively working in do not recycle.
 2. Flags from 21:36Z (via conductor gen 6 to decisions gen 9): three sessions over 375k (maestro gen 8, services.critic gen 1, services.examples gen 1); aws.iam gen 4 titled ⚫ but not archived; titles outside v4.1.
 3. Run results for other repositories wait on the Actions collector (cl-8.github).
 4. Signers failures on Site__Agent__Factory: IaC team/keys.json still lists cl-8.factory gen 1 as active (item 11, with Dinis).

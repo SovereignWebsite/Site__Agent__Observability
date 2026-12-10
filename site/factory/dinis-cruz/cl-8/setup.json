@@ -1,6 +1,6 @@
 {
  "agent": "cl-8.observability@dinis",
- "session": "https://claude.ai/code/session_015gaHdaHPKETBnJWtTqfZ2A",
+ "session": "https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW",
  "agent_repo": {
   "repo": "SovereignWebsite/Site__Agent__Observability",
   "access": "push",
@@ -8,14 +8,43 @@
   "why": "the agent's own role repository"
  },
  "needs": [
-  {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read", "why": "my brief and the conductor's sweep", "state": "public: read by raw fetch and shallow clone 4 Dec 02:27 UTC; the GitHub API refused it (not enabled for this session)"},
-  {"repo": "SovereignWebsite/Site__Agent__Decisions", "access": "read", "why": "signed records that bind me", "state": "public: read by raw fetch 4 Dec 02:27 UTC"}
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "access": "read",
+   "why": "my brief and the conductor's sweep",
+   "state": "public: read by raw fetch and shallow clone 4 Dec 02:27 UTC; the GitHub API refused it (not enabled for this session)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "access": "read",
+   "why": "signed records that bind me",
+   "state": "public: read by raw fetch 4 Dec 02:27 UTC"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "rules written there with Dinis's words (recycle points, memory, R14, R16)",
+   "state": "public: read by shallow clone 10 Dec"
+  }
  ],
  "cell": "cells monitoring",
  "setup": [
   "agent_repo attached at creation",
   "bash tools/setup-signing.sh (sgit)",
-  "first commit: site/keys/cl-8.observability.json only (ed340ab)"
+  "first commit: site/keys/cl-8.observability.json only (ed340ab)",
+  "gen 4: key from gen 3 in 3eeb6e1, gen 3 entry retired in 9587b8d (5 Dec)"
  ],
- "tools": ["list_sessions", "get_session", "list_events (filtered, small, only for a session that looks wrong)", "send_message (flags to conductors)", "set_session_title (own only)"]
+ "tools": [
+  "list_sessions",
+  "get_session",
+  "get_event (to read a cited Dinis message at source)",
+  "list_events (filtered, small, only for a session that looks wrong)",
+  "send_message (flags to conductors)",
+  "set_session_title (own only)",
+  "gh api for this repository's Actions runs (read only)",
+  "git clone --depth 1 of public repositories"
+ ],
+ "generation": 4,
+ "never": "see role.md, What I never do",
+ "basis": "signed record cl-8.decisions 2026-12-04__session-reporter (890baff); brief Site__Agent__Conductor b566836"
 }

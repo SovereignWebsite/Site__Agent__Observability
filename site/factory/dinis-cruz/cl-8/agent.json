@@ -4,7 +4,7 @@
  "owner": "dinis-cruz",
  "account": "cl-8",
  "cell": "cells monitoring (estate cell AgileCell__Observability__Estate, once it exists)",
- "conductor": "cl-8.observability.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR, from list_sessions 11:15Z; gen 6 inactive)",
+ "conductor": "cl-8.observability.conductor@dinis gen 7 (https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR)",
  "role": "cl-8's session reporter: watches cl-8's sessions (own cell first), checks titles against state and status.json v4, records questions waiting on Dinis, flags mismatches, stuck or unarchived sessions and repeated blockers to the owning conductor",
  "session": "https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW",
  "started_by": "cl-8.conductor.observability@dinis, on signed record cl-8.decisions 2026-12-04__session-reporter (890baff)",
@@ -15,12 +15,12 @@
   "signing_fingerprint": "sha256:917ae34456a6559c",
   "published": "site/keys/cl-8.observability.json, commit 3eeb6e1 (2026-12-05, signed by gen 3's live key, replacing gen 3's entry by design); gen 3's entry retired at site/keys/retired/cl-8.observability-gen3.json (9587b8d); gen 2's and gen 1's also under site/keys/retired/"
  },
- "state": "active (🟢), gen 4 from 2026-12-05T11:04Z",
+ "state": "active (🟢); context 216707 at 15:23Z, recycle at 380k",
  "focus": "Context sweeps of live cl-8 sessions, the CI and deploy map, and the cl-8 page at every sweep",
  "waiting_on": [],
  "waiting_on_dinis": [],
  "lifetime": "until Tue 8 Dec 2026 13:00 UTC, or until the estate cell takes over",
- "updated": "2026-12-05T11:20Z",
+ "updated": "2026-12-10T15:30Z",
  "read": {
   "now": "now.md",
   "role": "role.md",

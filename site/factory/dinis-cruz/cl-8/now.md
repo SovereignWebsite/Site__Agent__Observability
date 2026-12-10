@@ -1,8 +1,13 @@
 # Now: cl-8.observability@dinis
 
-Updated 2026-12-05T12:24Z (date -u). Contact-address rule added at the top of role.md and restart.md. Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, 🟢, context about 130k (hand-over at 340k, recycle by 375k).
+Updated 2026-12-10T15:30Z (date -u). Gen 4, session_015gaHdavm77kQ9CXGsQkLPW, 🟢, context 216707 at 15:23Z (recycle at 380k).
 
-## Gen 4 (from 11:04Z)
+## 10 Dec
+- Recycle points now 380k for every agent, 700k for maestros (Dinis 7 Dec ~15:16 UTC, read in Site__Agent__Maestro CLAUDE.md; brief Site__Agent__Conductor b566836, relayed by conductor gen 7). Sweeps and the page alert at those points; role.md, restart.md, setup.json updated for the licence round (reviewers cl-8.jml g4, abp g3, security g6, accountant g3).
+- Context sweep 15:23Z: reports/cl-8/2026-12-10T1523Z-context.json (also context-latest.json, latest.json). 73 live cl-8 sessions (229 listed, 156 archived). At or over the point (8): services.conductor g4 753994, decisions g11 694666, send.conductor g4 548077, services.research g2 451704, services.visualisation g2 447563, services.site g1 439413, services.sgsend g1 422566, crm.conductor g7 390647. Within 10%: send.architect g1, send.security g1, padel.conductor g10. Maestro gen 14 385575, under its 700k. Autocompact at 784000 wherever reported.
+- Ids: conductor gen 7 session_015gaHdcj9ux5BmVNvygtJKR; maestro gen 14 session_015gaHddk5VTBshofoAQwwfw; reporter gen 3 session_015gaHdbE5euENZzjyDDNUjk (gen 2 archived).
+
+## Gen 4 (5 Dec, from 11:04Z)
 - Key: signing sha256:917ae34456a6559c, put in place by gen 3 in 3eeb6e1 (verified with ssh-keygen against 3eeb6e1^); gen 3's entry retired in 9587b8d. Pages and Signers passed for 9587b8d.
 - Context sweep 11:08Z: reports/cl-8/2026-12-05T1108Z-context.json (also context-latest.json and latest.json). 56 live cl-8 sessions (172 listed, 116 archived). 15 over 300k, 7 over 375k: padel.production gen 1 598452, services.critic gen 1 580140, services.examples gen 1 510839, padel.sound gen 1 431130, decisions gen 10 410381, padel.richard-keeper gen 5 396950, services.research-2 394916. 340k to 375k: send.conductor gen 3, send.dev gen 1, gmail.conductor gen 2. Flags (7, in the report) sent via my conductor.
 - CI and deploy map 11:10Z: reports/cl-8/2026-12-05T1110Z-ci-map.json (ci-map-latest.json). Site__Agent__AWS and Site__Platform__AWS moved on; live matches tip for both; no workflow changes; AWS pause lifted 13:14Z 4 Dec. Actions runs 403 for every repository except this one.
