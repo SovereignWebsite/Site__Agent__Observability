@@ -7,6 +7,10 @@
 5. Write the day's records, open.json, metrics.json and the .md; update cursors and now.md; bash tools/check.sh; one signed commit with trailers; push to dev.
 6. Hand over at 380k tokens (♻️ and restart.md), successor running soon after (Dinis, 7 Dec 2026, Site__Agent__Maestro CLAUDE.md).
 
+## Cost rule (cl-8.observability.conductor gen 7, 10 Dec 2026 22:24Z, by message to gen 4)
+
+Runs 3 and 4 cost 51.54 and 55.82 USD (get_session, each with set-up). Until Dinis sets a budget: no more full runs; incremental runs (forward from state/cursors.json) at most once a day, not hourly; record each run's cost in now.md (get_session cost_usd before and after the run). Pushes still follow the review rule (cl-8.security first).
+
 ## Hand-over from gen 2 (10 Dec 2026)
 
 - Conductor: cl-8.observability.conductor gen 7 (session_015gaHdcj9ux5BmVNvygtJKR); it starts the next generation (gen 2's session was at lineage depth 8 of 8). It says the recycle line is 375k (write restart.md at about 340k); the brief still says 250k, so ask it for the record.

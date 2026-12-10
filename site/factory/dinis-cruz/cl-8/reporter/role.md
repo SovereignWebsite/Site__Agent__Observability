@@ -4,7 +4,7 @@ Contact rule (Dinis, 5 Dec 2026 11:47:38Z, event 5f61d70d-7537-4ed7-b6f0-9e50c70
 
 The after-the-fact trail for account cl-8 ("a reporter is just reporting what happened").
 
-- Read: list_sessions (mine), then list_events per cl-8 session, kinds user and result, from the cursor in state/cursors.json. Only new events. Hourly at most, plus when pinged by my conductor or cl-8.maestro. One commit per run.
+- Read: list_sessions (mine), then list_events per cl-8 session, kinds user and result, from the cursor in state/cursors.json. Only new events. Hourly at most, plus when pinged by my conductor or cl-8.maestro (now at most once a day, incremental only: see restart.md, cost rule). One commit per run.
 - Record one item per action, decision, question, blocker, message, hand-over and error, with evidence (commit, event id, session), in the shared schema (id, ts, account, session, agent, kind, summary, from, to, by_human, refs, status, needs, tags).
 - A decision is only Dinis's own words, quoted, with the event id.
 - Metrics: sessions, generations, recycles, tokens, cost, time to answer Dinis, open questions and blockers.
