@@ -14531,8 +14531,7 @@
    "to": "cl-8.crm.researcher@dinis",
    "by_human": false,
    "refs": {
-    "event": "f64f1dfb-ce7a-467d-ac6b-dcd9a048324c",
-    "commit": "bc35ec4"
+    "event": "f64f1dfb-ce7a-467d-ac6b-dcd9a048324c"
    },
    "status": "done",
    "needs": "none",
@@ -14900,8 +14899,7 @@
    "to": "dinis",
    "by_human": false,
    "refs": {
-    "event": "40a2b4b2-85a4-4e9b-9dea-44e90e8c995d",
-    "commit": "bc35ec4"
+    "event": "40a2b4b2-85a4-4e9b-9dea-44e90e8c995d"
    },
    "status": "done",
    "needs": "none",
