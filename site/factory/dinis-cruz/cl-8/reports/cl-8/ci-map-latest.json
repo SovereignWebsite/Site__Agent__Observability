@@ -1,10 +1,10 @@
 {
   "schema": "cl-8.observability.ci-map/1",
-  "at": "2026-12-05T11:10:31Z",
-  "source": "git clone --depth 1 of each public repository (deepened for the two changed tips to diff workflows); live HTTPS checks; gh api actions/runs tried once per repository (403 for all but Site__Agent__Observability); conductor names read in Site__Agent__Conductor dev 4b2be66",
+  "at": "2026-12-10T15:28:23Z",
+  "source": "git clone --depth 1 of each repository (deepened with --shallow-since for the four changed tips to diff .github); live HTTPS checks; gh api actions/runs tried once per repository (403 for all but Site__Agent__Observability); conductor names read in Site__Agent__Conductor dev beee86f",
   "cells": {
     "send": {
-      "conductor": "cl-8.send.conductor@dinis gen 3 (session_015gaHdcoWbDKw6qbj3Mqn3g), per Site__Agent__Conductor dev 4b2be66 site/factory/dinis-cruz/cl-8/send/agent.json",
+      "conductor": "cl-8.send.conductor@dinis gen 4 (session_015gaHddgtGLrYuDsywAiHYh), per Site__Agent__Conductor dev beee86f site/factory/dinis-cruz/cl-8/send/agent.json (updated 2026-12-05T12:24Z; state: cell idle waiting on Dinis)",
       "owned": [],
       "planned": "send.sgit site (proposed SovereignWebsite/Site__Tool__Send) and the cell agents' home, via cl-8.factory; not created",
       "builds_on": [
@@ -16,8 +16,8 @@
       }
     },
     "aws": {
-      "conductor": "cl-8.aws.conductor@dinis gen 7 (session_015gaHdbePP9ENwc1yPdmBmn), per Site__Agent__Conductor dev 4b2be66 site/factory/dinis-cruz/cl-8/aws/agent.json and now.md",
-      "state": "pause lifted 2026-12-04T13:14Z per the Lambda agent's now.md; nothing deployed; no environments",
+      "conductor": "cl-8.aws.conductor@dinis (files cl-8.conductor.aws) gen 8 (session_015gaHdaHq72uQvRe1upoUy7), per Site__Agent__Conductor dev beee86f site/factory/dinis-cruz/cl-8/aws/agent.json (updated 2026-12-05T12:33Z) and now.md (hold from 2026-12-05 14:35, weekly limit; hand-over to gen 9 written; gen 9 not recorded). Twin on account B: cl-2.aws.conductor@dinis gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw), per Site__Agent__Conductor dev beee86f site/factory/dinis-cruz/cl-2/aws/agent.json; it leads AgileCell__Platform__AWS (cell.json lead)",
+      "state": "no workflow deploys to AWS; no environments. Per Site__Agent__Conductor dev beee86f cl-2/aws/now.md and Site__Platform__AWS b4bfb11: Dinis applied platform template v2.3a and v2.3b by hand on 8 Dec (change sets UPDATE_COMPLETE; role sws-aws-platform-read-s3-list exists). Account and region: unknown",
       "repositories": [
         "SovereignWebsite/Site__Agent__AWS",
         "SovereignWebsite/Site__Platform__AWS",
@@ -36,7 +36,7 @@
       "repository": "SovereignWebsite/Site__Agent__AWS",
       "url": "https://github.com/SovereignWebsite/Site__Agent__AWS",
       "branch": "dev",
-      "tip": "90b5f0a",
+      "tip": "4edd739",
       "clone": "ok",
       "workflows": [
         {
@@ -93,20 +93,20 @@
       ],
       "custom_domain_file": "site/CNAME: aws.agents.sovereignweb.site",
       "live_version_json": {
-        "version": "v0.1.126",
-        "commit": "90b5f0a",
-        "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/47466200414",
-        "built_at": "2026-12-05T02:14:07.740Z"
+        "version": "v0.1.289",
+        "commit": "4edd739",
+        "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/48385306596",
+        "built_at": "2026-12-09T19:23:34.705Z"
       },
-      "notes": "No AWS deploy in workflows. site/factory/dinis-cruz/cl-8/lambda/ names the four Lambda cell repositories (AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright) filed by cl-8.factory; its now.md (90b5f0a) records the AWS pause lifted by Dinis at 13:14:01Z 4 Dec, design work on api.send.sgit.ai, and nothing built or deployed.",
-      "changed_since_1308Z": "tip ed1d994 -> 90b5f0a; no change under .github/workflows (names, triggers, jobs, environments, test gates identical)",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "notes": "No AWS deploy in workflows. site/factory/dinis-cruz/cl-8/lambda/ names the four Lambda cell repositories (AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright) filed by cl-8.factory; its now.md (unchanged since 2026-12-05T12:26Z, at 4edd739) records the AWS pause lifted by Dinis at 13:14:01Z 4 Dec, design work on api.send.sgit.ai, and nothing built or deployed. Since 5 Dec most commits are by cl-2.aws.dev (account B twin), per git log.",
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "tip 90b5f0a -> 4edd739 (231 commits, agent area work by cl-2.aws.dev, cl-2.aws.iam and others); no change under .github (workflows, triggers, jobs, environments, test gates identical)"
     },
     {
       "repository": "SovereignWebsite/Site__Platform__AWS",
       "url": "https://github.com/SovereignWebsite/Site__Platform__AWS",
       "branch": "dev",
-      "tip": "f1c6590",
+      "tip": "b4bfb11",
       "clone": "ok",
       "workflows": [
         {
@@ -170,20 +170,20 @@
       ],
       "custom_domain_file": "site/CNAME: aws.platform.sovereignweb.site",
       "live_version_json": {
-        "version": "v0.1.153",
-        "commit": "f1c6590",
-        "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/47465622914",
-        "built_at": "2026-12-05T02:08:54.684Z"
+        "version": "v0.1.209",
+        "commit": "b4bfb11",
+        "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/48190184668",
+        "built_at": "2026-12-08T23:48:39.263Z"
       },
-      "notes": "No workflow deploys to AWS; CloudFormation templates are documents applied by a person from the site (docs/lambda/cl-8-lambda-cells.md: one stack sws-fn-<name>-<stage> per function per region, created from the UI on Approve; proposal, nothing built or deployed).",
-      "changed_since_1308Z": "tip dded9e4 -> f1c6590; no change under .github/workflows (names, triggers, jobs, environments, test gates identical); .github/ci/build.mjs changed (e188f9b: top bar shows the version alone, no \"what changed\" link; /changes.json still published)",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "notes": "No workflow deploys to AWS; CloudFormation templates are documents applied by a person from the site (docs/lambda/cl-8-lambda-cells.md: one stack sws-fn-<name>-<stage> per function per region, created from the UI on Approve; proposal, nothing built or deployed). Per its commits to b4bfb11 and Site__Agent__Conductor dev beee86f cl-2/aws/now.md, Dinis applied template v2.3a and v2.3b by hand on 8 Dec (role sws-aws-platform-read-s3-list); still no workflow deploys to AWS.",
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "tip f1c6590 -> b4bfb11 (59 commits: plans, grant page, allowlist, platform template v2.3a and v2.3b); no change under .github/workflows; .github/ci/signers.mjs changed (+22 -3)"
     },
     {
       "repository": "SovereignWebsite/Site__Platform__AWS__Roles",
       "url": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles",
       "branch": "dev",
-      "tip": "f75c439",
+      "tip": "07bc3f0",
       "clone": "ok",
       "workflows": [
         {
@@ -226,14 +226,14 @@
       ],
       "custom_domain_file": "site/CNAME: roles.aws.platform.sovereignweb.site",
       "live_version_json": {
-        "version": "v0.1.4",
-        "commit": "f75c439",
-        "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47295548384",
-        "built_at": "2026-12-04T08:12:49.402Z"
+        "version": "v0.1.5",
+        "commit": "07bc3f0",
+        "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47970135863",
+        "built_at": "2026-12-08T02:22:07.941Z"
       },
       "notes": "No region strings found. No AWS deploy in workflows.",
-      "changed_since_1308Z": "none: same tip f75c439, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "tip f75c439 -> 07bc3f0 (1 commit: refresh of .github/ci/signers.mjs and share-check.mjs from SovereignWebsite__IaC, org-apply); no change under .github/workflows"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Lambda__Base",
@@ -306,10 +306,10 @@
         "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Base/actions/runs/47249579438",
         "built_at": "2026-12-04T02:19:38.407Z"
       },
-      "notes": "Lambda base cell: GitHub Pages site only. site/functions/render.py renders function/function.json into a CloudFormation template, one stack per function per region (role sws-fn-<name>-${Stage}-${AWS::Region}); no workflow deploys it. Site__Agent__AWS cl-8/lambda/now.md (90b5f0a) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
+      "notes": "Lambda base cell: GitHub Pages site only. site/functions/render.py renders function/function.json into a CloudFormation template, one stack per function per region (role sws-fn-<name>-${Stage}-${AWS::Region}); no workflow deploys it. Site__Agent__AWS cl-8/lambda/now.md (still dated 2026-12-05T12:26Z at 4edd739) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
       "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-      "changed_since_1308Z": "none: same tip c3ac953, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "none: same tip c3ac953, so workflows, triggers, jobs, environments and test gates identical"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Lambda__Web-Fetch",
@@ -376,10 +376,10 @@
         "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Web-Fetch/actions/runs/47249809890",
         "built_at": "2026-12-04T02:25:58.601Z"
       },
-      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (90b5f0a) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
+      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (still dated 2026-12-05T12:26Z at 4edd739) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
       "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-      "changed_since_1308Z": "none: same tip 9e63565, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "none: same tip 9e63565, so workflows, triggers, jobs, environments and test gates identical"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Lambda__Wayback",
@@ -446,10 +446,10 @@
         "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Wayback/actions/runs/47249105154",
         "built_at": "2026-12-04T02:17:26.810Z"
       },
-      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (90b5f0a) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
+      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (still dated 2026-12-05T12:26Z at 4edd739) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
       "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-      "changed_since_1308Z": "none: same tip 2bcc864, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "none: same tip 2bcc864, so workflows, triggers, jobs, environments and test gates identical"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Lambda__Playwright",
@@ -516,31 +516,86 @@
         "run": "https://github.com/SovereignWebsite/AgileCell__Lambda__Playwright/actions/runs/47249116853",
         "built_at": "2026-12-04T02:07:40.064Z"
       },
-      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (90b5f0a) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
+      "notes": "Lambda cell: GitHub Pages site only. No workflow deploys a Lambda function; site/functions/ holds the function spec. Site__Agent__AWS cl-8/lambda/now.md (still dated 2026-12-05T12:26Z at 4edd739) records the pause lifted by Dinis at 13:14:01Z 4 Dec; it still says nothing built or deployed.",
       "made_by": "cl-8.factory (requests filed per Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/now.md)",
-      "changed_since_1308Z": "none: same tip be7cb1d, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "none: same tip be7cb1d, so workflows, triggers, jobs, environments and test gates identical"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Platform__AWS",
       "url": "https://github.com/SovereignWebsite/AgileCell__Platform__AWS",
-      "branch": null,
-      "tip": null,
-      "clone": "failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled (private or not existing; not stated which)",
-      "workflows": [],
-      "clouds": "not stated",
+      "branch": "dev",
+      "tip": "e28ca77",
+      "clone": "ok (first time; single commit 2026-12-08T00:28:43Z 'Seed 37 files from SovereignWebsite__IaC (org-apply)')",
+      "workflows": [
+        {
+          "file": ".github/workflows/pages.yml",
+          "name": "Pages",
+          "triggers": {
+            "push": [
+              "dev"
+            ],
+            "workflow_dispatch": true
+          },
+          "jobs": "build (signers check, version from git tags, size check, build.mjs, share-check, quality, html-validate, axe accessibility, upload Pages artifact) -> deploy (actions/deploy-pages, one retry after 30 s) -> tag (pushes vX.Y.N tag)",
+          "deploys": "static site to GitHub Pages",
+          "environments": [
+            "github-pages"
+          ],
+          "test_gate": "yes: deploy needs build, and build runs the checks (file size, link previews, quality, HTML validity, accessibility); no unit test job",
+          "notes": "no schedule trigger"
+        },
+        {
+          "file": ".github/workflows/signers.yml",
+          "name": "Signers",
+          "triggers": {
+            "push": [
+              "dev"
+            ]
+          },
+          "jobs": "signers: node .github/ci/signers.mjs checks who signed each new commit",
+          "deploys": "nothing",
+          "environments": [],
+          "test_gate": "not applicable"
+        },
+        {
+          "file": ".github/workflows/release.yml",
+          "name": "Release",
+          "triggers": {
+            "push_tags": [
+              "video-v*"
+            ]
+          },
+          "jobs": "release: check tag format, fetch and verify files named in releases/<tag>.json (size and SHA-256), gh release create",
+          "deploys": "GitHub Release with attached files",
+          "environments": [],
+          "test_gate": "manifest size and SHA-256 check before release"
+        }
+      ],
+      "clouds": [
+        "GitHub Pages"
+      ],
       "regions": [],
-      "public_endpoints": [],
-      "notes": "not readable from this session",
-      "note": "planned, not created; not a gap",
-      "changed_since_1308Z": "none: clone still fails (dev and default) with the same error; exists or not not stated",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "public_endpoints": [
+        "https://aws.platform.cells.sovereignweb.site/"
+      ],
+      "notes": "AWS Platform cell record (cell.json: lead cl-2.aws.conductor@dinis, maintainer conductor.c@SovereignWebsite.dinis, status forming). GitHub Pages site and GitHub Releases only; no AWS deploy, no region strings. HTTPS on its custom domain fails: the certificate does not name aws.platform.cells.sovereignweb.site (DNS points at GitHub Pages; plain HTTP returns 200).",
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "custom_domain_file": "site/CNAME: aws.platform.cells.sovereignweb.site",
+      "live_version_json": {
+        "version": "v0.1.0",
+        "commit": "e28ca77",
+        "run": "https://github.com/SovereignWebsite/AgileCell__Platform__AWS/actions/runs/47954085771",
+        "built_at": "2026-12-08T00:28:58.616Z",
+        "note": "read over plain HTTP; HTTPS fails certificate check"
+      },
+      "changed_since_1110Z": "now cloneable: created 8 Dec ~00:27Z per Site__Agent__Conductor dev beee86f cl-2/aws/agent.json; tip e28ca77; workflows recorded for the first time"
     },
     {
       "repository": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
       "url": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
       "branch": "dev",
-      "tip": "b0661b2",
+      "tip": "eccf97b",
       "clone": "ok",
       "workflows": [
         {
@@ -596,14 +651,14 @@
       ],
       "custom_domain_file": "site/CNAME: aws-debrief-01.video.cells.sovereignweb.site",
       "live_version_json": {
-        "version": "v0.1.10",
-        "commit": "b0661b2",
-        "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47295390221",
-        "built_at": "2026-12-04T08:11:42.678Z"
+        "version": "v0.1.11",
+        "commit": "eccf97b",
+        "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47970009777",
+        "built_at": "2026-12-08T02:20:41.979Z"
       },
       "notes": "Video cell: GitHub Pages site plus GitHub Releases for video files. No AWS deploy, no region strings.",
-      "changed_since_1308Z": "none: same tip b0661b2, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "tip b0661b2 -> eccf97b (1 commit: refresh of .github/ci/signers.mjs and share-check.mjs from SovereignWebsite__IaC, org-apply); no change under .github/workflows"
     },
     {
       "repository": "the-cyber-boardroom/SGraph-AI__App__Send",
@@ -921,151 +976,151 @@
       ],
       "repo_version_file": "sgraph_ai_app_send/version on dev: v0.34.6",
       "notes": "The other repositories here deploy only to GitHub Pages; this one is the only one with AWS deploys.",
-      "changed_since_1308Z": "none: same tip 522192c, so workflows, triggers, jobs, environments and test gates identical",
-      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)"
+      "actions_runs_api": "not readable: HTTP 403 (GitHub access to this repository is not enabled for this session)",
+      "changed_since_1110Z": "none: same tip 522192c, so workflows, triggers, jobs, environments and test gates identical"
     }
   ],
   "live_checks": [
     {
       "url": "https://dev.send.sgraph.ai/",
       "http": 200,
-      "time_s": 0.631
+      "time_s": 0.528
     },
     {
       "url": "https://dev.send.sgraph.ai/api/info/version",
       "http": 200,
-      "time_s": 0.674,
+      "time_s": 0.65,
       "version": "v1.35.0"
     },
     {
       "url": "https://dev.send.sgraph.ai/api/info/health",
       "http": 200,
-      "time_s": 0.427,
+      "time_s": 0.425,
       "note": "{\"status\":\"ok\"}"
     },
     {
       "url": "https://send.sgraph.ai/",
       "http": 200,
-      "time_s": 0.463
+      "time_s": 0.442
     },
     {
       "url": "https://send.sgraph.ai/api/info/version",
       "http": 200,
-      "time_s": 3.647,
+      "time_s": 3.676,
       "version": "v1.35.0"
     },
     {
       "url": "https://send.sgraph.ai/api/info/health",
       "http": 200,
-      "time_s": 0.319,
+      "time_s": 0.425,
       "note": "{\"status\":\"ok\"}"
     },
     {
       "url": "https://main.send.sgraph.ai/",
       "http": 200,
-      "time_s": 0.445
+      "time_s": 0.462
     },
     {
       "url": "https://main.send.sgraph.ai/api/info/version",
       "http": 200,
-      "time_s": 3.587,
+      "time_s": 3.606,
       "version": "v1.35.0"
     },
     {
       "url": "https://main.send.sgraph.ai/api/info/health",
       "http": 200,
-      "time_s": 0.426,
+      "time_s": 0.409,
       "note": "{\"status\":\"ok\"}"
     },
     {
       "url": "https://sgraph.ai/",
       "http": 200,
-      "time_s": 0.864,
+      "time_s": 0.491,
       "note": "meta refresh to en-gb/"
     },
     {
       "url": "https://vault.sgraph.ai/",
       "http": 200,
-      "time_s": 0.736
+      "time_s": 0.646
     },
     {
       "url": "https://dev.vault.sgraph.ai/",
       "http": 200,
-      "time_s": 0.573
+      "time_s": 0.602
     },
     {
       "url": "https://workspace.sgraph.ai/",
       "http": 200,
-      "time_s": 0.473
+      "time_s": 0.465
     },
     {
       "url": "https://dev.workspace.sgraph.ai/",
       "http": 200,
-      "time_s": 0.47
+      "time_s": 0.617
     },
     {
       "url": "https://static.sgraph.ai/",
       "http": 403,
-      "time_s": 0.446,
+      "time_s": 0.47,
       "note": "S3 AccessDenied at the root (no index); expected for a CDN prefix"
     },
     {
       "url": "https://aws.agents.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.254
+      "time_s": 0.616
     },
     {
       "url": "https://aws.agents.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.33,
-      "version": "v0.1.126",
-      "note": "commit 90b5f0a, matches the cloned dev tip",
-      "commit": "90b5f0a",
+      "time_s": 0.286,
+      "version": "v0.1.289",
+      "note": "commit 4edd739, matches the cloned dev tip",
+      "commit": "4edd739",
       "matches_tip": true,
-      "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/47466200414",
-      "built_at": "2026-12-05T02:14:07.740Z"
+      "run": "https://github.com/SovereignWebsite/Site__Agent__AWS/actions/runs/48385306596",
+      "built_at": "2026-12-09T19:23:34.705Z"
     },
     {
       "url": "https://aws.platform.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.337
+      "time_s": 0.281
     },
     {
       "url": "https://aws.platform.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.304,
-      "version": "v0.1.153",
-      "note": "commit f1c6590, matches the cloned dev tip",
-      "commit": "f1c6590",
+      "time_s": 0.296,
+      "version": "v0.1.209",
+      "note": "commit b4bfb11, matches the cloned dev tip",
+      "commit": "b4bfb11",
       "matches_tip": true,
-      "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/47465622914",
-      "built_at": "2026-12-05T02:08:54.684Z"
+      "run": "https://github.com/SovereignWebsite/Site__Platform__AWS/actions/runs/48190184668",
+      "built_at": "2026-12-08T23:48:39.263Z"
     },
     {
       "url": "https://roles.aws.platform.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.362
+      "time_s": 0.271
     },
     {
       "url": "https://roles.aws.platform.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.331,
-      "version": "v0.1.4",
-      "note": "commit f75c439, matches the cloned dev tip",
-      "commit": "f75c439",
+      "time_s": 0.283,
+      "version": "v0.1.5",
+      "note": "commit 07bc3f0, matches the cloned dev tip",
+      "commit": "07bc3f0",
       "matches_tip": true,
-      "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47295548384",
-      "built_at": "2026-12-04T08:12:49.402Z"
+      "run": "https://github.com/SovereignWebsite/Site__Platform__AWS__Roles/actions/runs/47970135863",
+      "built_at": "2026-12-08T02:22:07.941Z"
     },
     {
       "url": "https://base.lambda.cells.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.316
+      "time_s": 0.249
     },
     {
       "url": "https://base.lambda.cells.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.291,
+      "time_s": 0.276,
       "version": "v0.1.3",
       "note": "commit c3ac953, matches the cloned dev tip",
       "commit": "c3ac953",
@@ -1076,12 +1131,12 @@
     {
       "url": "https://web-fetch.lambda.cells.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.216
+      "time_s": 0.261
     },
     {
       "url": "https://web-fetch.lambda.cells.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.462,
+      "time_s": 0.306,
       "version": "v0.1.3",
       "note": "commit 9e63565, matches the cloned dev tip",
       "commit": "9e63565",
@@ -1092,12 +1147,12 @@
     {
       "url": "https://wayback.lambda.cells.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.245
+      "time_s": 0.176
     },
     {
       "url": "https://wayback.lambda.cells.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.37,
+      "time_s": 0.235,
       "version": "v0.1.2",
       "note": "commit 2bcc864, matches the cloned dev tip",
       "commit": "2bcc864",
@@ -1108,12 +1163,12 @@
     {
       "url": "https://playwright.lambda.cells.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.346
+      "time_s": 0.344
     },
     {
       "url": "https://playwright.lambda.cells.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.243,
+      "time_s": 0.299,
       "version": "v0.1.2",
       "note": "commit be7cb1d, matches the cloned dev tip",
       "commit": "be7cb1d",
@@ -1124,40 +1179,56 @@
     {
       "url": "https://aws-debrief-01.video.cells.sovereignweb.site/",
       "http": 200,
-      "time_s": 0.315
+      "time_s": 0.487
     },
     {
       "url": "https://aws-debrief-01.video.cells.sovereignweb.site/version.json",
       "http": 200,
-      "time_s": 0.214,
-      "version": "v0.1.10",
-      "note": "commit b0661b2, matches the cloned dev tip",
-      "commit": "b0661b2",
+      "time_s": 0.242,
+      "version": "v0.1.11",
+      "note": "commit eccf97b, matches the cloned dev tip",
+      "commit": "eccf97b",
       "matches_tip": true,
-      "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47295390221",
-      "built_at": "2026-12-04T08:11:42.678Z"
+      "run": "https://github.com/SovereignWebsite/AgileCell__Video__AWS-Debrief-01/actions/runs/47970009777",
+      "built_at": "2026-12-08T02:20:41.979Z"
+    },
+    {
+      "url": "https://aws.platform.cells.sovereignweb.site/",
+      "http": "none (TLS error)",
+      "note": "curl (60): no alternative certificate subject name matches the host; http:// returns 200"
+    },
+    {
+      "url": "https://aws.platform.cells.sovereignweb.site/version.json",
+      "http": "none (TLS error)",
+      "note": "over http:// returns 200: v0.1.0, commit e28ca77, built 2026-12-08T00:28:58.616Z, matches the cloned dev tip",
+      "version": "v0.1.0",
+      "commit": "e28ca77",
+      "matches_tip": true,
+      "run": "https://github.com/SovereignWebsite/AgileCell__Platform__AWS/actions/runs/47954085771",
+      "built_at": "2026-12-08T00:28:58.616Z"
     }
   ],
-  "run_state": "not readable for any mapped repository: gh api actions/runs returns HTTP 403 (GitHub access to this repository is not enabled for this session); readable only for SovereignWebsite/Site__Agent__Observability (latest three: Signers and Pages on 9587b8d, Pages on 3eeb6e1, all completed/success, 2026-12-05T11:05-11:06Z), which is not in this map. Waits on the Actions collector (cl-8.github at Site__Agent__GitHub)",
+  "run_state": "not readable for any mapped repository: gh api actions/runs returns HTTP 403 (GitHub access to this repository is not enabled for this session); readable only for SovereignWebsite/Site__Agent__Observability (latest three: Pages and Signers on 01efc36 at 2026-12-10T15:24:14Z, Pages on 92e45c4 at 15:20:32Z, all completed/success; latest Pages run https://github.com/SovereignWebsite/Site__Agent__Observability/actions/runs/48579861977 conclusion success), which is not in this map. Waits on the Actions collector (cl-8.github at Site__Agent__GitHub)",
   "gaps": [
-    "No workflow run results or deploy history (GitHub API blocked); only the live version.json of each Pages site shows its last deployed commit, and each matches the cloned dev tip.",
+    "No workflow run results or deploy history (GitHub API blocked); only the live version.json of each Pages site shows its last deployed commit, and each matches the cloned dev tip (AgileCell__Platform__AWS read over plain HTTP).",
     "SGraph-AI__App__Send Lambda deploy region comes from secrets (AWS_DEFAULT_REGION, SGRAPH_SEND__AWS_REGION): value not stated in files.",
     "SGraph-AI__App__Send: /api/info/version reports v1.35.0 on dev, main and prod hosts, while sgraph_ai_app_send/version on dev reads v0.34.6; how the two relate is not stated.",
     "SGraph-AI__App__Send UI deploy workflows (user, share, open, workspace, website) have no test job before deploy; only the vault UI deploy and the Lambda pipeline have a test gate.",
     "SGraph-AI__App__Send UI and Lambda deploys use long-lived AWS access keys from secrets; only deploy-full-cycle.yml uses OIDC.",
     "SGraph-AI__App__Send Jekyll Pages site URL: not stated.",
-    "The four Lambda cells and the base deploy no Lambda function: their workflows publish only GitHub Pages sites and GitHub Releases; Site__Agent__AWS cl-8/lambda/now.md records the AWS pause lifted at 13:14:01Z 4 Dec but nothing built or deployed.",
-    "Version paths for vault, workspace and sgraph.ai hosts not tried (root only)."
+    "The four Lambda cells and the base deploy no Lambda function: their workflows publish only GitHub Pages sites and GitHub Releases; Site__Agent__AWS cl-8/lambda/now.md (unchanged since 2026-12-05T12:26Z) records the AWS pause lifted at 13:14:01Z 4 Dec but nothing built or deployed.",
+    "Version paths for vault, workspace and sgraph.ai hosts not tried (root only).",
+    "AgileCell__Platform__AWS: HTTPS on aws.platform.cells.sovereignweb.site fails (certificate does not name the host); cause unknown (possibly the Pages certificate not yet issued).",
+    "AWS changes applied by hand (template v2.3a, v2.3b on 8 Dec): account and region not recorded in the files read; unknown."
   ],
   "planned": [
     {
       "repository": "SovereignWebsite/AgileCell__Platform__AWS",
-      "state": "planned, not created (cl-8.aws.conductor gen 3, relayed 11:36Z)",
-      "clone_at_2026-12-05T11:10:31Z": "failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled; same as 13:08Z; exists or not not stated"
+      "state": "created 8 Dec ~00:27Z (cl-2/aws/agent.json, Site__Agent__Conductor dev beee86f); moved into repositories, cloned at e28ca77"
     },
     {
       "repository": "SovereignWebsite/Site__Tool__Send",
-      "state": "proposed (cells.send.planned); clone at 2026-12-05T11:10:31Z failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled (private or not existing; not stated which); same as 13:08Z"
+      "state": "proposed (cells.send.planned); clone at 2026-12-10T15:28:23Z failed (dev and default): fatal: could not read Username for 'https://github.com': terminal prompts disabled (private or not existing; not stated which); same as 11:10Z 5 Dec"
     }
   ],
   "owner_answers": {
@@ -1168,15 +1239,16 @@
   },
   "agent": "cl-8.observability@dinis (gen 4)",
   "session": "https://claude.ai/code/session_015gaHdavm77kQ9CXGsQkLPW",
-  "changes_since_1308Z": [
-    "Site__Agent__AWS dev tip ed1d994 -> 90b5f0a (agent area commits: cl-8.aws.iam, security, lambda); workflow files unchanged; live version.json v0.1.53 -> v0.1.126, commit 90b5f0a, built 2026-12-05T02:14:07.740Z, matches the tip.",
-    "Site__Platform__AWS dev tip dded9e4 -> f1c6590 (13 commits: site pages and iam keys); workflow files unchanged; .github/ci/build.mjs now shows the version alone in the top bar (no \"what changed\" link; /changes.json still published); live v0.1.146 -> v0.1.153, commit f1c6590, built 2026-12-05T02:08:54.684Z, matches the tip.",
-    "The other seven cloned repositories have the same tips; their live checks returned the same status, version and commit.",
-    "Every SGraph-AI__App__Send host check returned the same status (static.sgraph.ai still 403); /api/info/version still v1.35.0 on dev, main and prod.",
-    "Conductors updated from Site__Agent__Conductor dev 4b2be66: aws is gen 7 (session_015gaHdbePP9ENwc1yPdmBmn), send is gen 3 (session_015gaHdcoWbDKw6qbj3Mqn3g).",
-    "Site__Agent__AWS cl-8/lambda/now.md records the AWS pause lifted by Dinis at 13:14:01Z 4 Dec (nothing built or deployed); Lambda cell notes and gap updated. cells.aws.state updated to match.",
-    "Actions runs: 403 for every mapped repository and the two planned ones; recorded per repository as actions_runs_api.",
-    "AgileCell__Platform__AWS and Site__Tool__Send still not cloneable (dev and default), same error.",
-    "No gap closed."
+  "changes_since_1110Z": [
+    "Site__Agent__AWS tip 90b5f0a -> 4edd739 (231 commits); workflows unchanged; live v0.1.126 -> v0.1.289, commit 4edd739, built 2026-12-09T19:23:34.705Z, matches the tip.",
+    "Site__Platform__AWS tip f1c6590 -> b4bfb11 (59 commits); workflows unchanged, .github/ci/signers.mjs changed; live v0.1.153 -> v0.1.209, commit b4bfb11, built 2026-12-08T23:48:39.263Z, matches the tip.",
+    "Site__Platform__AWS__Roles tip f75c439 -> 07bc3f0 (CI helper refresh from IaC); workflows unchanged; live v0.1.4 -> v0.1.5, matches the tip.",
+    "AgileCell__Video__AWS-Debrief-01 tip b0661b2 -> eccf97b (CI helper refresh from IaC); workflows unchanged; live v0.1.10 -> v0.1.11, matches the tip.",
+    "AgileCell__Platform__AWS now exists and clones (e28ca77, seeded 8 Dec): Pages, Signers and Release workflows recorded; its custom domain fails HTTPS (certificate mismatch), plain HTTP serves v0.1.0 at e28ca77.",
+    "The four Lambda cells and SGraph-AI__App__Send have the same tips; every SGraph host check returned the same status (static.sgraph.ai still 403; /api/info/version still v1.35.0).",
+    "Conductors from Site__Agent__Conductor dev beee86f: send is gen 4 (session_015gaHddgtGLrYuDsywAiHYh); cl-8 aws is gen 8 (session_015gaHdaHq72uQvRe1upoUy7), on hold since 5 Dec 14:35; cl-2.aws.conductor gen 3 acts as its twin and leads AgileCell__Platform__AWS.",
+    "cells.aws.state: Dinis applied platform template v2.3a and v2.3b by hand on 8 Dec (role sws-aws-platform-read-s3-list); still no workflow deploys to AWS.",
+    "Actions runs: still 403 for every mapped repository and Site__Tool__Send; Site__Agent__Observability latest Pages run success (01efc36).",
+    "Site__Tool__Send still not cloneable. Two gaps added (cell HTTPS, hand-applied AWS account and region); none closed."
   ]
 }
