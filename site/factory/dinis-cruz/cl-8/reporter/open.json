@@ -3373,7 +3373,7 @@
    "session": "session_015gaHdd87HkCP4SctrnRdpY",
    "agent": "cl-8.padel.sound@dinis",
    "kind": "blocker",
-   "summary": "SoundCloud archive waits on Dinis adding the SoundCloud client id and secret to the environment.",
+   "summary": "SoundCloud archive waits on Dinis for SoundCloud access.",
    "from": "cl-8.padel.sound@dinis",
    "to": "dinis",
    "by_human": false,
