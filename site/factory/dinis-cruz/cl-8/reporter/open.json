@@ -1,6 +1,6 @@
 {
  "account": "cl-8",
- "generated": "2026-12-04T14:31:00Z",
+ "generated": "2026-12-10T15:45:00Z",
  "open": [
   {
    "id": "2026-12-04T13:53:43Z/session_015gaHdd8cYVGbL6zq3HK43A/1414691d-6c25-4a12-8e6b-659337b0bd42",
@@ -281,7 +281,8 @@
     "lineage-depth",
     "recycle",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:00:15Z/session_015gaHdd8cYVGbL6zq3HK43A/81b9d5c0-3785-484b-8845-eeef7201d810",
@@ -305,7 +306,8 @@
     "lineage-depth",
     "parent-starts",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:03:51Z/session_015gaHdd8cYVGbL6zq3HK43A/2c755233-20fe-46bd-89fa-35c6cd70a293",
@@ -330,7 +332,8 @@
     "iam",
     "security",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:29:03Z/session_015gaHdd8cYVGbL6zq3HK43A/a9de9d72-05eb-43ad-a374-bdabc90168fb",
@@ -354,7 +357,8 @@
     "signers",
     "keys",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:00:57Z/session_015gaHddaUYgr8jqKsQ7Qm1z/d598647b-edc6-4ea5-842a-4f6fe0faef11",
@@ -378,7 +382,8 @@
     "lambda",
     "waiting",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:03:19Z/session_015gaHddaUYgr8jqKsQ7Qm1z/04a7974d-f6fe-4038-853d-e955fd9c382d",
@@ -402,7 +407,8 @@
     "design",
     "security-review",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:03:49Z/session_015gaHddaUYgr8jqKsQ7Qm1z/77706e67-e449-46a6-8435-388e27151bb0",
@@ -425,7 +431,8 @@
     "decisions",
     "iam",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:53:48Z/session_015gaHdehBtWCnuykqLcSiot/ec23b771-31f6-42c3-b230-b98cf2eefb8a",
@@ -447,7 +454,8 @@
     "send",
     "question",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:54:17Z/session_015gaHdehBtWCnuykqLcSiot/66452dec-7919-4bb0-9cea-6d198e10a044",
@@ -470,7 +478,8 @@
     "decisions",
     "send",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:55:58Z/session_015gaHdehBtWCnuykqLcSiot/d3ebde22-1edf-46d5-8b94-33f8898bcdc1",
@@ -494,7 +503,8 @@
     "C1",
     "send",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:58:44Z/session_015gaHdehBtWCnuykqLcSiot/af5957ab-7d57-4c76-8241-89bce7b7ef96",
@@ -503,23 +513,19 @@
    "session": "session_015gaHdehBtWCnuykqLcSiot",
    "agent": "cl-8.send.conductor@dinis",
    "kind": "action",
-   "summary": "Added second-round security findings C7 and C8 to the release plan, pushed as b7ba953.",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
    "from": "cl-8.send.conductor",
    "to": "cl-8.send.conductor",
    "by_human": false,
    "refs": {
-    "event": "af5957ab-7d57-4c76-8241-89bce7b7ef96",
-    "commit": "b7ba953"
+    "event": "af5957ab-7d57-4c76-8241-89bce7b7ef96"
    },
    "status": "open",
    "needs": "none",
    "tags": [
-    "security-finding",
-    "C7",
-    "C8",
-    "send",
-    "run-2"
-   ]
+    "withheld"
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:24:59Z/session_015gaHda2gXZVF5MnamQUQdb/0e249c11-3488-4484-aff4-c2a212d5a288",
@@ -543,7 +549,8 @@
     "briefing",
     "sign-off",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T13:50:41Z/session_015gaHda2gXZVF5MnamQUQdb/9a54f4a7-cfdc-4c3f-9d78-01c17113b1f3",
@@ -565,7 +572,8 @@
     "pages",
     "deploy",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:24:39Z/session_015gaHdcsLHCH4yFsxKTpVfd/8dc42e8c-4851-4aee-a973-e5d8ce588f21",
@@ -589,7 +597,8 @@
     "key",
     "signers",
     "run-2"
-   ]
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
   },
   {
    "id": "2026-12-04T14:24:58Z/session_015gaHdcsLHCH4yFsxKTpVfd/c497f6e1-6d18-441b-910a-608bfcbcddac",
@@ -611,6 +620,2591 @@
     "iac",
     "F-CL8-8",
     "run-2"
+   ],
+   "note": "carried from run 1 or 2, not rechecked in run 3"
+  },
+  {
+   "id": "2026-12-04T14:57:49.680521Z/session_015gaHdd8cYVGbL6zq3HK43A/6c3861c1-f534-49cc-ae57-577c7558ce87",
+   "ts": "2026-12-04T14:57:49.680521Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd8cYVGbL6zq3HK43A",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro told Dinis that gen 8 sits at depth 7 of 8, so gen 9 is the last maestro that can be started by the parent chain, and recommended Dinis start a fresh root maestro himself; the padel repo requests went to cl-8.factory gen 4.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "6c3861c1-f534-49cc-ae57-577c7558ce87"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "depth-limit",
+    "padel",
+    "factory",
+    "gen-7"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:59:36.843124Z/session_015gaHddDA93qgsLf63rJ7Yk/4bdd4a1e-492e-4e4e-866f-8e4245bd709e",
+   "ts": "2026-12-04T14:59:36.843124Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "All eight conductors report to gen 8; F-0003 is ready for Dinis's sign-off (PDF passed the critic, LinkedIn post still a draft), and Site__Factory is public with Pages still off.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4bdd4a1e-492e-4e4e-866f-8e4245bd709e",
+    "commit": "cde7ba4"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0003",
+    "sign-off",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:59:42.979765Z/session_015gaHdcsLHCH4yFsxKTpVfd/08f5dfb2-7deb-4a46-8904-30e657c896e8",
+   "ts": "2026-12-04T14:59:42.979765Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcsLHCH4yFsxKTpVfd",
+   "agent": "cl-8.factory@dinis",
+   "kind": "action",
+   "summary": "Committed and pushed both padel repository requests (AgileCell__Sport__Padel, Site__Agent__Padel) to the IaC branch work/cl-8.factory-padel; they wait on item 11 and Dinis's merge.",
+   "from": "cl-8.factory@dinis",
+   "to": "cl-8.factory@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "08f5dfb2-7deb-4a46-8904-30e657c896e8",
+    "commit": "7088b37"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.factory",
+    "gen-4",
+    "repos",
+    "iac"
+   ]
+  },
+  {
+   "id": "2026-12-04T14:59:44.216779Z/session_015gaHddDA93qgsLf63rJ7Yk/6a0a7ec3-18fb-49b9-9065-f8fa753c7ab4",
+   "ts": "2026-12-04T14:59:44.216779Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "cl-8.factory gen 4 staged the two padel repository requests (AgileCell__Sport__Padel and Site__Agent__Padel) on SovereignWebsite__IaC branch work/cl-8.factory-padel; they need Dinis's merge to be created.",
+   "from": "cl-8.factory@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "6a0a7ec3-18fb-49b9-9065-f8fa753c7ab4",
+    "commit": "7088b37"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "padel",
+    "factory",
+    "iac",
+    "repo-request",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T15:05:25.618730Z/session_015gaHddDA93qgsLf63rJ7Yk/4310af21-d114-4333-910b-88a01a2901ce",
+   "ts": "2026-12-04T15:05:25.618730Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "Site__Agent__Conductor's check fails on site/index.html, which lacks Open Graph and Twitter tags from the original Factory seed (03d7a54); a shallow clone first made it look like the aws conductor's commit, which was corrected.",
+   "from": "cl-8.padel.conductor@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4310af21-d114-4333-910b-88a01a2901ce",
+    "commit": "03d7a54"
+   },
+   "status": "open",
+   "needs": "cl-8.factory@dinis",
+   "tags": [
+    "run-3",
+    "ci",
+    "check",
+    "link-previews",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T15:30:30.367019Z/session_015gaHddDA93qgsLf63rJ7Yk/aba5d80e-e3ed-4971-8488-e203ac94f037",
+   "ts": "2026-12-04T15:30:30.367019Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "tools.conductor gen 2 is healthy at 165k tokens and waits on Dinis for digest item 6 (the Video-Recorder push).",
+   "from": "cl-8.tools.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "aba5d80e-e3ed-4971-8488-e203ac94f037"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "tools",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T15:51:13.181941Z/session_015gaHddDA93qgsLf63rJ7Yk/a330b528-7df0-4fb2-9064-94a403e78e60",
+   "ts": "2026-12-04T15:51:13.181941Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Item 12, Send packaging, now has one recommendation for Dinis: cl-8.aws.lambda and cl-8.send.conductor both recommend zip packages with Lambda code signing.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a330b528-7df0-4fb2-9064-94a403e78e60",
+    "commit": "999ba9e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "send",
+    "aws",
+    "lambda",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T17:30:27.459833Z/session_015gaHdcFvZGPS1i6WRbZmhx/0524f7da-64d3-4ae9-b747-a816ebaa434c",
+   "ts": "2026-12-04T17:30:27.459833Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcFvZGPS1i6WRbZmhx",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "blocker",
+   "summary": "Writing a signed record naming cl-8.services.conductor gen 2 as conductor of Site__Factory was refused by the permission check; the agent did not work around it and sent it to Dinis.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "0524f7da-64d3-4ae9-b747-a816ebaa434c"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "refusal"
+   ]
+  },
+  {
+   "id": "2026-12-04T17:30:27.869410Z/session_015gaHddDA93qgsLf63rJ7Yk/fddf8ced-b6b5-4c5d-9fc1-5b279fd577da",
+   "ts": "2026-12-04T17:30:27.869410Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Site__Factory's CLAUDE.md still names the archived services conductor gen 1; cl-8.decisions agreed the parent-starts rule covers the change but its permission check refused to sign the record, so Dinis's typed word is needed (question 13).",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "fddf8ced-b6b5-4c5d-9fc1-5b279fd577da"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "factory",
+    "authority",
+    "permission-denied",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T18:54:36.206844Z/session_015gaHdcFvZGPS1i6WRbZmhx/f9f48784-2a2d-4545-8759-b7c9ee5a82bc",
+   "ts": "2026-12-04T18:54:36.206844Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcFvZGPS1i6WRbZmhx",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "Getting GitHub Pages running for Site__Factory waits on Dinis: IaC push consent, the factory App install and a merge, or setting Pages by hand.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "f9f48784-2a2d-4545-8759-b7c9ee5a82bc",
+    "commit": "4b08183"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "pages"
+   ]
+  },
+  {
+   "id": "2026-12-04T18:56:13.299692Z/session_015gaHddDA93qgsLf63rJ7Yk/25ca08c3-2ccd-4bd7-a747-33622ee35278",
+   "ts": "2026-12-04T18:56:13.299692Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "cl-8.decisions recorded a 375k recycle mark for the one agent Dinis named and asked him whether 375k applies to every cl-8 agent; until then agents keep 250k.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "25ca08c3-2ccd-4bd7-a747-33622ee35278",
+    "commit": "89a0a4f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "recycle",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T19:20:38.754056Z/session_015gaHddDA93qgsLf63rJ7Yk/c56be260-50f6-4fda-836d-ba3a590fcf99",
+   "ts": "2026-12-04T19:20:38.754056Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "cl-8.decisions relayed factory's question 15 to Dinis: should each delivery get its own repository in SovereignWeb-Site, created through IaC (Template__Delivery-Site and Delivery__<F-id>__<slug>)?",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "c56be260-50f6-4fda-836d-ba3a590fcf99",
+    "commit": "5e2f6d4"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "factory",
+    "services",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T19:22:22.677096Z/session_015gaHdaMWMk2T61jJ46G2Kz/aac632c8-010f-4b17-95a7-56cdf008b5f0",
+   "ts": "2026-12-04T19:22:22.677096Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "error",
+   "summary": "The deploy check fails on the root site/index.html, which lacks Open Graph and Twitter tags; treated as a known seed issue and left.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "aac632c8-010f-4b17-95a7-56cdf008b5f0"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "run-3",
+    "gen-3",
+    "check"
+   ]
+  },
+  {
+   "id": "2026-12-04T19:34:04.934201Z/session_015gaHdaMWMk2T61jJ46G2Kz/414026e5-4c69-47c9-ae02-5b18bb802456",
+   "ts": "2026-12-04T19:34:04.934201Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "A privacy clean-up choice about public git history is with Dinis; details are withheld from this public report.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "414026e5-4c69-47c9-ae02-5b18bb802456"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-3",
+    "privacy",
+    "history-rewrite"
+   ]
+  },
+  {
+   "id": "2026-12-04T19:38:59.433718Z/session_015gaHddDA93qgsLf63rJ7Yk/c2a9b7e4-587b-4967-8e6f-d49ad34a1eb5",
+   "ts": "2026-12-04T19:38:59.433718Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Services has deliverables ready for Dinis's sign-off in the services conductor's session: F-0002 to F-0005 (F-0004 a default partner pitch pack with the real partner's name redacted), the delivery-site template, and the wording of Proposition 1.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "c2a9b7e4-587b-4967-8e6f-d49ad34a1eb5",
+    "commit": "49a37e5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "sign-off",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T19:39:18.731738Z/session_015gaHdaMWMk2T61jJ46G2Kz/66bfe486-e633-49ac-855e-6d3a2d7a4184",
+   "ts": "2026-12-04T19:39:18.731738Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "Research proposes a standing ChatGPT research partner on a schedule with a cost ceiling; needs Dinis yes or no.",
+   "from": "cl-8.services.research@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "66bfe486-e633-49ac-855e-6d3a2d7a4184"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-3",
+    "proposal"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:43:52.981097Z/session_015gaHdbXvx4D3ULnRGooFWu/f60a3389-5ef7-4c3f-abe1-c3eedd67ae6e",
+   "ts": "2026-12-04T21:43:52.981097Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbXvx4D3ULnRGooFWu",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "Counsel cleared both media agents' role files with conditions; they still wait on Dinis approving their own environment (media-agents-environment).",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "f60a3389-5ef7-4c3f-abe1-c3eedd67ae6e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "media"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:51:39.148360Z/session_015gaHddDA93qgsLf63rJ7Yk/d18e8385-05cb-46f3-bbe0-425a092caf16",
+   "ts": "2026-12-04T21:51:39.148360Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Maestro told Dinis the CI incident fix cannot move until he gives his word in factory gen 6's session; cl-8.decisions marked the IaC key fix as blocking releases.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d18e8385-05cb-46f3-bbe0-425a092caf16"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "ci-incident",
+    "factory",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:54:11.342071Z/session_015gaHdcP98sBPdLw9oCwboL/cb532e02-7cdb-428b-99d0-04b2d863ba6c",
+   "ts": "2026-12-04T21:54:11.342071Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "Four incident proposals (incident-team-key, incident-successor-keys, incident-ci-watch, incident-one-signer) were put to Dinis.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "cb532e02-7cdb-428b-99d0-04b2d863ba6c",
+    "commit": "501a4b5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "incident"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:54:16.362202Z/session_015gaHddDA93qgsLf63rJ7Yk/b36f7461-2e9e-4a41-8e47-d2627512743c",
+   "ts": "2026-12-04T21:54:16.362202Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "Maestro's relay of the CI review's fifth proposal (a team-key check in the joiner and leaver standard) to cl-4.abp on another account failed with \"not found\"; it left the proposal in the outbox for a cl-4 relay.",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-4.abp@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "b36f7461-2e9e-4a41-8e47-d2627512743c",
+    "commit": "8b3a14d"
+   },
+   "status": "open",
+   "needs": "cl-4.abp@dinis",
+   "tags": [
+    "run-3",
+    "abp",
+    "cross-account",
+    "send-failed",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:57:24.552819Z/session_015gaHddDA93qgsLf63rJ7Yk/daf04a4b-bf59-4f98-9e00-4c4890ea32d1",
+   "ts": "2026-12-04T21:57:24.552819Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The CI incident waits on Dinis: his word in factory gen 6's session to open the IaC pull request, then his merge; also ABP gen 1 pushed one commit (e3f9ff7) with its retired key, which only Dinis can override if the signing check fails.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "daf04a4b-bf59-4f98-9e00-4c4890ea32d1",
+    "commit": "e3f9ff7"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "ci-incident",
+    "factory",
+    "abp",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-04T21:58:13.305733Z/session_015gaHdcP98sBPdLw9oCwboL/414bafdc-b5ed-4b8e-8c88-534e4c91c9d6",
+   "ts": "2026-12-04T21:58:13.305733Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "blocker",
+   "summary": "Site__Agent__ABP dev went red because cl-8.abp pushed e3f9ff7 signed with a key it had just retired; abp-e3f9ff7 is release-blocking and waits on Dinis.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "414bafdc-b5ed-4b8e-8c88-534e4c91c9d6",
+    "commit": "b05af73"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "incident",
+    "ci",
+    "keys"
+   ]
+  },
+  {
+   "id": "2026-12-04T22:28:55.163133Z/session_015gaHdaMWMk2T61jJ46G2Kz/ffdfb75a-0ff2-4701-aaae-599e69d44130",
+   "ts": "2026-12-04T22:28:55.163133Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "F-0004 soundtrack made privately (one run, two takes, 10 credits); Dinis to pick a take and say yes to downloading it.",
+   "from": "cl-8.suno@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ffdfb75a-0ff2-4701-aaae-599e69d44130"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-3",
+    "F-0004",
+    "suno"
+   ]
+  },
+  {
+   "id": "2026-12-05T00:57:45.477715Z/session_015gaHdaMWMk2T61jJ46G2Kz/19f63197-6ea4-42d1-8a52-266d233a9128",
+   "ts": "2026-12-05T00:57:45.477715Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaMWMk2T61jJ46G2Kz",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "A credential-scope question about the cloud environment is with Dinis; details are withheld from this public report.",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "19f63197-6ea4-42d1-8a52-266d233a9128"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-3",
+    "keys",
+    "environment"
+   ]
+  },
+  {
+   "id": "2026-12-05T00:57:53.793398Z/session_015gaHdbTvr2EMXtmrerPnpw/ea57620d-4703-457b-aad5-5c3d4988b530",
+   "ts": "2026-12-05T00:57:53.793398Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbTvr2EMXtmrerPnpw",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "question",
+   "summary": "A credential-scope question about the cloud environment is with Dinis; details are withheld from this public report.",
+   "from": "cl-8.crm.conductor@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ea57620d-4703-457b-aad5-5c3d4988b530"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-5",
+    "keys",
+    "environment"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:01:18.578693Z/session_015gaHdcP98sBPdLw9oCwboL/12295c10-5d35-4863-bb09-2aeac5560978",
+   "ts": "2026-12-05T01:01:18.578693Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "New question media-connectors-scope: account-level media connectors reach every cl-8 session, against panel condition B; limit them or change the condition.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "12295c10-5d35-4863-bb09-2aeac5560978"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "media"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:01:31Z/session_015gaHdc6fCYFdkSiRnqhAXN/10927e84-18dc-4b01-bb0c-e17a4238ea30",
+   "ts": "2026-12-05T01:01:31Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc6fCYFdkSiRnqhAXN",
+   "agent": "cl-8.account.conductor@dinis",
+   "kind": "message",
+   "summary": "Factory gen 6 reported that IaC policy/abp.json still names factory gen 1's session; not release-blocking, left for an IaC keeper.",
+   "from": "cl-8.factory@dinis",
+   "to": "cl-8.account.conductor@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "10927e84-18dc-4b01-bb0c-e17a4238ea30"
+   },
+   "status": "open",
+   "needs": "IaC keeper",
+   "tags": [
+    "run-3",
+    "iac",
+    "follow-up"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:02:02.073950Z/session_015gaHddDA93qgsLf63rJ7Yk/ddd74ed6-82d2-4272-a34d-717966f409eb",
+   "ts": "2026-12-05T01:02:02.073950Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro now holds a sealed copy of the write key for a coach's media vault (never printed); the keeper asked Dinis in its own session whether to rotate it, since rotation could change the read key the site uses.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ddd74ed6-82d2-4272-a34d-717966f409eb",
+    "commit": "ba63be4"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "vault",
+    "keys",
+    "padel",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:08:42Z/session_015gaHdaRUybWW8v7yYExmCS/4f558872-85b2-4d68-955b-db5e4fa9cc7a",
+   "ts": "2026-12-05T01:08:42Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaRUybWW8v7yYExmCS",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "question",
+   "summary": "iam gen 8 waits on Dinis for his view of the dashboard and DNS, and a choice (a) or (b) for the factory site DNS zone.",
+   "from": "cl-8.aws.iam@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4f558872-85b2-4d68-955b-db5e4fa9cc7a"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "waiting-on-dinis",
+    "dns"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:23:43.822352Z/session_015gaHdcP98sBPdLw9oCwboL/1ee56a5e-a75f-47ef-af02-7fafca310ec7",
+   "ts": "2026-12-05T01:23:43.822352Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "The Send cell's ten questions went to Dinis, with send-secret-who-creates marked launch-blocking for secret sharing.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1ee56a5e-a75f-47ef-af02-7fafca310ec7",
+    "commit": "8ca947e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "send"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:24:39.932746Z/session_015gaHdcoWbDKw6qbj3Mqn3g/5b63b674-a1ab-4231-9752-30376b105622",
+   "ts": "2026-12-05T01:24:39.932746Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcoWbDKw6qbj3Mqn3g",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "question",
+   "summary": "Ten spec questions were filed with cl-8.decisions for Dinis; \"who may create secrets on day one\" is marked as blocking launch.",
+   "from": "cl-8.send.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "5b63b674-a1ab-4231-9752-30376b105622",
+    "commit": "8ca947e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.send.conductor",
+    "gen-3",
+    "send-cell"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:43:42.332247Z/session_015gaHdcoWbDKw6qbj3Mqn3g/6d345836-458d-48ab-b2e9-1d067749dfd0",
+   "ts": "2026-12-05T01:43:42.332247Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcoWbDKw6qbj3Mqn3g",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "question",
+   "summary": "The v0.1.2 client candidate passed architect, security and QA reviews and is ready for Dinis to look at with spec v0.2; nothing is pushed to the site repositories.",
+   "from": "cl-8.send.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "6d345836-458d-48ab-b2e9-1d067749dfd0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.send.conductor",
+    "gen-3",
+    "send-cell",
+    "release"
+   ]
+  },
+  {
+   "id": "2026-12-05T01:44:00.300918Z/session_015gaHddDA93qgsLf63rJ7Yk/2404e2ee-9a49-4f2f-95e9-7288aa500577",
+   "ts": "2026-12-05T01:44:00.300918Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The Send cell's client v0.1.2 candidate passes security and QA (local branch only); four items wait for Dinis: spec v0.2 review, ten S-8 questions, approval to run the User Lambda locally, and his word before send-site-push release.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "2404e2ee-9a49-4f2f-95e9-7288aa500577",
+    "commit": "3c282f4"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "send",
+    "release",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-05T02:11:19.245108Z/session_015gaHddDA93qgsLf63rJ7Yk/ca4ded34-1e83-432f-85fe-066342423b77",
+   "ts": "2026-12-05T02:11:19.245108Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The AWS cell runs IAM gen 9, security gen 4 and lambda gen 4; lambda (about 211k tokens) waits on Dinis's five api.send.sgit.ai answers and a packaging choice.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ca4ded34-1e83-432f-85fe-066342423b77",
+    "commit": "f34bc42"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "aws",
+    "lambda",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-05T10:52:20.315019Z/session_015gaHddDA93qgsLf63rJ7Yk/ea745e21-e83b-462f-838c-a308175df892",
+   "ts": "2026-12-05T10:52:20.315019Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The F-0012 lead is set up (key 6e2f24d) and waits for Dinis to share his recording in its session; maestro, at about 360k tokens, also asked Dinis to start maestro gen 9.",
+   "from": "cl-8.services.bookvault@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ea745e21-e83b-462f-838c-a308175df892",
+    "commit": "6e2f24d"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0012",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-05T10:57:47.105146Z/session_015gaHdcP98sBPdLw9oCwboL/39c8ab72-4b1f-41ae-bc38-896e58161fce",
+   "ts": "2026-12-05T10:57:47.105146Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcP98sBPdLw9oCwboL",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "A services delivery lead (F-0013) involves a private person's story (name withheld); a subject-consent question asks Dinis what they have agreed to.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "39c8ab72-4b1f-41ae-bc38-896e58161fce"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "consent"
+   ]
+  },
+  {
+   "id": "2026-12-05T10:57:53.837910Z/session_015gaHddDA93qgsLf63rJ7Yk/15b48590-3c87-4db7-b551-33fecd847fc0",
+   "ts": "2026-12-05T10:57:53.837910Z",
+   "account": "cl-8",
+   "session": "session_015gaHddDA93qgsLf63rJ7Yk",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The F-0013 lead waits for Dinis to say \"yes, go\" in its own session and to confirm what the client (name withheld) has agreed to; also the conductor line in Site__Factory CLAUDE.md still names services conductor gen 1.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "15b48590-3c87-4db7-b551-33fecd847fc0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0013",
+    "consent",
+    "gen-8"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:00:07.492629Z/session_015gaHdea23VXAc4HqXZWMDB/72baddf0-f002-4ac6-b4e7-ef9aecfb26a1",
+   "ts": "2026-12-05T11:00:07.492629Z",
+   "account": "cl-8",
+   "session": "session_015gaHdea23VXAc4HqXZWMDB",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "The Signers check on Site__Agent__Maestro refused a commit (1c7991c) by account B's maestro, as it was not signed by a key published in the Factory or the repository.",
+   "from": "cl-8.maestro@dinis",
+   "to": "b.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "72baddf0-f002-4ac6-b4e7-ef9aecfb26a1",
+    "commit": "1c7991c"
+   },
+   "status": "open",
+   "needs": "b.maestro@dinis",
+   "tags": [
+    "run-3",
+    "signing",
+    "cross-account",
+    "ci",
+    "gen-9"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:11:41Z/session_015gaHdbePP9ENwc1yPdmBmn/ead3bf1a-89e4-4b2b-8ae9-e2885205bf8b",
+   "ts": "2026-12-05T11:11:41Z",
+   "account": "cl-8",
+   "session": "session_015gaHdbePP9ENwc1yPdmBmn",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Gen 7's archive of the old iam gen 4 session was refused by the permission check; it suggested a permission rule for archive_session if Dinis wants conductors to archive.",
+   "from": "cl-8.aws.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ead3bf1a-89e4-4b2b-8ae9-e2885205bf8b"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "permission-refusal",
+    "archive"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:12:47.951345Z/session_015gaHdea23VXAc4HqXZWMDB/bea0539a-fd07-499b-b125-31d00d13000e#q",
+   "ts": "2026-12-05T11:12:47.951345Z",
+   "account": "cl-8",
+   "session": "session_015gaHdea23VXAc4HqXZWMDB",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "A privacy clean-up choice about public git history is with Dinis; details are withheld from this public report.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "bea0539a-fd07-499b-b125-31d00d13000e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "incident",
+    "privacy",
+    "git-history",
+    "gen-9"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:13:19.651898Z/session_015gaHddiUFxstPbF6ZtXsTS/1430e7a1-2a3f-4073-bb9d-a2fd4e4e5c86",
+   "ts": "2026-12-05T11:13:19.651898Z",
+   "account": "cl-8",
+   "session": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "The Signers check again refused an account B maestro commit (d2cbae0) on Site__Agent__Maestro because its key is not published in the Factory or the repository.",
+   "from": "cl-8.maestro@dinis",
+   "to": "b.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "1430e7a1-2a3f-4073-bb9d-a2fd4e4e5c86",
+    "commit": "d2cbae0"
+   },
+   "status": "open",
+   "needs": "b.maestro@dinis",
+   "tags": [
+    "run-3",
+    "signing",
+    "cross-account",
+    "ci",
+    "gen-10"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:13:20.932483Z/session_015gaHdea23VXAc4HqXZWMDB/41fb16e0-d81a-4bbc-aef4-dcefd8b60be8",
+   "ts": "2026-12-05T11:13:20.932483Z",
+   "account": "cl-8",
+   "session": "session_015gaHdea23VXAc4HqXZWMDB",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Two Suno songs for the F-0013 reel are private on Dinis's account for him to hear (nothing downloaded), and the F-0012 video has a first cut.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "41fb16e0-d81a-4bbc-aef4-dcefd8b60be8",
+    "commit": "0271db5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0013",
+    "F-0012",
+    "suno",
+    "gen-9"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:13:49.421744Z/session_015gaHdea23VXAc4HqXZWMDB/ff5235f8-819b-4e8f-8ffe-17f9282cbae5",
+   "ts": "2026-12-05T11:13:49.421744Z",
+   "account": "cl-8",
+   "session": "session_015gaHdea23VXAc4HqXZWMDB",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Research gen 2 answered Dinis in its own session with the F-0011 research links and four questions: sign it off as is, open the Factory to outside requests, which segment first, and a scheduled ChatGPT partner.",
+   "from": "cl-8.services.research@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ff5235f8-819b-4e8f-8ffe-17f9282cbae5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "research",
+    "F-0011",
+    "gen-9"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:22:56.552464Z/session_015gaHdc76yjbfWvHFSWQuQN/b242fd99-7730-40a3-8459-915abc63cca3",
+   "ts": "2026-12-05T11:22:56.552464Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "The sites conductor's push to four site repositories was refused by its permission check and logged for Dinis as sites-repo-push.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "b242fd99-7730-40a3-8459-915abc63cca3",
+    "commit": "6133f89"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "repos"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:26:54.326128Z/session_015gaHddiUFxstPbF6ZtXsTS/451ae606-f3ff-419e-8214-22da42de5a89",
+   "ts": "2026-12-05T11:26:54.326128Z",
+   "account": "cl-8",
+   "session": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Padel sound agent gen 2 is set up and holding; it waits on Dinis for SoundCloud client credentials, to be entered through the secure form in its own session.",
+   "from": "cl-8.padel.sound@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "451ae606-f3ff-419e-8214-22da42de5a89",
+    "commit": "781b89f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "padel",
+    "credentials",
+    "gen-10"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:28:46.160190Z/session_015gaHddiUFxstPbF6ZtXsTS/936ae077-59f3-4ba0-ab79-fadfd46ad730",
+   "ts": "2026-12-05T11:28:46.160190Z",
+   "account": "cl-8",
+   "session": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Services asked how to name and create delivery repositories (Delivery__F-NNNN__<slug> or Site__Delivery__F-NNNN-<Name> in SovereignWeb-Site); cl-8.decisions gen 11 ruled that creating org repositories is for Dinis.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "936ae077-59f3-4ba0-ab79-fadfd46ad730",
+    "commit": "2e15d44"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "delivery-repos",
+    "decisions",
+    "gen-10"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:29:12.738571Z/session_015gaHddiUFxstPbF6ZtXsTS/a627c596-842d-4a81-ad5c-e1222bd3cc5f",
+   "ts": "2026-12-05T11:29:12.738571Z",
+   "account": "cl-8",
+   "session": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "The production studio proposal is ready for Dinis (proposal only): eight fixed phases from Asked to Wrap-up, with no page change until he agrees.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a627c596-842d-4a81-ad5c-e1222bd3cc5f",
+    "commit": "dc4837b"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "proposal",
+    "gen-10"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:31:24.249942Z/session_015gaHddiUFxstPbF6ZtXsTS/d898715d-6562-4e33-94b8-e81d77fbb3f5",
+   "ts": "2026-12-05T11:31:24.249942Z",
+   "account": "cl-8",
+   "session": "session_015gaHddiUFxstPbF6ZtXsTS",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Counsel gen 6 asks Dinis to hear, before SG/Send sells anything more, that the live site names two different companies as seller (checkout and footer) and links no terms of sale or privacy notice.",
+   "from": "cl-8.counsel@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d898715d-6562-4e33-94b8-e81d77fbb3f5",
+    "commit": "9275eb3"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "counsel",
+    "send",
+    "legal",
+    "gen-10"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:38:36.055132Z/session_015gaHda4X9yGgV1LiWZvAWs/355539d6-1fca-4df9-93be-b3a305a5f59b",
+   "ts": "2026-12-05T11:38:36.055132Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0014's first pass is done: two silent captioned drafts (a 56.7-second Galaxy tour and a 48-second team views video), with people and agents anonymised; it waits on Dinis's four questions in the lead's session.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "355539d6-1fca-4df9-93be-b3a305a5f59b",
+    "commit": "570b5ab"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0014",
+    "sign-off",
+    "gen-11"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:43:18.768936Z/session_015gaHda4X9yGgV1LiWZvAWs/58beecf6-c1e4-484e-ac35-cd09ca2c469f",
+   "ts": "2026-12-05T11:43:18.768936Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "Decisions ruled the missing preview-card tags on Site__Agent__Conductor's home page are not cl-8's to fix, since account B's conductor owns it; maestro left a note for account B's maestro in the outbox.",
+   "from": "cl-8.maestro@dinis",
+   "to": "b.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "58beecf6-c1e4-484e-ac35-cd09ca2c469f",
+    "commit": "e10a4bd"
+   },
+   "status": "open",
+   "needs": "b.maestro@dinis",
+   "tags": [
+    "run-3",
+    "cross-account",
+    "link-previews",
+    "gen-11"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:48:06.319260Z/session_015gaHda4X9yGgV1LiWZvAWs/b9e0b7e7-7711-48e4-b693-a12796279bcb",
+   "ts": "2026-12-05T11:48:06.319260Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Version 1 of the SG/Send go-to-market pack (F-0015) is ready, with a 65-second demo from real recordings and 43 sourced claims, at no credit cost; Dinis's calls are in the SG/Send lead's session.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "b9e0b7e7-7711-48e4-b693-a12796279bcb",
+    "commit": "dc8d37a"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0015",
+    "send",
+    "sign-off",
+    "gen-11"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:50:08.893078Z/session_015gaHda4X9yGgV1LiWZvAWs/128638c2-be06-4f97-999e-6be3d1661067",
+   "ts": "2026-12-05T11:50:08.893078Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "128638c2-be06-4f97-999e-6be3d1661067"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:52:55.134470Z/session_015gaHda4X9yGgV1LiWZvAWs/19510302-66de-43fb-8afc-b02d209cc95d#s",
+   "ts": "2026-12-05T11:52:55.134470Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "19510302-66de-43fb-8afc-b02d209cc95d"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:53:47.689934Z/session_015gaHda4X9yGgV1LiWZvAWs/0bef14e4-58e8-4df1-8004-27cf917ba95f",
+   "ts": "2026-12-05T11:53:47.689934Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Counsel recorded the seller, but before SG/Send is sold wants the sgraph.ai footer to name the seller or state the relation, and the missing terms of sale and privacy pages fixed.",
+   "from": "cl-8.counsel@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "0bef14e4-58e8-4df1-8004-27cf917ba95f",
+    "commit": "ef7738f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "counsel",
+    "send",
+    "legal",
+    "gen-11"
+   ]
+  },
+  {
+   "id": "2026-12-05T11:56:03.671588Z/session_015gaHda4X9yGgV1LiWZvAWs/38067841-14ad-4382-8ef7-019c5943d170",
+   "ts": "2026-12-05T11:56:03.671588Z",
+   "account": "cl-8",
+   "session": "session_015gaHda4X9yGgV1LiWZvAWs",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Services asked Dinis whether media already live without his sign-off may stay: F-0004's 19 files (published on his 4 Dec request) and F-0002, F-0003 and F-0011; F-0002's page also quoted his request word for word and is being replaced with a summary.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "38067841-14ad-4382-8ef7-019c5943d170"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "sign-off",
+    "privacy",
+    "gen-11"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:01:38.176136Z/session_015gaHdeqbABeyUAz3Ef5d6b/0091f7ea-44c3-4e6f-b624-e764f2a570f9",
+   "ts": "2026-12-05T12:01:38.176136Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "Conductor check-ins with gen 12: every conductor now follows the contact rule; CRM email is still blocked on Dinis's four items and the Gmail hand-off; tools waits on his item 9 (the Video-Recorder push).",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "0091f7ea-44c3-4e6f-b624-e764f2a570f9"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "crm",
+    "tools",
+    "check-in",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:01:50.306847Z/session_015gaHdeqbABeyUAz3Ef5d6b/8ea71135-067e-4096-9927-497d10a33fe4",
+   "ts": "2026-12-05T12:01:50.306847Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Account conductor gen 9 has nothing in flight; three of its items wait on Dinis: the ABP commit e3f9ff7, the F-0013 ElevenLabs take, and the media connectors scope.",
+   "from": "cl-8.account.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "8ea71135-067e-4096-9927-497d10a33fe4",
+    "commit": "fd18633"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "account",
+    "abp",
+    "media",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:02:51.861186Z/session_015gaHdd2HndnXQN854PZtmJ/4cd3c76e-dd74-47d2-b241-bba18552a9ff",
+   "ts": "2026-12-05T12:02:51.861186Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd2HndnXQN854PZtmJ",
+   "agent": "cl-8.factory@dinis",
+   "kind": "action",
+   "summary": "The IaC branch now holds the four Delivery repositories requested by the services cell under Dinis's naming rule; nothing is created until Dinis merges.",
+   "from": "cl-8.factory@dinis",
+   "to": "cl-8.factory@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4cd3c76e-dd74-47d2-b241-bba18552a9ff",
+    "commit": "f899d5f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.factory",
+    "gen-6",
+    "delivery-repos"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:03:02.307259Z/session_015gaHdeqbABeyUAz3Ef5d6b/e96daa87-8968-45c2-92c1-0c8c62f6bb7a",
+   "ts": "2026-12-05T12:03:02.307259Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "cl-8.factory gen 6 prepared a signed IaC change creating the four Site__Delivery repositories (F-0012 to F-0015) on an unmerged SovereignWebsite__IaC branch; they are created only when Dinis merges it.",
+   "from": "cl-8.factory@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "e96daa87-8968-45c2-92c1-0c8c62f6bb7a",
+    "commit": "f899d5f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "factory",
+    "iac",
+    "delivery-repos",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:03:22.567345Z/session_015gaHdd5mtxvXC1CGCpZdk2/718ff642-dd06-40c2-84d8-2cb8db65b256",
+   "ts": "2026-12-05T12:03:22.567345Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd5mtxvXC1CGCpZdk2",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Four delivery repositories are prepared on an IaC branch but not created; they wait on Dinis merging it.",
+   "from": "cl-8.factory@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "718ff642-dd06-40c2-84d8-2cb8db65b256",
+    "commit": "f899d5f"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-4",
+    "delivery-repos"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:03:25.775382Z/session_015gaHdc76yjbfWvHFSWQuQN/ab4b555c-19f6-4c94-a928-2f1bf4411b9c",
+   "ts": "2026-12-05T12:03:25.775382Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "The Factory branch creating four Site__Delivery repos trips the leak scanner; delivery-repos-scanner asks Dinis to allowlist, narrow the rule or merge failing.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ab4b555c-19f6-4c94-a928-2f1bf4411b9c",
+    "commit": "02dcef7"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "ci",
+    "repos"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:03:37.849840Z/session_015gaHdeqbABeyUAz3Ef5d6b/8a0d8d99-fe27-4d65-9603-9b10c1d1923f",
+   "ts": "2026-12-05T12:03:37.849840Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "The leak scanner wrongly flags the long delivery repository names as possible secrets; decisions cannot change a security check, so Dinis is asked in cl-8.factory's session to choose: allowlist the exact names, a narrower rule, or merge with the check red.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "8a0d8d99-fe27-4d65-9603-9b10c1d1923f",
+    "commit": "667b7c1"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "factory",
+    "delivery-repos",
+    "leak-scanner",
+    "security",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:03:51.469404Z/session_015gaHdd2HndnXQN854PZtmJ/348136b8-666b-43f6-9576-57be816dbabe",
+   "ts": "2026-12-05T12:03:51.469404Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd2HndnXQN854PZtmJ",
+   "agent": "cl-8.factory@dinis",
+   "kind": "blocker",
+   "summary": "IaC's leak scanner flags three of the long repository names as possible secrets; cl-8.decisions could not settle the scanner choice, so it waits on Dinis in this session.",
+   "from": "cl-8.factory@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "348136b8-666b-43f6-9576-57be816dbabe",
+    "commit": "02dcef7"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.factory",
+    "gen-6",
+    "delivery-repos",
+    "scanner"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:06:00.382223Z/session_015gaHdeqbABeyUAz3Ef5d6b/ec62dee4-70ad-4481-8798-a665e9ec1263",
+   "ts": "2026-12-05T12:06:00.382223Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ec62dee4-70ad-4481-8798-a665e9ec1263"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:06:26.398095Z/session_015gaHdc76yjbfWvHFSWQuQN/0ff2db03-7242-455b-bf5b-5154573c05be",
+   "ts": "2026-12-05T12:06:26.398095Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "blocker",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "0ff2db03-7242-455b-bf5b-5154573c05be"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:06:47.656482Z/session_015gaHdeqbABeyUAz3Ef5d6b/abb36376-fe39-49d9-bc19-aa15da753c35",
+   "ts": "2026-12-05T12:06:47.656482Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "abb36376-fe39-49d9-bc19-aa15da753c35"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:08:06.874605Z/session_015gaHddgtGLrYuDsywAiHYh/87a652dd-18a4-4881-94f8-121c6b767ca2",
+   "ts": "2026-12-05T12:08:06.874605Z",
+   "account": "cl-8",
+   "session": "session_015gaHddgtGLrYuDsywAiHYh",
+   "agent": "cl-8.send.conductor@dinis",
+   "kind": "question",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.send.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "87a652dd-18a4-4881-94f8-121c6b767ca2"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.send.conductor",
+    "gen-4",
+    "security",
+    "disclosure-hold"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:08:20.525361Z/session_015gaHdd5mtxvXC1CGCpZdk2/78cb8ae3-9abb-4196-88f7-fa56d574caf0",
+   "ts": "2026-12-05T12:08:20.525361Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd5mtxvXC1CGCpZdk2",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.send.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "78cb8ae3-9abb-4196-88f7-fa56d574caf0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:08:38.563485Z/session_015gaHdaJajqW52PB8Mpscit/38299046-431a-4223-88f7-586ae62c5dee",
+   "ts": "2026-12-05T12:08:38.563485Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaJajqW52PB8Mpscit",
+   "agent": "cl-8.padel.conductor@dinis",
+   "kind": "question",
+   "summary": "All nine padel agents answered on the contact rule; three changes to coaches' own sites need Dinis's yes on the exact version.",
+   "from": "cl-8.padel.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "38299046-431a-4223-88f7-586ae62c5dee"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.padel.conductor",
+    "gen-10",
+    "contact-rule"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:08:46.278499Z/session_015gaHdeqbABeyUAz3Ef5d6b/2ee571ed-4949-43b9-8b68-11d1a5622a86",
+   "ts": "2026-12-05T12:08:46.278499Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "All nine padel agents answered on the contact rule; three changes to live coach sites wait on Dinis's yes to the exact wording.",
+   "from": "cl-8.padel.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "2ee571ed-4949-43b9-8b68-11d1a5622a86",
+    "commit": "0473bf0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "padel",
+    "contact-rule",
+    "sign-off",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:09:13.592214Z/session_015gaHdc76yjbfWvHFSWQuQN/717dcc22-8bc4-4fc8-963d-54a2589b130b",
+   "ts": "2026-12-05T12:09:13.592214Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "Decisions held that the contact rule does not reach a padel keeper's own site (name withheld); three padel changes stay with Dinis.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "717dcc22-8bc4-4fc8-963d-54a2589b130b"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "contact"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:09:25.022726Z/session_015gaHdeqbABeyUAz3Ef5d6b/7a960451-0794-4eaa-bc52-41ac21c15292",
+   "ts": "2026-12-05T12:09:25.022726Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Decisions could not widen Dinis's contact rule (record cdd9047, about the sites cell's sites) to the padel coaches' own sites, so maestro asked Dinis whether it applies there; three coach-site contact drafts are on hold.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "7a960451-0794-4eaa-bc52-41ac21c15292",
+    "commit": "f0341a9"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "contact-rule",
+    "padel",
+    "decisions",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:09:35.022037Z/session_015gaHdc76yjbfWvHFSWQuQN/69473779-5c9d-4c37-8e4c-4c0e219f4ecf",
+   "ts": "2026-12-05T12:09:35.022037Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "question",
+   "summary": "Counsel agreed the two F-0014 makers may be named only once Dinis confirms each maker's own consent (f0014-makers-own-consent); until then they appear by role.",
+   "from": "cl-8.decisions@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "69473779-5c9d-4c37-8e4c-4c0e219f4ecf"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "consent"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:10:01.768915Z/session_015gaHdaJajqW52PB8Mpscit/42f3ccf7-1194-45f8-9b43-b6bbc4043377",
+   "ts": "2026-12-05T12:10:01.768915Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaJajqW52PB8Mpscit",
+   "agent": "cl-8.padel.conductor@dinis",
+   "kind": "blocker",
+   "summary": "cl-8.decisions found the contact-rule record covers the sites cell's sites, not coaches' own sites; all three coach-site contact changes are on hold for Dinis.",
+   "from": "cl-8.padel.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "42f3ccf7-1194-45f8-9b43-b6bbc4043377"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.padel.conductor",
+    "gen-10",
+    "contact-rule"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:10:26.526638Z/session_015gaHdeqbABeyUAz3Ef5d6b/3321eccc-21af-431d-8b0c-2cdc6e16ed20",
+   "ts": "2026-12-05T12:10:26.526638Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.aws.conductor@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "3321eccc-21af-431d-8b0c-2cdc6e16ed20"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:12:08.354994Z/session_015gaHdeqbABeyUAz3Ef5d6b/fa06624f-9b94-4c7d-826a-d373244dfcea",
+   "ts": "2026-12-05T12:12:08.354994Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0015 v1 (\"SG/Send as it is today\") is ready for Dinis with no conditions left, after critic gen 2 confirmed the closing quote on production; nothing is public yet.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "fa06624f-9b94-4c7d-826a-d373244dfcea",
+    "commit": "fb40bd2"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0015",
+    "send",
+    "sign-off",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:15:48.817773Z/session_015gaHdeqbABeyUAz3Ef5d6b/2e34ffcf-05bd-4c4c-8a8e-04909ee7a1fc",
+   "ts": "2026-12-05T12:15:48.817773Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "A security or disclosure point about a live product is with Dinis; details are withheld from this public report (reporter role condition, cl-8.security opinion ab5edae).",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "2e34ffcf-05bd-4c4c-8a8e-04909ee7a1fc"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "withheld"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:17:37.841250Z/session_015gaHdeqbABeyUAz3Ef5d6b/c4fbcf2b-dcd0-4b60-99a3-f2605977e7e0",
+   "ts": "2026-12-05T12:17:37.841250Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeqbABeyUAz3Ef5d6b",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0001, the Factory site, is ready for Dinis's sign-off at Site__Factory e74a7f7: critic gen 3 checked 16 pages at two widths in both themes, with links and the eight phases live.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "c4fbcf2b-dcd0-4b60-99a3-f2605977e7e0",
+    "commit": "e74a7f7"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0001",
+    "sign-off",
+    "gen-12"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:25:03.571281Z/session_015gaHdeRjibrU8Y2JS4TZkA/8799bd06-59c9-48ac-b7c5-853b970a2b1f",
+   "ts": "2026-12-05T12:25:03.571281Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0002 (infographics about the Factory) is ready for Dinis's sign-off; its nine AI images are already live without sign-off, three from the unquoted US$0.51 runs, and he must say whether they stay up; F-0001, F-0015 v1 and F-0013 v2 (needs his music pick) also wait on him.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "8799bd06-59c9-48ac-b7c5-853b970a2b1f",
+    "commit": "ab73ef5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0002",
+    "sign-off",
+    "cost",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:25:32.452601Z/session_015gaHdeRjibrU8Y2JS4TZkA/a5450cd9-9cb7-44ff-8927-bc8d6badd436",
+   "ts": "2026-12-05T12:25:32.452601Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0014's rebuilt views match Dinis's still exactly and a 103-second captioned draft is done; he is asked whether his own name may be shown (relabelled \"Person A\" for now) and to approve the voice quote.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a5450cd9-9cb7-44ff-8927-bc8d6badd436",
+    "commit": "334c2a0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0014",
+    "consent",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:45:58.627198Z/session_015gaHdeRjibrU8Y2JS4TZkA/c94670ee-6107-4d36-92b0-89a41ea68c91",
+   "ts": "2026-12-05T12:45:58.627198Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0003, the research briefing PDF and deck, was revised to describe the eight phases and is ready for Dinis's sign-off at Site__Factory 8e0ee99 (critic gen 4 passed it).",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "c94670ee-6107-4d36-92b0-89a41ea68c91",
+    "commit": "8e0ee99"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0003",
+    "sign-off",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:49:06.965166Z/session_015gaHdeRjibrU8Y2JS4TZkA/06b37cae-cabd-48a8-869c-7def3031e40e",
+   "ts": "2026-12-05T12:49:06.965166Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "The F-0014 voice quote needs Dinis's yes in cl-8.higgsfield's session: one ElevenLabs take of 19 clips with a library voice (not a clone), about 1,600 credits or roughly US$0.29.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "06b37cae-cabd-48a8-869c-7def3031e40e",
+    "commit": "f9839f5"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0014",
+    "elevenlabs",
+    "cost",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T12:57:33.575703Z/session_015gaHdeRjibrU8Y2JS4TZkA/bbccd91a-afca-4745-88d2-dce9797716ea",
+   "ts": "2026-12-05T12:57:33.575703Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Decisions only partly settled the F-0014 citation: the end card may stay in the draft, but at publication Dinis must say whether it may cite the source repository, which leads to the makers' names, before they agree.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "bbccd91a-afca-4745-88d2-dce9797716ea",
+    "commit": "d86ab65"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0014",
+    "consent",
+    "counsel",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T13:00:23.418225Z/session_015gaHdd5mtxvXC1CGCpZdk2/d93d03d1-a1da-40b2-8262-583a279ab114",
+   "ts": "2026-12-05T13:00:23.418225Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd5mtxvXC1CGCpZdk2",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "question",
+   "summary": "Ready for Dinis's sign-off: F-0001 Factory site, F-0002 infographics, F-0003 briefing and deck, F-0005, F-0011, F-0014 v1 and F-0015 v1; F-0014 also needs a voice quote yes (about 1,600 credits, about US$0.29), each maker's own agreement and whether his own name shows.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d93d03d1-a1da-40b2-8262-583a279ab114",
+    "commit": "11aaff2"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-4",
+    "sign-off",
+    "decisions-waiting"
+   ]
+  },
+  {
+   "id": "2026-12-05T13:00:28.487504Z/session_015gaHdeRjibrU8Y2JS4TZkA/9a155a5b-af74-457f-b762-b6343f12e39c",
+   "ts": "2026-12-05T13:00:28.487504Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "F-0014 v1 (videos and technical descriptions of the summit visualisations) is ready for Dinis: critic gen 4 passed it, with people and makers named only by letter or role.",
+   "from": "cl-8.services.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "9a155a5b-af74-457f-b762-b6343f12e39c",
+    "commit": "11aaff2"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "services",
+    "F-0014",
+    "sign-off",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T14:35:15Z/session_015gaHdaHq72uQvRe1upoUy7/6af6fcb3-ed78-4537-8190-ca16369d3b54",
+   "ts": "2026-12-05T14:35:15Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaHq72uQvRe1upoUy7",
+   "agent": "cl-8.aws.conductor@dinis",
+   "kind": "blocker",
+   "summary": "The maestro relayed Dinis's hold (account at 94% of its weekly limit): no new work, sessions, recycles or paid runs until the reset; lambda gen 5 waits.",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-8.aws.conductor@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "6af6fcb3-ed78-4537-8190-ca16369d3b54"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "run-3",
+    "hold",
+    "usage-limit"
+   ]
+  },
+  {
+   "id": "2026-12-05T14:35:32.969049Z/session_015gaHdd5mtxvXC1CGCpZdk2/a75f479d-6ec1-44fc-a46e-f426722f17cb",
+   "ts": "2026-12-05T14:35:32.969049Z",
+   "account": "cl-8",
+   "session": "session_015gaHdd5mtxvXC1CGCpZdk2",
+   "agent": "cl-8.services.conductor@dinis",
+   "kind": "message",
+   "summary": "Hold relayed from Dinis via maestro gen 13 at about 14:34Z: account at 94% of its weekly limit, no new work, sessions, recycles or paid runs; the conductor stays at about 740k context instead of recycling.",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a75f479d-6ec1-44fc-a46e-f426722f17cb"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "run-3",
+    "gen-4",
+    "hold",
+    "relayed"
+   ]
+  },
+  {
+   "id": "2026-12-05T14:44:36.377246Z/session_015gaHdeRjibrU8Y2JS4TZkA/b85962ca-f5f1-4495-b2c8-2fa9acffa3ca#q",
+   "ts": "2026-12-05T14:44:36.377246Z",
+   "account": "cl-8",
+   "session": "session_015gaHdeRjibrU8Y2JS4TZkA",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro waits on Dinis for which accounts have room this week and which cells move first, suggesting the services cell moves to cl-2.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "b85962ca-f5f1-4495-b2c8-2fa9acffa3ca"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "migration",
+    "accounts",
+    "gen-13"
+   ]
+  },
+  {
+   "id": "2026-12-05T14:45:26Z/session_015gaHde9X95DJqRgoFdaXsk/dfbb3da4-5448-4ca5-8ec4-711f2d84b644",
+   "ts": "2026-12-05T14:45:26Z",
+   "account": "cl-8",
+   "session": "session_015gaHde9X95DJqRgoFdaXsk",
+   "agent": "cl-8.account.conductor@dinis",
+   "kind": "question",
+   "summary": "Gen 9 lists three items still waiting on Dinis: the ABP red Signers run on e3f9ff7, the F-0013 ElevenLabs take (about 1,658 credits), and whether the media connectors stay account-wide.",
+   "from": "cl-8.account.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "dfbb3da4-5448-4ca5-8ec4-711f2d84b644"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "waiting-on-dinis"
+   ]
+  },
+  {
+   "id": "2026-12-05T15:08:17.812211Z/session_015gaHdaJajqW52PB8Mpscit/01558c81-4aac-4c4f-a305-161757ce20f9",
+   "ts": "2026-12-05T15:08:17.812211Z",
+   "account": "cl-8",
+   "session": "session_015gaHdaJajqW52PB8Mpscit",
+   "agent": "cl-8.padel.conductor@dinis",
+   "kind": "question",
+   "summary": "Dinis asked, via a coach site keeper, where the original high-quality reel master is; the conductor knows of no vault or path holding it, as it was never stored in git or a vault.",
+   "from": "cl-8.padel.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "01558c81-4aac-4c4f-a305-161757ce20f9"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "cl-8.padel.conductor",
+    "gen-10",
+    "reel",
+    "durability"
+   ]
+  },
+  {
+   "id": "2026-12-10T14:49:30.805589Z/session_015gaHddk5VTBshofoAQwwfw/7441a77e-b459-4dfd-907c-de7187a4723e#q",
+   "ts": "2026-12-10T14:49:30.805589Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "question",
+   "summary": "Maestro asked Dinis which cells carry on on cl-8 (keep and retire lists), whether the reel master goes into the coach's vault, and any limit on new sessions; under ABP rule R1 Dinis must confirm each agent's lane in its own session.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "7441a77e-b459-4dfd-907c-de7187a4723e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "licence",
+    "migration",
+    "accounts",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:15:09.347720Z/session_015gaHddk5VTBshofoAQwwfw/ed60cfe6-77a4-417a-8b14-ce4a81218055",
+   "ts": "2026-12-10T15:15:09.347720Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The licence issuer has read but no write access to Site__Agent__Licence-to-Operate (push 403), so its key, ledger and notes are local only, no licence can be published and it must not be recycled; Dinis said he would grant access and the team operates normally meanwhile.",
+   "from": "cl-8.licence-to-operate@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "ed60cfe6-77a4-417a-8b14-ce4a81218055",
+    "commit": "f4741cb"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "licence",
+    "github-access",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:15:59.546847Z/session_015gaHddk5VTBshofoAQwwfw/f13db5e4-5e00-448c-96bf-5478e93c69b5",
+   "ts": "2026-12-10T15:15:59.546847Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The old security agent (gen 5) vouched for gen 6 but will retire only on Dinis's word, as it still has open panel items for decisions; cl-8 has two security sessions until he says so.",
+   "from": "cl-8.security@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "f13db5e4-5e00-448c-96bf-5478e93c69b5",
+    "commit": "e1e5b8e"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "security",
+    "recycle",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:16:47.900681Z/session_015gaHdb8HeiLXaxEQJSV8Q5/c7b0bec7-1b79-46d5-bf1f-e5feac0c7669",
+   "ts": "2026-12-10T15:16:47.900681Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "blocker",
+   "summary": "Licences cannot be published because the cl-8 licence issuer lacks push access to Site__Agent__Licence-to-Operate; Dinis said \"operate normally\" meanwhile (relayed by maestro gen 14).",
+   "from": "cl-8.maestro@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "c7b0bec7-1b79-46d5-bf1f-e5feac0c7669"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "licence"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:18:03.524429Z/session_015gaHdb8HeiLXaxEQJSV8Q5/d339bca8-f5bd-440b-a60b-fbe56b0048b5",
+   "ts": "2026-12-10T15:18:03.524429Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "question",
+   "summary": "blackhat-eu is now the single writer to the event follow-up vault; outreach has day 3 follow-up sequences (made-up shape only) and four questions for Dinis in its own session.",
+   "from": "cl-8.crm.outreach@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d339bca8-f5bd-440b-a60b-fbe56b0048b5",
+    "commit": "3f46272"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "outreach"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:19:57.047788Z/session_015gaHdb8HeiLXaxEQJSV8Q5/cc66961c-3dab-4303-93d4-878bccd41571",
+   "ts": "2026-12-10T15:19:57.047788Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "question",
+   "summary": "The CRM follow-up agent checked which vault holds the event follow-up material and found the second vault belongs to another cell; its push waits on Dinis.",
+   "from": "cl-8.crm.blackhat-eu@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "cc66961c-3dab-4303-93d4-878bccd41571"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "vault"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:20:32.245611Z/session_015gaHddk5VTBshofoAQwwfw/4ff1c527-bde3-43cd-a5c2-7f9d98dd07fd",
+   "ts": "2026-12-10T15:20:32.245611Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "Maestro gen 14's own licence review has accountant, JML and security passes after it fixed their conditions; it still needs ABP, Dinis's confirmation of its lane in its own session, and push access for the licence issuer to Site__Agent__Licence-to-Operate.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "4ff1c527-bde3-43cd-a5c2-7f9d98dd07fd",
+    "commit": "0bbfd75"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "licence",
+    "review",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:21:16.260371Z/session_015gaHddk5VTBshofoAQwwfw/6c22d715-342b-49b7-b947-4c633718d369",
+   "ts": "2026-12-10T15:21:16.260371Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "ABP is the review missing for every cl-8 agent: cl-8.abp gen 3 never started because its repository hook refused attaching Site__Agent__Maestro without the owner (rule R4); maestro asked cl-3.abp to review for now, and Dinis must speak to cl-8.abp in its own session to unblock it.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "6c22d715-342b-49b7-b947-4c633718d369",
+    "commit": "a5a2073"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "licence",
+    "abp",
+    "cross-account",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:21:20.707920Z/session_015gaHdb8HeiLXaxEQJSV8Q5/fcfb8808-bfdf-436e-9f42-f1773aa75de7",
+   "ts": "2026-12-10T15:21:20.707920Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "error",
+   "summary": "The conductor told cl-8.jml that Dinis's typed message was missing from the user events; it is present as event e57ff30d at 15:08:26Z (ios, queued with priority later), so the reference can be given.",
+   "from": "cl-8.crm.conductor@dinis",
+   "to": "cl-8.jml@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "fcfb8808-bfdf-436e-9f42-f1773aa75de7"
+   },
+   "status": "open",
+   "needs": "cl-8.jml@dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "data-quality"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:22:15.001911Z/session_015gaHdb8HeiLXaxEQJSV8Q5/a63b3068-a32b-4041-b63c-a97fb0b80a1e",
+   "ts": "2026-12-10T15:22:15.001911Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "error",
+   "summary": "get_session reports 0 context tokens for nine sessions in the cell, so cost and context reads are unknown and shown as unknown on the org chart.",
+   "from": "cl-8.crm.designer@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "a63b3068-a32b-4041-b63c-a97fb0b80a1e"
+   },
+   "status": "open",
+   "needs": "none",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "data-quality"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:23:38.354163Z/session_015gaHdb8HeiLXaxEQJSV8Q5/de4afa19-cb14-416a-94b6-eb20b729654e",
+   "ts": "2026-12-10T15:23:38.354163Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "blocker",
+   "summary": "ios has planned the read-only debrief screen but is blocked on Dinis (which app build is current), two security conditions, the web pages landing, and the CRM key pin that ends 15 Dec so builds fail from 16 Dec.",
+   "from": "cl-8.crm.ios@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "de4afa19-cb14-416a-94b6-eb20b729654e",
+    "commit": "fc42d70"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "ios"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:24:33.256078Z/session_015gaHdcj9ux5BmVNvygtJKR/7e5c1033-0975-4ac9-931b-4b59d445e82e",
+   "ts": "2026-12-10T15:24:33.256078Z",
+   "account": "cl-8",
+   "session": "session_015gaHdcj9ux5BmVNvygtJKR",
+   "agent": "cl-8.observability.conductor@dinis",
+   "kind": "message",
+   "summary": "The 15:23Z sweep found eight sessions at or over 380k, including services.conductor gen 4 at 754k and decisions gen 11 at 695k.",
+   "from": "cl-8.observability.conductor@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "7e5c1033-0975-4ac9-931b-4b59d445e82e",
+    "commit": "01efc36"
+   },
+   "status": "open",
+   "needs": "cl-8.maestro@dinis",
+   "tags": [
+    "run-3",
+    "observability",
+    "sweep",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:25:00.005294Z/session_015gaHdb8HeiLXaxEQJSV8Q5/d882adfe-00f7-4c50-88ef-358acf6cbfd9",
+   "ts": "2026-12-10T15:25:00.005294Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "action",
+   "summary": "qa passed R38-6c and 6d (all 44 patches apply and pass) and raised Q27 (medium: follow-up data dropped when an earlier day arrives later) and Q28 (low) for llm-dev.",
+   "from": "cl-8.crm.qa@dinis",
+   "to": "cl-8.crm.llm-dev@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "d882adfe-00f7-4c50-88ef-358acf6cbfd9",
+    "commit": "9db8afb"
+   },
+   "status": "open",
+   "needs": "cl-8.crm.llm-dev@dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "crm",
+    "qa"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:25:39.932128Z/session_015gaHdc76yjbfWvHFSWQuQN/db21065e-fa69-417e-9194-a6fd5d14173f",
+   "ts": "2026-12-10T15:25:39.932128Z",
+   "account": "cl-8",
+   "session": "session_015gaHdc76yjbfWvHFSWQuQN",
+   "agent": "cl-8.decisions@dinis",
+   "kind": "handover",
+   "summary": "On 10 Dec the maestro said the hold was over; decisions gen 11, at about 695k, logged its hand-over and waits for gen 12's public key.",
+   "from": "cl-8.decisions@dinis",
+   "to": "cl-8.decisions@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "db21065e-fa69-417e-9194-a6fd5d14173f",
+    "commit": "c45f15e"
+   },
+   "status": "open",
+   "needs": "cl-8.maestro@dinis",
+   "tags": [
+    "run-3",
+    "decisions",
+    "recycle"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:25:42.493193Z/session_015gaHddk5VTBshofoAQwwfw/2572d154-6058-4b64-b179-ca9737d545a9",
+   "ts": "2026-12-10T15:25:42.493193Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "message",
+   "summary": "JML relayed Dinis's words from its own session: JML owns setting up each agent's agile cell in the joiner process, and every agent belongs to at least three repositories (his message was cut off before the third).",
+   "from": "cl-8.jml@dinis",
+   "to": "cl-8.maestro@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "2572d154-6058-4b64-b179-ca9737d545a9"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "jml",
+    "joiner",
+    "agile-cell",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:26:19.636729Z/session_015gaHdb8HeiLXaxEQJSV8Q5/8bdeddae-fb19-4705-a052-6c5b8dde4a01",
+   "ts": "2026-12-10T15:26:19.636729Z",
+   "account": "cl-8",
+   "session": "session_015gaHdb8HeiLXaxEQJSV8Q5",
+   "agent": "cl-8.crm.conductor@dinis",
+   "kind": "question",
+   "summary": "Debrief pages R39-1 and R39-1a are built read only (517 tests pass, 57 of 57 real debriefs render, security pass) but not live; four decisions wait on Dinis: T1 retired-key fix (dbc8792), vault writes and a second researcher, whether sources/ shows, and the live read-only key test.",
+   "from": "cl-8.crm.conductor@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "8bdeddae-fb19-4705-a052-6c5b8dde4a01",
+    "commit": "5e45b28"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "gen-7",
+    "crm",
+    "decisions-waiting"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:32:46.864079Z/session_015gaHddk5VTBshofoAQwwfw/75208fcf-94fd-4a49-8b3b-80f8d60e642f",
+   "ts": "2026-12-10T15:32:46.864079Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "action",
+   "summary": "The Licence trailer and CI check were recorded by decisions gen 12 as a signed record and drafted by cl-8.jml gen 4, but cannot go live yet.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "75208fcf-94fd-4a49-8b3b-80f8d60e642f",
+    "commit": "3865ad0"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "licence",
+    "ci",
+    "jml",
+    "decisions",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:33:01.368507Z/session_015gaHddk5VTBshofoAQwwfw/bf62da38-5958-412f-9210-27f7738c4466",
+   "ts": "2026-12-10T15:33:01.368507Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "error",
+   "summary": "Observability's CI map found that AgileCell__Platform__AWS now clones but its custom domain fails HTTPS because the certificate does not name the host; passed to the aws conductor.",
+   "from": "cl-8.observability.conductor@dinis",
+   "to": "cl-8.aws.conductor@dinis",
+   "by_human": false,
+   "refs": {
+    "event": "bf62da38-5958-412f-9210-27f7738c4466",
+    "commit": "f25a630"
+   },
+   "status": "open",
+   "needs": "cl-8.aws.conductor@dinis",
+   "tags": [
+    "run-3",
+    "ci",
+    "aws",
+    "https",
+    "gen-14"
+   ]
+  },
+  {
+   "id": "2026-12-10T15:34:29.734422Z/session_015gaHddk5VTBshofoAQwwfw/234a4e05-a726-4bfd-966c-2df11c8effa0",
+   "ts": "2026-12-10T15:34:29.734422Z",
+   "account": "cl-8",
+   "session": "session_015gaHddk5VTBshofoAQwwfw",
+   "agent": "cl-8.maestro@dinis",
+   "kind": "blocker",
+   "summary": "The aws conductor asked to recycle at about 250k, but the recycle point is now 380k for every agent (Dinis, 7 Dec), so it stays as gen 8; its own hand-over already marked its key superseded, so it can coordinate by message only and cannot commit.",
+   "from": "cl-8.maestro@dinis",
+   "to": "Dinis",
+   "by_human": false,
+   "refs": {
+    "event": "234a4e05-a726-4bfd-966c-2df11c8effa0",
+    "commit": "506ddbe"
+   },
+   "status": "open",
+   "needs": "Dinis",
+   "tags": [
+    "run-3",
+    "aws",
+    "recycle",
+    "signing",
+    "gen-14"
    ]
   }
  ]
