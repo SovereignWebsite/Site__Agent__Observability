@@ -25,9 +25,11 @@
    "site/keys/retired/cl-8.reporter-gen3.json (e07bccd)"
   ]
  },
- "state": "active",
- "waiting_on": [],
- "updated": "2026-12-10T16:20Z",
+ "state": "on hold",
+ "waiting_on": [
+  "Dinis's yes for run 5, after a quote (cl-8.accountant licence gate, Site__Agent__Accountant 7917bba)"
+ ],
+ "updated": "2026-12-10T22:35Z",
  "read": {
   "now": "now.md",
   "role": "role.md",

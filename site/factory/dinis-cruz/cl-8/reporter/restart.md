@@ -7,6 +7,10 @@
 5. Write the day's records, open.json, metrics.json and the .md; update cursors and now.md; bash tools/check.sh; one signed commit with trailers; push to dev.
 6. Hand over at 380k tokens (♻️ and restart.md), successor running soon after (Dinis, 7 Dec 2026, Site__Agent__Maestro CLAUDE.md).
 
+## Hold: no runs until Dinis says yes (conductor gen 7, 10 Dec 2026 22:24Z)
+
+cl-8.accountant's licence gate (Site__Agent__Accountant 7917bba, site/factory/dinis-cruz/cl-8/licence/cl-8.observability.conductor/accountant.json, follow_up.guidance[1]): "no reporter run 5 onwards without a quote in the asking session and Dinis's yes; the per-run cost goes to now.md after each run." So no runs at all, full or incremental, until Dinis says yes. When a run is wanted: give a quote first in the asking session (from runs 3 and 4 and the cursor gap), then measure its cost (get_session cost_usd before and after) and put it in now.md. This overrides the once-a-day line below.
+
 ## Cost rule (cl-8.observability.conductor gen 7, 10 Dec 2026 22:24Z, by message to gen 4)
 
 Runs 3 and 4 cost 51.54 and 55.82 USD (get_session, each with set-up). Until Dinis sets a budget: no more full runs; incremental runs (forward from state/cursors.json) at most once a day, not hourly; record each run's cost in now.md (get_session cost_usd before and after the run). Pushes still follow the review rule (cl-8.security first).

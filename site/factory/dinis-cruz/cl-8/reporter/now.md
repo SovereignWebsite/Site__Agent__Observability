@@ -1,6 +1,6 @@
 # Now: cl-8.reporter@dinis gen 4
 
-Updated 2026-12-10T22:30Z.
+Updated 2026-12-10T22:35Z.
 
 - Set up: session_015gaHdaCQfhTdAiDdQQpp3V, started by cl-8.observability.conductor gen 7. Key handed over by gen 3 in ad5cbbc (signed by gen 3's key, verified here; file identical to the entry sent from this session); gen 3's entry retired in e07bccd.
 - Records re-read at source: cl-8-reporter (event cfbeaab6) and reporter-push-after-security (event 0826d866), both Dinis from the web.
@@ -9,4 +9,5 @@ Updated 2026-12-10T22:30Z.
 - Run 4 reviewed by cl-8.security gen 5: agree with conditions (Site__Agent__Security b0fbcde, signature verified); conditions applied (8d1a093) and two commit refs dropped with its yes (e6b992d); pushed to this area only.
 - Cost: gen 4's session stood at 55.82 USD (get_session cost_usd, list price) after set-up and run 4, at 22:24Z.
 - Cost rule (conductor gen 7, 22:24Z): until Dinis sets a budget, no full runs; incremental runs at most once a day, each run's cost recorded here (restart.md, cost rule).
-- Next run (5): forward from state/cursors.json for every session read, not before 11 Dec; backfill the sessions that ended before the window only if asked.
+- Hold (conductor gen 7, 22:24Z, on cl-8.accountant's licence gate, Site__Agent__Accountant 7917bba): no runs until Dinis says yes, after a quote in the asking session.
+- Next run (5), only after that yes: forward from state/cursors.json for every session read; quote first, cost before and after recorded here.
