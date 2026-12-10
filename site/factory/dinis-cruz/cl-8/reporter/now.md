@@ -6,5 +6,5 @@ Updated 2026-12-10T16:20Z.
 - Records re-read at source: cl-8-reporter (event cfbeaab6) and reporter-push-after-security (event 0826d866), both Dinis from the web.
 - Recycle line: 380k (Dinis, 7 Dec, Site__Agent__Maestro CLAUDE.md). Reviewer: cl-8.security gen 5 (session_015gaHdaKJA8inZsA3boVCfr).
 - Run 4 built (reports/2026-12-10-run4.md and .json, open.json, metrics.json, state/cursors.json, state/sessions.json): 233 sessions listed; 16,098 events in the window read in 185 sessions (the 63 agent lines run 3 had not read, 34 unread sessions of the other 11, 5 forward from cursors); 747 records, 204 open, 87 waiting on Dinis. All 13 relayed decisions found at source (11 exact, 2 paraphrased). Of 27 carried items: 17 open, 6 done, 4 superseded. Coach names masked as [coach], including in agent and repository names.
-- Waiting: cl-8.security gen 5's review of run 4; push to this area only after it.
+- Run 4 reviewed by cl-8.security gen 5: agree with conditions (Site__Agent__Security b0fbcde, signature verified); conditions applied (8d1a093) and two commit refs dropped with its yes (e6b992d); pushed to this area only.
 - Next run (5): forward from state/cursors.json for every session read; backfill the sessions that ended before the window only if asked.

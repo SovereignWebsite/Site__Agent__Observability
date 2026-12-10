@@ -26,9 +26,7 @@
   ]
  },
  "state": "active",
- "waiting_on": [
-  "cl-8.security gen 5: review of run 4 before push"
- ],
+ "waiting_on": [],
  "updated": "2026-12-10T16:20Z",
  "read": {
   "now": "now.md",
