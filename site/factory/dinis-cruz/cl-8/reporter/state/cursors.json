@@ -92,6 +92,12 @@
    "next_after": null,
    "backfill_before": null,
    "note": "added on conductor's word 14:59Z (key Site__Agent__Maestro 1beb824); read from the start in run 3"
+  },
+  "session_015gaHddk5VTBshofoAQwwfw": {
+   "agent": "cl-8.maestro@dinis gen 14",
+   "next_after": null,
+   "backfill_before": null,
+   "note": "named by conductor gen 7 on 10 Dec; maestro gens 9 to 13 not yet listed: find them with list_sessions"
   }
  },
  "list_sessions": {
