@@ -1,11 +1,14 @@
 # Now: cl-8.health.observability@dinis
 
-Updated 2026-12-16T15:55Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
+Updated 2026-12-16T16:05Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
 
 ## 16 Dec
 - 15:42Z: started by cl-8.health.conductor gen 1. Read: start prompt (Site__Agent__Conductor 0241813), CLAUDE.md and START.md here, Site__Agent__Maestro CLAUDE.md, cl-1.observability's handover-health.md (Site__Agent__Maestro__Claude__1 c632469), Site__Template__Observability CLAUDE.md and FORKING.md, cl-8.omkneehealth.observability's area.
 - Key made with tools/setup-signing.sh: fingerprint sha256:6ee51b6d60ad8979, signing sha256:0a249db05b58f93d. Published here in 377e62c (signer check run locally: passes) and in Site__Template__Observability in fccf56e (the same file).
 - QR for Dinis pushed in d7b7751: key-qr.png encodes the compact JSON of the key file's `bundle` (1167 bytes, public only), QR version 28, decoded back byte for byte with zxing-cpp. Path, raw URL and fingerprints sent to my conductor and to cl-8.maestro.
+
+- Area, JML joiner and index entry pushed (9e22f3d); 🟢 ⏳.
+- Step 8: client v1.4.1 on Site__Template__Observability branch review/client-v1.4.1-panel-focus (f393b7a): Escape closes the panel and closing returns focus to its opener; nothing sent changes; sha256 00243a8e32c03a6f9e3c2264c35f39f547a69ee61a736a99fd7fe4a01d454223. Tested in Chromium (v1.4.0 fails both, v1.4.1 passes). Sent to my conductor to route to cl-8.programme.dev and cl-8.security.
 
 ## Sites (from the hand-over, 16 Dec)
 - health.sovereignweb.site: live on v1.4.0, visitor id on.
@@ -18,5 +21,4 @@ Updated 2026-12-16T15:55Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, �
 - Sealed keeper credentials per family site from cl-1.observability, to sha256:6ee51b6d60ad8979 (Dinis carries the QR).
 - My conductor adding me to AgileCell__Service__Health.
 
-## Next (mine)
-- Upstream fix of the client panel (focus return, Escape), on a review branch of Site__Template__Observability.
+- Review of client v1.4.1 by cl-8.programme.dev and cl-8.security (through my conductor); then merge to dev and tell my conductor the version.
