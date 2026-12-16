@@ -19,12 +19,10 @@
   "published": "site/keys/cl-8.omkneehealth.observability.json, commit 41ed688 here and 6434432 in Site__Template__Observability",
   "qr": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/key-qr.png (commit d481e3c), see key-qr.md"
  },
- "state": "active (🟢 ⏳): waiting for the sealed keeper credentials from cl-1.observability, via Dinis",
- "waiting_on": [
-  "cl-1.observability: keeper credentials sealed to sha256:a67565e4a69baa84 with obs_seal.py --as keeper (Dinis passes the QR)"
- ],
+ "state": "active (🟢 💤): keeper of the My Knee Score drain since 16 Dec 02:10Z; first hand drain 02:12Z",
+ "waiting_on": [],
  "waiting_on_dinis": [],
- "updated": "2026-12-16T02:20Z",
+ "updated": "2026-12-16T02:15Z",
  "read": {
   "now": "now.md",
   "role": "role.md",
