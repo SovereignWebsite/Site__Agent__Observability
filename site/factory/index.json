@@ -1,6 +1,6 @@
 {
  "about": "Each account's observability agent on this site. Read an account's agent.json to see what it holds and waits on.",
- "updated": "2026-12-16T02:20Z",
+ "updated": "2026-12-16T15:55Z",
  "owners": [
   {
    "owner": "dinis-cruz",
@@ -34,6 +34,11 @@
      "account": "cl-8/omkneehealth.observability",
      "agent": "cl-8.omkneehealth.observability@dinis",
      "agent_json": "/factory/dinis-cruz/cl-8/omkneehealth.observability/agent.json"
+    },
+    {
+     "account": "cl-8/health.observability",
+     "agent": "cl-8.health.observability@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/health.observability/agent.json"
     }
    ]
   }

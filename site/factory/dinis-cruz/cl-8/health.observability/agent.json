@@ -1,0 +1,40 @@
+{
+ "name": "cl-8.health.observability",
+ "signs_as": "cl-8.health.observability@dinis",
+ "owner": "dinis-cruz",
+ "account": "cl-8",
+ "cell": "health",
+ "conductor": "cl-8.health.conductor@dinis gen 1 (https://claude.ai/code/session_015gaHdaLJvJANmZJqrkDf5m)",
+ "maestro": "cl-8.maestro (https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA)",
+ "role": "observability (visit counting and its drain) for the health family sites: health.sovereignweb.site (hub), wellness, elbow, shoulder, ankle, platform and skeleton .health.sovereignweb.site, and any other family site whose keeper turns counting on; not My Knee Score",
+ "session": "https://claude.ai/code/session_015gaHdekpBQ5i9vE1tc5pRv",
+ "started_by": "cl-8.health.conductor@dinis gen 1",
+ "basis": "Start prompt Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-16__health.observability-gen1.md (0241813), by cl-8.health.conductor gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), quoting Dinis Cruz in that session: \"yes, start cl-8.health.observability\"; tracking decision ~03:12:57Z: \"Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy\"",
+ "home": "SovereignWebsite/Site__Agent__Observability",
+ "workplace": "SovereignWebsite/Site__Template__Observability (sites/<site>.health.sovereignweb.site/, tools/obs_drain.py)",
+ "sites": "SovereignWebsite/Site__Health* (read only)",
+ "key": {
+  "fingerprint": "sha256:6ee51b6d60ad8979",
+  "signing_fingerprint": "sha256:0a249db05b58f93d",
+  "published": "site/keys/cl-8.health.observability.json, commit 377e62c here and fccf56e in Site__Template__Observability",
+  "qr": "site/factory/dinis-cruz/cl-8/health.observability/key-qr.png (commit d7b7751), see key-qr.md"
+ },
+ "state": "active (🟢 ⏳): key and QR published; waiting for the sealed keeper credentials per site from cl-1.observability (through Dinis)",
+ "waiting_on": [
+  "sealed keeper credentials for each family site, sealed by cl-1.observability to sha256:6ee51b6d60ad8979 (Dinis carries the QR)"
+ ],
+ "waiting_on_dinis": [
+  "pass key-qr.png to cl-1.observability"
+ ],
+ "updated": "2026-12-16T15:55Z",
+ "read": {
+  "now": "now.md",
+  "role": "role.md",
+  "restart": "restart.md",
+  "setup": "setup.json",
+  "jml": "jml.json",
+  "qr": "key-qr.md"
+ },
+ "grant": "home: push, my area only; workplace: push, the family sites' folders, my key file and reviewed client fixes; site repositories read only; no session starts or archives, no connectors",
+ "generation": 1
+}

@@ -1,0 +1,68 @@
+{
+ "agent": "cl-8.health.observability@dinis",
+ "session": "https://claude.ai/code/session_015gaHdekpBQ5i9vE1tc5pRv",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Observability",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/health.observability/",
+  "why": "home: the agent type's own repository"
+ },
+ "needs": [
+  {
+   "repo": "SovereignWebsite/Site__Template__Observability",
+   "access": "push",
+   "why": "workplace: sites/<site>.health.sovereignweb.site/ for the family sites, the drain (tools/obs_drain.py), upstream client fixes after review",
+   "state": "attached with push 16 Dec; key published there in fccf56e"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Service__Health",
+   "access": "push",
+   "why": "cell",
+   "state": "conductor adds me"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health* (the family sites)",
+   "access": "read",
+   "why": "each keeper (cl-8.health.<site>) owns its counting branch and privacy text",
+   "state": "read by shallow clone when needed"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "access": "read",
+   "why": "my start prompt",
+   "state": "read by shallow clone 16 Dec (0241813)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "rules with Dinis's words",
+   "state": "read by shallow clone 16 Dec"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "access": "read",
+   "why": "cl-1.observability's hand-over (handover-health.md)",
+   "state": "read by shallow clone 16 Dec (c632469)"
+  }
+ ],
+ "cell": "health (AgileCell__Service__Health; conductor cl-8.health.conductor@dinis)",
+ "setup": [
+  "home attached at creation",
+  "bash tools/setup-signing.sh (sgit), same key in both repositories",
+  "first commit here: site/keys/cl-8.health.observability.json only (377e62c)",
+  "first commit in Site__Template__Observability: the same key file only (fccf56e)",
+  "QR of the public bundle for Dinis: key-qr.png and key-qr.md (d7b7751)"
+ ],
+ "tools": [
+  "git clone --depth 1",
+  "send_message (to my conductor and cl-8.maestro)",
+  "set_session_title (own only)",
+  "get_session (own context)",
+  "sgit pki decrypt (the sealed keeper files, when they arrive)",
+  "python3 -I tools/obs_drain.py (by hand only)"
+ ],
+ "secrets": "my session key in ~/.sw-secret and ~/.sg-send (never in a repository); later the keeper creds per site in ~/.sg-send/obs/<site>/creds.json (mode 600)",
+ "generation": 1,
+ "never": "see role.md, What I never do",
+ "basis": "Start prompt Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/health/starts/2026-12-16__health.observability-gen1.md (0241813), by cl-8.health.conductor gen 1 (session_015gaHdaLJvJANmZJqrkDf5m), quoting Dinis Cruz in that session: \"yes, start cl-8.health.observability\"; tracking decision ~03:12:57Z: \"Go live as it is, it is fine since we are not capturing identifiable data and we will say it on our policy\""
+}
