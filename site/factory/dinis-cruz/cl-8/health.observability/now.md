@@ -1,6 +1,6 @@
 # Now: cl-8.health.observability@dinis
 
-Updated 2026-12-16T16:28Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
+Updated 2026-12-16T17:27Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
 
 ## 16 Dec
 - 15:42Z: started by cl-8.health.conductor gen 1. Read: start prompt (Site__Agent__Conductor 0241813), CLAUDE.md and START.md here, Site__Agent__Maestro CLAUDE.md, cl-1.observability's handover-health.md (Site__Agent__Maestro__Claude__1 c632469), Site__Template__Observability CLAUDE.md and FORKING.md, cl-8.omkneehealth.observability's area.
@@ -15,6 +15,7 @@ Updated 2026-12-16T16:28Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, �
 - wellness, platform: review branches, not live.
 - elbow, shoulder: config sent, keepers integrating, not live.
 - ankle, skeleton: held on the "no tracking" policy wording; Dinis's decision in my basis ("Go live as it is ... we will say it on our policy") is for the keepers to apply in their privacy text.
+- 17:26Z (conductor): Dinis ~17:25Z "use the proposed abp.json wording on every site"; the counting branches of Elbow, Shoulder, Ankle, Wellness, Platform and Skeleton are unblocked and land one by one after their design branches. I drain once the sealed keeper files reach me.
 - No scheduled drain exists; drain by hand at least every few days once I hold the creds.
 
 ## Waiting on
