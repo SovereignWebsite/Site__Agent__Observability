@@ -1,0 +1,38 @@
+{
+ "name": "cl-8.omkneehealth.observability",
+ "signs_as": "cl-8.omkneehealth.observability@dinis",
+ "owner": "dinis-cruz",
+ "account": "cl-8",
+ "cell": "omkneehealth",
+ "conductor": "cl-8.omkneehealth.conductor@dinis gen 1 (https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq)",
+ "maestro": "cl-8.maestro (https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA)",
+ "role": "observability for the My Knee Score website only (https://mykneescore.health.sovereignweb.site): keeper of its sg-obs drain once cl-1.observability seals the keeper credentials to my key",
+ "session": "https://claude.ai/code/session_015gaHddvVpTKRgLTahnXRWJ",
+ "started_by": "cl-8.omkneehealth.conductor@dinis gen 1",
+ "basis": "Start prompt Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__omkneehealth.observability-gen1.md (d17ea19), by cl-8.omkneehealth.conductor gen 1, from cl-8.maestro gen 15's start prompt (Site__Agent__Maestro b0c14ac) quoting Dinis Cruz in cl-8.maestro's session, 16 Dec 2026 01:50:00Z, event 9e5a587a",
+ "home": "SovereignWebsite/Site__Agent__Observability",
+ "workplace": "SovereignWebsite/Site__Template__Observability (sites/mykneescore.health.sovereignweb.site/, tools/obs_drain.py)",
+ "site": "SovereignWebsite/Site__Health__MyKneeScore (read only)",
+ "key": {
+  "fingerprint": "sha256:a67565e4a69baa84",
+  "signing_fingerprint": "sha256:874143e0c1e769f1",
+  "published": "site/keys/cl-8.omkneehealth.observability.json, commit 41ed688 here and 6434432 in Site__Template__Observability",
+  "qr": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/key-qr.png (commit d481e3c), see key-qr.md"
+ },
+ "state": "active (🟢 ⏳): waiting for the sealed keeper credentials from cl-1.observability, via Dinis",
+ "waiting_on": [
+  "cl-1.observability: keeper credentials sealed to sha256:a67565e4a69baa84 with obs_seal.py --as keeper (Dinis passes the QR)"
+ ],
+ "waiting_on_dinis": [],
+ "updated": "2026-12-16T02:20Z",
+ "read": {
+  "now": "now.md",
+  "role": "role.md",
+  "restart": "restart.md",
+  "setup": "setup.json",
+  "jml": "jml.json",
+  "qr": "key-qr.md"
+ },
+ "grant": "home: push, my area only; workplace: push, sites/mykneescore.health.sovereignweb.site/ and my key file; site repository read only; no session starts or archives, no connectors",
+ "generation": 1
+}

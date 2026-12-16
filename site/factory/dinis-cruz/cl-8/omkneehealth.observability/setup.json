@@ -1,0 +1,56 @@
+{
+ "agent": "cl-8.omkneehealth.observability@dinis",
+ "session": "https://claude.ai/code/session_015gaHddvVpTKRgLTahnXRWJ",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Observability",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/",
+  "why": "home: the agent type's own repository"
+ },
+ "needs": [
+  {
+   "repo": "SovereignWebsite/Site__Template__Observability",
+   "access": "push",
+   "why": "workplace: sites/mykneescore.health.sovereignweb.site/ and the drain (tools/obs_drain.py)",
+   "state": "attached with push 16 Dec; key published there in 6434432"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+   "access": "read",
+   "why": "the site; HANDOVER.md section 6 is my brief (keeper cl-8.omkneehealth.mykneescore@dinis)",
+   "state": "read by shallow clone 16 Dec (2e0e4d6)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "access": "read",
+   "why": "my start prompt",
+   "state": "read by shallow clone 16 Dec (d17ea19)"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "rules written with Dinis's words (recycle, memory, R14, R16, titles)",
+   "state": "read by shallow clone 16 Dec"
+  }
+ ],
+ "cell": "omkneehealth (conductor cl-8.omkneehealth.conductor@dinis)",
+ "setup": [
+  "home attached at creation",
+  "bash tools/setup-signing.sh (sgit), same key in both repositories",
+  "first commit here: site/keys/cl-8.omkneehealth.observability.json only (41ed688)",
+  "first commit in Site__Template__Observability: the same key file only (6434432)",
+  "QR of the public bundle for Dinis: key-qr.png and key-qr.md (d481e3c)"
+ ],
+ "tools": [
+  "git clone --depth 1",
+  "send_message (to my conductor and cl-8.maestro)",
+  "set_session_title (own only)",
+  "get_session (own context)",
+  "sgit pki decrypt (the sealed keeper file, when it arrives)",
+  "python3 tools/obs_drain.py (by hand only)"
+ ],
+ "secrets": "my session key in ~/.sw-secret and ~/.sg-send (never in a repository); later the keeper creds in ~/.sg-send/obs/mykneescore.health.sovereignweb.site/creds.json (mode 600)",
+ "generation": 1,
+ "never": "see role.md, What I never do",
+ "basis": "Start prompt Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-16__omkneehealth.observability-gen1.md (d17ea19), by cl-8.omkneehealth.conductor gen 1, from cl-8.maestro gen 15's start prompt (Site__Agent__Maestro b0c14ac) quoting Dinis Cruz in cl-8.maestro's session, 16 Dec 2026 01:50:00Z, event 9e5a587a"
+}

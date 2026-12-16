@@ -1,0 +1,192 @@
+{
+ "schema": "agent.jml/1",
+ "event": "joiner",
+ "agent": "cl-8.omkneehealth.observability@dinis",
+ "account": "cl-8",
+ "cell": "omkneehealth",
+ "session": "https://claude.ai/code/session_015gaHddvVpTKRgLTahnXRWJ",
+ "at": "2026-12-16T02:20Z",
+ "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+ "change": "",
+ "checks": [
+  {
+   "group": "identity",
+   "id": "name",
+   "label": "Name as signed and session title",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "41ed688",
+    "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 41ed688",
+    "out": "cl-8.omkneehealth.observability@dinis"
+   },
+   "note": "Session title: 🟣 ▶️ 📈 cl-8.omkneehealth.observability@dinis (gen 1), 🟢 ⏳ once this area is pushed."
+  },
+  {
+   "group": "identity",
+   "id": "session",
+   "label": "Session link",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://claude.ai/code/session_015gaHddvVpTKRgLTahnXRWJ",
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/agent.json"
+   },
+   "note": "Gen 1; no predecessor."
+  },
+  {
+   "group": "identity",
+   "id": "key-published",
+   "label": "Own signing key, public half published",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "41ed688",
+    "path": "site/keys/cl-8.omkneehealth.observability.json"
+   },
+   "note": "signing sha256:874143e0c1e769f1; first commit holds only the key file. Same file in Site__Template__Observability 6434432."
+  },
+  {
+   "group": "identity",
+   "id": "signing-verified",
+   "label": "A commit of this session verifies against that key alone",
+   "status": "partial",
+   "proof": "public",
+   "evidence": {
+    "commit": "41ed688"
+   },
+   "note": "SSH signature present; the deploy's signer check result not yet seen."
+  },
+  {
+   "group": "identity",
+   "id": "area",
+   "label": "Area files and index entry",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/"
+   },
+   "note": "agent.json, now.md, role.md, restart.md, setup.json, jml.json, key-qr; entry in site/factory/index.json."
+  },
+  {
+   "group": "mandate",
+   "id": "instructs",
+   "label": "Who instructs",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/role.md"
+   },
+   "note": "Only Dinis Cruz, in my own session."
+  },
+  {
+   "group": "mandate",
+   "id": "mandate",
+   "label": "The words that started me",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/role.md"
+   },
+   "note": "Dinis in cl-8.maestro's session, 16 Dec 01:50:00Z, event 9e5a587a, quoted in role.md."
+  },
+  {
+   "group": "mandate",
+   "id": "reports-to",
+   "label": "Reports to, and cell",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/agent.json"
+   },
+   "note": "cl-8.omkneehealth.conductor@dinis gen 1; cell omkneehealth."
+  },
+  {
+   "group": "mandate",
+   "id": "role",
+   "label": "What I do and never do",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/role.md"
+   },
+   "note": ""
+  },
+  {
+   "group": "policy",
+   "id": "claude-md",
+   "label": "Each CLAUDE.md read",
+   "status": "done",
+   "proof": "public",
+   "evidence": {},
+   "note": "Site__Agent__Observability, Site__Template__Observability, Site__Agent__Maestro."
+  },
+  {
+   "group": "policy",
+   "id": "hold",
+   "label": "No HOLD.md",
+   "status": "done",
+   "proof": "public",
+   "evidence": {},
+   "note": "None in home or workplace at join."
+  },
+  {
+   "group": "repositories",
+   "id": "repos",
+   "label": "Repositories and access",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/setup.json"
+   },
+   "note": "Push to home and workplace; site repository read only."
+  },
+  {
+   "group": "access",
+   "id": "connectors",
+   "label": "Connectors attached, granted, used",
+   "status": "done",
+   "proof": "self",
+   "evidence": {},
+   "note": "None used (R16)."
+  },
+  {
+   "group": "access",
+   "id": "secrets",
+   "label": "Secrets held (names only)",
+   "status": "done",
+   "proof": "self",
+   "evidence": {},
+   "note": "Only my own session signing key, outside every repository; keeper creds not yet received."
+  },
+  {
+   "group": "access",
+   "id": "vaults",
+   "label": "Vaults",
+   "status": "partial",
+   "proof": "self",
+   "evidence": {},
+   "note": "Data vault looofvb7 and report vault 8b1qborn on SG/Send, once the sealed keeper creds arrive."
+  },
+  {
+   "group": "access",
+   "id": "schedules",
+   "label": "Scheduled tasks that wake me",
+   "status": "n/a",
+   "proof": "self",
+   "evidence": {},
+   "note": "None; the scheduled drain (sg-obs.yml) stays off without Dinis's word."
+  },
+  {
+   "group": "access",
+   "id": "sessions",
+   "label": "May I start or archive sessions, on whose word",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "path": "site/factory/dinis-cruz/cl-8/omkneehealth.observability/role.md"
+   },
+   "note": "No."
+  }
+ ]
+}

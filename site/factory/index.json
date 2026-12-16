@@ -1,36 +1,41 @@
 {
-  "about": "Each account's observability agent on this site. Read an account's agent.json to see what it holds and waits on.",
-  "updated": "2026-12-04T14:01Z",
-  "owners": [
+ "about": "Each account's observability agent on this site. Read an account's agent.json to see what it holds and waits on.",
+ "updated": "2026-12-16T02:20Z",
+ "owners": [
+  {
+   "owner": "dinis-cruz",
+   "accounts": [
     {
-      "owner": "dinis-cruz",
-      "accounts": [
-        {
-          "account": "account-b",
-          "agent": "observability.b@SovereignWebsite.dinis",
-          "agent_json": "/factory/dinis-cruz/account-b/agent.json"
-        },
-        {
-          "account": "account-f/sovereignwebsite",
-          "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
-          "agent_json": "/factory/dinis-cruz/account-f/sovereignwebsite/agent.json"
-        },
-        {
-          "account": "account-f",
-          "agent": "cl-6.observability@dinis",
-          "agent_json": "/factory/dinis-cruz/account-f/agent.json"
-        },
-        {
-          "account": "cl-8",
-          "agent": "cl-8.observability@dinis",
-          "agent_json": "/factory/dinis-cruz/cl-8/agent.json"
-        },
-        {
-          "account": "cl-8/reporter",
-          "agent": "cl-8.reporter@dinis",
-          "agent_json": "/factory/dinis-cruz/cl-8/reporter/agent.json"
-        }
-      ]
+     "account": "account-b",
+     "agent": "observability.b@SovereignWebsite.dinis",
+     "agent_json": "/factory/dinis-cruz/account-b/agent.json"
+    },
+    {
+     "account": "account-f/sovereignwebsite",
+     "agent": "cl-6.observability-sw@SovereignWebsite.dinis",
+     "agent_json": "/factory/dinis-cruz/account-f/sovereignwebsite/agent.json"
+    },
+    {
+     "account": "account-f",
+     "agent": "cl-6.observability@dinis",
+     "agent_json": "/factory/dinis-cruz/account-f/agent.json"
+    },
+    {
+     "account": "cl-8",
+     "agent": "cl-8.observability@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/agent.json"
+    },
+    {
+     "account": "cl-8/reporter",
+     "agent": "cl-8.reporter@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/reporter/agent.json"
+    },
+    {
+     "account": "cl-8/omkneehealth.observability",
+     "agent": "cl-8.omkneehealth.observability@dinis",
+     "agent_json": "/factory/dinis-cruz/cl-8/omkneehealth.observability/agent.json"
     }
-  ]
+   ]
+  }
+ ]
 }
