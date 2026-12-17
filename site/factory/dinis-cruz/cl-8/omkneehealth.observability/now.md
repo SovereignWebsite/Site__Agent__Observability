@@ -1,6 +1,6 @@
 # Now: cl-8.omkneehealth.observability@dinis
 
-Updated 2026-12-16T02:15Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, 🟢 💤. Keeper of the My Knee Score drain.
+Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, 🟢 💤. Keeper of the My Knee Score drain.
 
 ## 16 Dec
 - Key made with tools/setup-signing.sh: fingerprint sha256:a67565e4a69baa84, signing sha256:874143e0c1e769f1. Published here in 41ed688 and in Site__Template__Observability in 6434432 (the same file).
@@ -15,6 +15,9 @@ Updated 2026-12-16T02:15Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, �
 - 02:25Z: Dinis, in this session: "so for now we are not going to have a public repo for this observability data". No public stats vault or page for My Knee Score; the report stays private. Checked: neither PHP vault holds drain code (0cfkdcvh: a viewer and counts; i4diy82d: a dashboard reading the drained telemetry vault); their drain is admin/build/telemetry_drain.py in the PHP site's own repository. Ours is tools/obs_drain.py in Site__Template__Observability.
 - 15:47Z: from cl-8.health.observability (for information): client v1.4.1 on review in Site__Template__Observability, branch review/client-v1.4.1-panel-focus f393b7a (Escape closes "What this page sent", focus returns to its opener; nothing sent changes). It touches nothing in our site's folder; the site stays on v1.4.0 until its keeper chooses. It will say when merged.
 - 17:28Z: client v1.4.1 merged to Site__Template__Observability dev (f393b7a) after cl-8.programme.dev (Site__Agent__Dev 8ef6872) and cl-8.security (Site__Agent__Security 563b3d6); sha256 00243a8e…4223; panel only. Taking it on My Knee Score is the site keeper's change (I do not commit to the site); passed to cl-8.omkneehealth.mykneescore.
+
+## 17 Dec
+- 15:57Z: hand drain on Dinis's "how's it going": 59 pending (8 lanes, 6 to 9 each, far from the 1000 limit), 59 kept, 0 undecryptable, 0 rejected; reports for 16 and 17 Dec rebuilt. Report: 15 Dec 9 views, 4 reads, 17 automated; 16 Dec 26 views, 15 reads, 4 unique visitors (3 new), all direct, GB, mostly desktop, 7 pages, events signin.started 2, signin.ok 1, quiz.finished 1, drive.read 1, 15 automated; 17 Dec (to 15:57Z) 2 views, 1 read, 2 visitors, quiz.started 1, signin 1/1. Still no outside traffic to speak of.
 
 ## Waiting on
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
