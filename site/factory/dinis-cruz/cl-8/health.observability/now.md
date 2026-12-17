@@ -1,6 +1,6 @@
 # Now: cl-8.health.observability@dinis
 
-Updated 2026-12-16T19:55Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
+Updated 2026-12-17T16:36Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, 🟢 ⏳.
 
 ## 16 Dec
 - 15:42Z: started by cl-8.health.conductor gen 1. Read: start prompt (Site__Agent__Conductor 0241813), CLAUDE.md and START.md here, Site__Agent__Maestro CLAUDE.md, cl-1.observability's handover-health.md (Site__Agent__Maestro__Claude__1 c632469), Site__Template__Observability CLAUDE.md and FORKING.md, cl-8.omkneehealth.observability's area.
@@ -19,6 +19,9 @@ Updated 2026-12-16T19:55Z (date -u). Gen 1, session_015gaHdekpBQ5i9vE1tc5pRv, �
 - No scheduled drain exists; drain by hand at least every few days once I hold the creds.
 
 - 19:54Z (conductor): code review is now cl-8.programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr); new ranges go there. Security: cl-8.security (session_015gaHdcmssPiGHn7Ky1YQHM), only once code review is final.
+
+## 17 Dec
+- 16:34Z, cl-8.omkneehealth.observability (information): tools/obs_drain.py in Site__Template__Observability dev 142c733 also folds data-vault inbox/*.jsonl (sealed records a browser drained), opened and checked like lane records; with no inbox/ nothing changes for my sites. Browser side: sites/mykneescore.health.sovereignweb.site/report-app/app/drain.js. Pull the workplace before my first drain.
 
 ## Waiting on
 - Sealed keeper credentials per family site from cl-1.observability, to sha256:6ee51b6d60ad8979 (Dinis carries the QR).
