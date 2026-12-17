@@ -66,6 +66,12 @@ Where the code is: `PrompTugal/PrompTugal__Agent__Observability`, `history/asset
 - **Ported to My Knee Score, 17 Dec 2026** (Dinis: "Build in-app drain"): report app v0.2.0, `sites/mykneescore.health.sovereignweb.site/report-app/app/drain.js` in `Site__Template__Observability` (142c733), published to `8b1qborn`. Differences from PrompTugal: the keeper chooses their creds file and gives an SG/Send access token (writes need one; the app also tries a token stored in the vault at `.vault/access-token.json`), held in page memory only; the SG/Vault library v0.2.3 is loaded from newsroom.sgit.ai with subresource integrity (Dinis: "it is ok to import JS from our other sites", "no need to copy all the code"); `tools/obs_drain.py` v1.5 folds `inbox/` (no inbox, no change for other sites). Tested end to end: 42 records in 26 s in the browser, folded by the script with 0 rejected.
 - Lessons: the library's classes are top-level `class` declarations, so test `typeof SGVault`, not `window.SGVault`; reads need no token, writes do.
 
+## 2b. Journeys and synthetic visitors (17 Dec 2026)
+
+- Journeys: `tools/obs_lib.py` v1.5 adds `journeys` to each day: a visit is one anonymous visitor id's page views in order of the lane's receive time (the file id's millisecond prefix), split after 30 minutes; out go pages per visit, entries, exits, step-to-step flows (six steps) and top paths, never an id or a time. The report app's Journeys tab draws them as a flow chart (the PHP dashboard's journeys view, rebuilt over counts).
+- Synthetic visitors: `tools/obs_walk.mjs` walks every page of a site in one browser with `?via=synthetic-<name>`; the drain classes those notes `synthetic` (drain side, so no client change) and keeps them apart, with their own journeys and page coverage in `automated`. Other automation is still classed by the client (`webdriver`, `headless`, crawlers) or by a reused page-load id.
+- `tools/obs_drain.py --all-days` rebuilds every day after a report change.
+
 ## 3. Reusing it on another account or site
 
 1. Fork the client and config: `Site__Template__Observability`, `FORKING.md`; `tools/obs_setup.py` makes a site's data and report vaults and writes `site.json`.
