@@ -18,6 +18,8 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 ## 17 Dec
 - 15:57Z: hand drain on Dinis's "how's it going": 59 pending (8 lanes, 6 to 9 each, far from the 1000 limit), 59 kept, 0 undecryptable, 0 rejected; reports for 16 and 17 Dec rebuilt. Report: 15 Dec 9 views, 4 reads, 17 automated; 16 Dec 26 views, 15 reads, 4 unique visitors (3 new), all direct, GB, mostly desktop, 7 pages, events signin.started 2, signin.ok 1, quiz.finished 1, drive.read 1, 15 automated; 17 Dec (to 15:57Z) 2 views, 1 read, 2 visitors, quiz.started 1, signin 1/1. Still no outside traffic to speak of.
+- 16:11Z: cl-8.maestro relayed cl-8.mykneescore-fork (session_015gaHddaubLDd1vDyWB6d96): Dinis forked the site to diniscruz-agent.github.io/Site__Health__MyKneeScore/ and wants its logs on the main stats; asked me to add the host to site.json. Checked: the drain already keeps fork notes (same site name; a note has no host field; fork pages show under /Site__Health__MyKneeScore/ paths). site.json left unchanged: config changes wait on Dinis's word in this session; asked him. Answered the fork agent and cl-8.maestro.
 
 ## Waiting on
+- Dinis, in this session: whether to add diniscruz-agent.github.io to site.json hosts; whether to switch on the scheduled drain.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
