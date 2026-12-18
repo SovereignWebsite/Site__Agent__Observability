@@ -32,6 +32,8 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 - 16:19Z: Dinis asked my conductor (through me, his words verbatim) for a synthetic user agent for MKS, run by hand for now, that also produces user documentation and screenshots of the site. Pointed it at tools/obs_walk.mjs and the ?via=synthetic-<name> tag.
 - 16:19Z: hand drain: 24 pending, 24 kept, 0 undecryptable, 0 rejected. 17 Dec final: 14 views, 13 reads (6 of 10 s or more), 4 visitors, 5 visits, 40 automated (29 synthetic, 11 webdriver). 18 Dec so far: no people, 2 webdriver views.
 
+- 16:21Z: conductor started cl-8.omkneehealth.synthetic@dinis gen 1 (session_015gaHde23BdTdAwkYwN7HdU; home Site__Agent__Synthetic-Users, area cl-8/omkneehealth.synthetic/; prompt Site__Agent__Conductor 8e493b2). It reuses tools/obs_walk.mjs with ?via=synthetic-<journey>; I answer its tagging and counting questions.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
