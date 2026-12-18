@@ -27,6 +27,11 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 - ~16:35Z: on Dinis's "Build in-app drain": report app v0.2.0 with the in-app parallel drain (app/drain.js) and drain v1.5 folding inbox/ (Site__Template__Observability 142c733; vault 8b1qborn 3c3373b). Real test: 42 records drained in the browser (26 s), folded by the script (42 from inbox/, 0 rejected). Told cl-8.health.observability (shared drain). Journeys: rows carry pv, vid and _at, so visits can be followed; not built yet.
 - ~16:45Z: journeys (obs_lib v1.5, report app v0.4.0 Journeys tab), synthetic detection (?via=synthetic-*) and the walker tools/obs_walk.mjs (Site__Template__Observability 2440344; vault 8b1qborn 8f72cfb). Drains 16:37Z (11 kept), 16:39Z (4 kept, Dinis's fork visit: first fork notes), 16:41Z (58 kept, the walk: 29 synthetic views). First walk 31 pages; ikdc and tegner gave 503 then 200 (told the site keeper). Told the fork agent and cl-8.health.observability.
 
+
+## 18 Dec
+- 16:19Z: Dinis asked my conductor (through me, his words verbatim) for a synthetic user agent for MKS, run by hand for now, that also produces user documentation and screenshots of the site. Pointed it at tools/obs_walk.mjs and the ?via=synthetic-<name> tag.
+- 16:19Z: hand drain: 24 pending, 24 kept, 0 undecryptable, 0 rejected. 17 Dec final: 14 views, 13 reads (6 of 10 s or more), 4 visitors, 5 visits, 40 automated (29 synthetic, 11 webdriver). 18 Dec so far: no people, 2 webdriver views.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
