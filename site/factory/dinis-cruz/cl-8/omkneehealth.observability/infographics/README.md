@@ -1,0 +1,3 @@
+# Infographics: My Knee Score observability
+
+- `2026-12-19-first-5-days.png`: made 19 Dec 2026 ~00:47Z with Higgsfield (default image model) at Dinis Cruz's word in this session ("Can you drain and the create an infographic (use Higgsfield ) with those stats"), from the report after the 00:45Z drain, days 15 to 19 Dec (UTC). Every number on it was checked against the report files: people 49 views, 32 reads, 12 visits, 9 visitor-days; per day 9, 26, 14, 0, 0; automated 138 synthetic and 45 other; top pages Home 17, My Scores 8, Female Knee Score 5, Paediatrics 5, Advanced 4; actions sign-ins started 7, OK 6, Drive reads 9, quizzes finished 3. Counts only.

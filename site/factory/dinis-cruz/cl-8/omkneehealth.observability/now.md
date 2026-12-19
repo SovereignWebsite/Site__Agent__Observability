@@ -34,6 +34,12 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 16:21Z: conductor started cl-8.omkneehealth.synthetic@dinis gen 1 (session_015gaHde23BdTdAwkYwN7HdU; home Site__Agent__Synthetic-Users, area cl-8/omkneehealth.synthetic/; prompt Site__Agent__Conductor 8e493b2). It reuses tools/obs_walk.mjs with ?via=synthetic-<journey>; I answer its tagging and counting questions.
 
+
+## 19 Dec
+- 00:45Z: hand drain: 248 pending, 248 kept, 0 undecryptable, 0 rejected. 18 Dec: no people; 109 synthetic views (the new synthetic agent's walks), 2 webdriver. Five days: people 49 views, 32 reads (12 of 10 s or more), 12 visits; automated 138 synthetic, 45 other.
+- What is counted (asked by Dinis): every page carries the client (views and reads); events only quiz.started and quiz.finished (home quiz), signin.started, signin.ok, signin.failed, drive.read. Not counted: clicks in general, the 24 advanced questionnaires' start, progress or completion, or any answer or score (never, by design).
+- 00:47Z: infographic made with Higgsfield on Dinis's word, numbers checked: infographics/2026-12-19-first-5-days.png.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
