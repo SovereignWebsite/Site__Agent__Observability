@@ -40,6 +40,12 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 - What is counted (asked by Dinis): every page carries the client (views and reads); events only quiz.started and quiz.finished (home quiz), signin.started, signin.ok, signin.failed, drive.read. Not counted: clicks in general, the 24 advanced questionnaires' start, progress or completion, or any answer or score (never, by design).
 - 00:47Z: infographic made with Higgsfield on Dinis's word, numbers checked: infographics/2026-12-19-first-5-days.png.
 
+
+## 22 Dec
+- 17:00Z: hand drain: 21 pending, 21 kept, 0 rejected. People: 19 Dec 0; 20 Dec 1 view; 21 Dec 3 views (GB 2, SG 1); 22 Dec 8 views, 4 reads, 5 visitors (GB 7, US 1), quiz started 1 and finished 1, signin started 1 and FAILED 1.
+- Dinis: the in-app drain is wrong: "the repo (in the .vault folder) should contain the required values required to drain ... the security model here is based on who has the vault key". Research (sgit.ai docs: vault/sg-bridge.html, vault-messaging.html, api/append-lanes.html): the bridge has sg.append.list/fetch/markProcessed bound to the OPEN vault (enum key derived by the host from the read key), sg.vfs.write plus sg.sync.push for writes (need a writable, vault-key open), .vault/** is EPROTECTED to apps. So the drain app belongs in the DATA vault looofvb7: opened with its vault key it can list and fetch its own lanes, read the drain key in identity/private/, write rows and push, with no keys file. Plan proposed to Dinis; not built yet.
+- Hosts: test.mykneescore.com serves client v1.4.1 with the main site's config (hosts lists only mykneescore.health.sovereignweb.site), so the client sends nothing there. mykneescore.com has no sg-obs code at all. The main site's live config also lacks the fork host (fork serves its own config listing both). Notes carry no host, so test and main could not be told apart even if sent: needs a client change (host in each note, v1.5, review) and the site keeper listing test.mykneescore.com.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
