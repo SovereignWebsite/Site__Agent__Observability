@@ -68,7 +68,12 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:45Z: cl-8.programme.dev re-checked 8718f12..0f5af01: pass on condition OV15-R1 (record Site__Agent__Dev 97b2a2b); R2 and N2 closed. New note OV15-N3: no test covers the "(other)" host mapping; to add after the merge, so the attested tip does not move again.
 
+- 13:48Z: security attested 8718f12..0f5af01 (3524eca, tree 1502ecea). Landed: Site__Template__Observability dev merge 6c01ffe (signed --no-ff ba31ad2..0f5af01, merged tree = attested tree). Keeper sent the files to ship with OV15-R1; conductor told. Drain now runs from dev again.
+
 ## Waiting on
-- Reviews of review/client-v1.5.0-host (tip 0f5af01), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) PASSED, then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
+- (done) Reviews of review/client-v1.5.0-host (tip 0f5af01), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) PASSED, then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
+
+- Keeper: release with client v1.5.0, new sg-obs-config.js and the privacy line; then drain and confirm notes from test.mykneescore.com and mykneescore.com carry their host.
+- Me: OV15-N3, a test for the "(other)" host mapping (small separate change).
