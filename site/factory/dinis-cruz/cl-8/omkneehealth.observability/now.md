@@ -70,10 +70,12 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:48Z: security attested 8718f12..0f5af01 (3524eca, tree 1502ecea). Landed: Site__Template__Observability dev merge 6c01ffe (signed --no-ff ba31ad2..0f5af01, merged tree = attested tree). Keeper sent the files to ship with OV15-R1; conductor told. Drain now runs from dev again.
 
+- 13:59Z: keeper's My Knee Score v0.1.51 live (dev 2892c4e; client v1.5.0, new config, privacy names the address; programme.dev final pass d74f0c1). Checked end to end: one tagged synthetic visit (?via=synthetic-hostcheck) drained with host mykneescore.health.sovereignweb.site on its view and read. test.mykneescore.com still on the fork's v0.1.0 (upstream merge blocked on GitHub App access to SportsHealing/Site__Health__MyKneeScore); mykneescore.com serves another site without the code.
+
 ## Waiting on
 - (done) Reviews of review/client-v1.5.0-host (tip 0f5af01), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) PASSED, then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
 
-- Keeper: release with client v1.5.0, new sg-obs-config.js and the privacy line; then drain and confirm notes from test.mykneescore.com and mykneescore.com carry their host.
+- test.mykneescore.com to merge My Knee Score v0.1.51 (blocked on GitHub App access to SportsHealing/Site__Health__MyKneeScore); mykneescore.com to serve the same code. Then confirm their hosts arrive.
 - Me: OV15-N3, a test for the "(other)" host mapping (small separate change).
