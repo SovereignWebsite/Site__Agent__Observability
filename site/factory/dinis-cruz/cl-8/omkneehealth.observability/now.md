@@ -62,7 +62,9 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - ~13:50Z: on Dinis's "can you do the fixes so that we get the logs from test.mykneescore.com and mykneescore.com": Site__Template__Observability branch review/client-v1.5.0-host (8718f12): client v1.5.0 (host in each note), obs_lib 'hosts' per day (tests pass), site.json hosts + test.mykneescore.com, mykneescore.com, www.mykneescore.com, and the new sg-obs-config.js for the keeper. UI vault v0.6.0 has a Sites table. Sent the branch to the site keeper; reviews routed via my conductor; told cl-8.health.observability. NOTE: until the branch merges, run the drain from that branch (dev lacks the host handling).
 
+- 13:46Z: cl-8.programme.dev passed 8718f12 on condition OV15-R1 (keeper: privacy.html names the host, same release) with OV15-R2 (host kept only if configured; fixed, tip 0f5af01). Record Site__Agent__Dev dad130f. OV15-N2: commits now "Co-Authored-By: Claude", no model name. New tip sent to both reviewers; R1 sent to the keeper.
+
 ## Waiting on
-- Reviews of review/client-v1.5.0-host (8718f12), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx), then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
+- Reviews of review/client-v1.5.0-host (tip 0f5af01), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) PASSED, then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
