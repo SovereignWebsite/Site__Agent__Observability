@@ -54,6 +54,8 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 ## 23 Dec
 - 13:35Z: on Dinis's "Remove app copy": app/ removed from report vault 8b1qborn and the loader's fallback dropped. Checked in SG/App opened read-only: the report renders from the linked UI vault.
 
+- 13:40Z: report UI v0.5.1 (UI vault o3cz9m6i): drain offered only when sg.app.writable; checked read-only. Hand drain 13:34Z: 3 kept (2 webdriver, 22 Dec); no people yet on 23 Dec. Dinis also asked to keep the SG/Send access token in .vault ("encrypted with the vault key"); raised with him that .vault/access-token.json is read-key encrypted per the SG/Vault library, so read-key holders could decrypt it. Not written yet.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
