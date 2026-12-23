@@ -50,6 +50,10 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - ~17:20Z: on Dinis's "Build the UI vault": UI vault o3cz9m6i created (sgit create; key only in ~/.sg-send, never printed) with the report UI v0.5.0; linked into report vault 8b1qborn as ui/ (ui.link.json, .vault/owner/ro-links.json with the read key in base64). Loader dashboard.html falls back to app/. Checked in SG/App opened read-only: UI loaded from the linked vault, report rendered. Source: Site__Template__Observability sites/mykneescore.health.sovereignweb.site/ui-vault/. Still open: the drain's keys in .vault (getKey/custody undocumented).
 
+
+## 23 Dec
+- 13:35Z: on Dinis's "Remove app copy": app/ removed from report vault 8b1qborn and the loader's fallback dropped. Checked in SG/App opened read-only: the report renders from the linked UI vault.
+
 ## Waiting on
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
