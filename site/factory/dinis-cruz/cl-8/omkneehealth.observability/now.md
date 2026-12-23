@@ -64,6 +64,8 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:46Z: cl-8.programme.dev passed 8718f12 on condition OV15-R1 (keeper: privacy.html names the host, same release) with OV15-R2 (host kept only if configured; fixed, tip 0f5af01). Record Site__Agent__Dev dad130f. OV15-N2: commits now "Co-Authored-By: Claude", no model name. New tip sent to both reviewers; R1 sent to the keeper.
 
+- 13:45Z: cl-8.security gen 6 attested ba31ad2..8718f12 PRE-LICENCE pass (Site__Agent__Security 010a615, tree 2c3a2dcf295cd0713e9c258f3962c9f96fad3ab3); same conditions R1 and R2. Tip since moved to 0f5af01 (R2 fix): delta attestation asked. Then land ba31ad2..0f5af01 signed --no-ff, check the merged tree against the attested one, tell conductor and keeper; keeper ships client + config + privacy line in one release; then drain and confirm hosts arrive.
+
 ## Waiting on
 - Reviews of review/client-v1.5.0-host (tip 0f5af01), routed by my conductor 13:42Z: cl-8.programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) PASSED, then cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM). If fixes move the tip, send the new tip to both. After both pass and the merge to dev lands, tell my conductor, which hands the client and config to the keeper.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
