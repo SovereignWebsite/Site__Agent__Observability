@@ -60,7 +60,9 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:39Z: Dinis: "Store it anyway". The SG/Send access token stored as .vault/access-token.json ({"token": ...}) in report vault 8b1qborn and in data vault looofvb7 (where the in-app drain writes; drain.js reads it with readEmbeddedAccessToken), so the vault key is enough. Never printed. Known: that file is encrypted with the vault's read key, so read-key holders could decrypt it.
 
+- ~13:50Z: on Dinis's "can you do the fixes so that we get the logs from test.mykneescore.com and mykneescore.com": Site__Template__Observability branch review/client-v1.5.0-host (8718f12): client v1.5.0 (host in each note), obs_lib 'hosts' per day (tests pass), site.json hosts + test.mykneescore.com, mykneescore.com, www.mykneescore.com, and the new sg-obs-config.js for the keeper. UI vault v0.6.0 has a Sites table. Sent the branch to the site keeper; reviews routed via my conductor; told cl-8.health.observability. NOTE: until the branch merges, run the drain from that branch (dev lacks the host handling).
+
 ## Waiting on
-- Nothing from Dinis. Next: client v1.5.0 (host in each note) for fork counting.
+- cl-8.programme.dev and cl-8.security reviews of review/client-v1.5.0-host; then merge to dev and tell the keeper to ship.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
