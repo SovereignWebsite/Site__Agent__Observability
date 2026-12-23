@@ -58,7 +58,9 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:36Z: site keeper relayed Dinis in its session (event 2e7b7114, 13:34:43Z): "Count fork visits" (test.mykneescore.com, later mykneescore.com; the fork serves upstream's sg-obs-config.js unchanged since v0.1.50). Replied with the plan: client v1.5.0 adds the host to each note (review branch), drain and report split by host, site.json hosts gains test.mykneescore.com and mykneescore.com; then send the keeper the config and client on a branch. Privacy line proposed to the keeper. Fork (diniscruz-agent.github.io) notes: people 17 Dec only; automated 17 and 18 Dec.
 
+- 13:39Z: Dinis: "Store it anyway". The SG/Send access token stored as .vault/access-token.json ({"token": ...}) in report vault 8b1qborn and in data vault looofvb7 (where the in-app drain writes; drain.js reads it with readEmbeddedAccessToken), so the vault key is enough. Never printed. Known: that file is encrypted with the vault's read key, so read-key holders could decrypt it.
+
 ## Waiting on
-- Dinis: whether to store the SG/Send access token in the report vault's .vault (read-key holders could decrypt it).
+- Nothing from Dinis. Next: client v1.5.0 (host in each note) for fork counting.
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
