@@ -56,6 +56,9 @@ Updated 2026-12-17T16:00Z (date -u). Gen 1, session_015gaHddvVpTKRgLTahnXRWJ, ðŸ
 
 - 13:40Z: report UI v0.5.1 (UI vault o3cz9m6i): drain offered only when sg.app.writable; checked read-only. Hand drain 13:34Z: 3 kept (2 webdriver, 22 Dec); no people yet on 23 Dec. Dinis also asked to keep the SG/Send access token in .vault ("encrypted with the vault key"); raised with him that .vault/access-token.json is read-key encrypted per the SG/Vault library, so read-key holders could decrypt it. Not written yet.
 
+- 13:36Z: site keeper relayed Dinis in its session (event 2e7b7114, 13:34:43Z): "Count fork visits" (test.mykneescore.com, later mykneescore.com; the fork serves upstream's sg-obs-config.js unchanged since v0.1.50). Replied with the plan: client v1.5.0 adds the host to each note (review branch), drain and report split by host, site.json hosts gains test.mykneescore.com and mykneescore.com; then send the keeper the config and client on a branch. Privacy line proposed to the keeper. Fork (diniscruz-agent.github.io) notes: people 17 Dec only; automated 17 and 18 Dec.
+
 ## Waiting on
+- Dinis: whether to store the SG/Send access token in the report vault's .vault (read-key holders could decrypt it).
 - Dinis: a 4-hourly scheduled task into this session, if he sets one up himself. Until then I drain by hand when asked.
 - Nothing. The scheduled drain (sg-obs.yml) stays off until Dinis says otherwise; I drain by hand when asked.
